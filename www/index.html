@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2a44">
+<title>PsykQuiz</title>
+<style>
+  :root {
+    --bg: #f5f3ee; --card: #ffffff; --ink: #1f2a44; --muted: #6b7280;
+    --accent: #3b5bdb; --ok: #2f9e44; --ok-bg: #ebfbee; --bad: #e03131; --bad-bg: #fff5f5;
+    --line: #e5e2da; --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171f; --card: #1d212b; --ink: #e8e6e1; --muted: #9aa0ab;
+      --accent: #748ffc; --ok: #51cf66; --ok-bg: #1b2e21; --bad: #ff6b6b; --bad-bg: #321c1f; --line: #2c313d; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto;
+    padding: calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 28px); }
+  h1 { font-size: 1.6rem; margin: 6px 0 2px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.15rem; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px; margin-bottom: 12px; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .chapter { width: 100%; text-align: left; display: flex; justify-content: space-between;
+    align-items: center; gap: 12px; }
+  .chapter .meta { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+  .chapter .best { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .primary { width: 100%; background: var(--accent); color: #fff; border: 0; border-radius: var(--radius);
+    padding: 14px; font-weight: 600; margin-top: 8px; }
+  .secondary { width: 100%; background: transparent; border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 13px; margin-top: 8px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .link { background: none; border: 0; color: var(--accent); padding: 6px 0; }
+  .progress { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin-bottom: 18px; }
+  .progress > div { height: 100%; background: var(--accent); transition: width .25s; }
+  .count { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+  .question { font-size: 1.12rem; font-weight: 600; margin: 0 0 16px; }
+  .opt { width: 100%; text-align: left; background: var(--card); border: 1.5px solid var(--line);
+    border-radius: 12px; padding: 13px 14px; margin-bottom: 10px; display: flex; gap: 12px; align-items: flex-start; }
+  .opt .letter { flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--line);
+    display: grid; place-items: center; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+  .opt.correct { border-color: var(--ok); background: var(--ok-bg); }
+  .opt.correct .letter { border-color: var(--ok); background: var(--ok); color: #fff; }
+  .opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+  .opt.wrong .letter { border-color: var(--bad); background: var(--bad); color: #fff; }
+  .opt:disabled { cursor: default; }
+  .explain { border-left: 3px solid var(--accent); padding: 10px 14px; background: var(--card);
+    border-radius: 0 10px 10px 0; margin: 6px 0 4px; font-size: 0.95rem; }
+  .verdict { font-weight: 700; margin-bottom: 4px; }
+  .verdict.ok { color: var(--ok); } .verdict.bad { color: var(--bad); }
+  .score { font-size: 3rem; font-weight: 700; text-align: center; margin: 10px 0 0; font-variant-numeric: tabular-nums; }
+  .center { text-align: center; }
+  .empty { color: var(--muted); text-align: center; padding: 28px 12px; }
+  .note { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main id="app"><p class="empty">Laddar…</p></main>
+
+<script>
+// ---------------------------------------------------------------------------
+// PsykQuiz. Frågorna ligger i questions/ som JSON-filer.
+// questions/index.json listar kapitlen. Lägg till ett kapitel genom att
+// lägga en ny fil i mappen och en rad i index.json – appen behöver inte byggas om.
+// ---------------------------------------------------------------------------
+const STORE_KEY = 'psykquiz.v1';
+const app = document.getElementById('app');
+const LETTERS = 'ABCD';
+
+const store = {
+  load() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; } },
+  save(d) { try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch {} }
+};
+let saved = store.load();
+saved.best ??= {}; saved.wrong ??= {}; saved.cache ??= {};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// Hämtar JSON och sparar en kopia, så att appen fungerar även utan nät.
+async function getJSON(path) {
+  try {
+    const r = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    saved.cache[path] = data; store.save(saved);
+    return data;
+  } catch (e) {
+    if (saved.cache[path]) return saved.cache[path];
+    throw e;
+  }
+}
+
+let index = { chapters: [] };
+let quiz = null;
+
+async function home() {
+  try { index = await getJSON('questions/index.json'); }
+  catch { app.innerHTML = '<p class="empty">Kunde inte hämta frågorna. Kontrollera nätet och försök igen.</p>'; return; }
+
+  const rows = index.chapters.map(c => {
+    const best = saved.best[c.id];
+    const wrongN = (saved.wrong[c.id] || []).length;
+    return `<button class="card chapter" data-id="${esc(c.id)}">
+      <div><div><strong>Kapitel ${esc(c.number)}</strong> · ${esc(c.title)}</div>
+      <div class="meta">${c.count ? c.count + ' frågor' : ''}${wrongN ? ' · ' + wrongN + ' att repetera' : ''}</div></div>
+      <div class="best">${best != null ? best + ' %' : ''}</div></button>`;
+  }).join('');
+
+  app.innerHTML = `<h1>PsykQuiz</h1>
+    <p class="sub">Gross: Psychology – The Science of Mind and Behaviour</p>
+    ${rows || '<p class="card empty">Inga kapitel inlagda ännu.</p>'}
+    <p class="note">Frågorna uppdateras automatiskt när du har nät.</p>`;
+  app.querySelectorAll('.chapter').forEach(b => b.onclick = () => chapterMenu(b.dataset.id));
+}
+
+async function chapterMenu(id) {
+  const meta = index.chapters.find(c => c.id === id);
+  let data;
+  try { data = await getJSON('questions/' + meta.file); }
+  catch { alertBox('Kunde inte hämta kapitlet.'); return; }
+  const wrongIdx = saved.wrong[id] || [];
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
+    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(meta.title)} · ${data.questions.length} frågor</p>
+    <button class="primary" id="all">Starta quiz</button>
+    ${wrongIdx.length ? `<button class="secondary" id="wrong">Repetera felsvar (${wrongIdx.length})</button>` : ''}`;
+  document.getElementById('back').onclick = home;
+  document.getElementById('all').onclick = () => start(id, data, data.questions.map((_, i) => i));
+  const w = document.getElementById('wrong');
+  if (w) w.onclick = () => start(id, data, wrongIdx.filter(i => i < data.questions.length));
+}
+
+function alertBox(msg) { app.insertAdjacentHTML('afterbegin', `<p class="card empty">${esc(msg)}</p>`); }
+
+function start(id, data, indices) {
+  quiz = { id, data, order: shuffle(indices), pos: 0, right: 0, wrong: [], full: indices.length === data.questions.length };
+  showQuestion();
+}
+
+function showQuestion() {
+  const { data, order, pos } = quiz;
+  const qi = order[pos];
+  const q = data.questions[qi];
+  const opts = shuffle(q.options.map((text, i) => ({ text, correct: i === q.answer })));
+  app.innerHTML = `<div class="topbar"><button class="link" id="quit">‹ Avsluta</button>
+      <span class="count">${pos + 1} / ${order.length}</span></div>
+    <div class="progress"><div style="width:${pos / order.length * 100}%"></div></div>
+    <p class="question">${esc(q.q)}</p>
+    <div id="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${esc(o.text)}</span></button>`).join('')}</div>
+    <div id="after"></div>`;
+  document.getElementById('quit').onclick = () => chapterMenu(quiz.id);
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(+b.dataset.i, opts, qi));
+}
+
+function answer(i, opts, qi) {
+  const q = quiz.data.questions[qi];
+  const ok = opts[i].correct;
+  const buttons = app.querySelectorAll('.opt');
+  buttons.forEach((b, j) => { b.disabled = true; if (opts[j].correct) b.classList.add('correct'); });
+  if (ok) quiz.right++; else { buttons[i].classList.add('wrong'); quiz.wrong.push(qi); }
+
+  // Uppdatera listan med frågor att repetera direkt, så att inget går förlorat om man avbryter.
+  const set = new Set(saved.wrong[quiz.id] || []);
+  ok ? set.delete(qi) : set.add(qi);
+  saved.wrong[quiz.id] = [...set]; store.save(saved);
+
+  const last = quiz.pos === quiz.order.length - 1;
+  document.getElementById('after').innerHTML = `<div class="explain">
+      <div class="verdict ${ok ? 'ok' : 'bad'}">${ok ? 'Rätt!' : 'Fel'}</div>${esc(q.explanation || '')}</div>
+    <button class="primary" id="next">${last ? 'Se resultat' : 'Nästa fråga'}</button>`;
+  document.getElementById('next').onclick = () => { quiz.pos++; last ? results() : showQuestion(); };
+  document.getElementById('next').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function results() {
+  const total = quiz.order.length;
+  const pct = Math.round(quiz.right / total * 100);
+  if (quiz.full) { saved.best[quiz.id] = Math.max(saved.best[quiz.id] ?? 0, pct); store.save(saved); }
+  const msg = pct >= 90 ? 'Utmärkt!' : pct >= 70 ? 'Bra jobbat!' : pct >= 50 ? 'På god väg.' : 'Fortsätt öva.';
+  app.innerHTML = `<div class="card center"><p class="score">${quiz.right} / ${total}</p>
+      <p><strong>${pct} %</strong> · ${msg}</p></div>
+    ${quiz.wrong.length ? `<button class="primary" id="retry">Öva på felsvaren (${quiz.wrong.length})</button>` : ''}
+    <button class="secondary" id="again">Gör om hela kapitlet</button>
+    <button class="secondary" id="home">Till kapitlen</button>`;
+  const r = document.getElementById('retry');
+  if (r) r.onclick = () => start(quiz.id, quiz.data, quiz.wrong);
+  document.getElementById('again').onclick = () => start(quiz.id, quiz.data, quiz.data.questions.map((_, i) => i));
+  document.getElementById('home').onclick = home;
+}
+
+home();
+</script>
+</body>
+</html>
