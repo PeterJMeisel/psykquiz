@@ -1,5 +1,11 @@
 {
   "chapters": [
-    { "id": "ch1", "number": 1, "title": "What is this thing called Psychology?", "file": "kapitel01.json", "count": 34 }
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Vad är psykologi?",
+      "file": "kapitel01.json",
+      "count": 34
+    }
   ]
 }

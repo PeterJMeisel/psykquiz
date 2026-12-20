@@ -57,6 +57,25 @@
   .center { text-align: center; }
   .empty { color: var(--muted); text-align: center; padding: 28px 12px; }
   .note { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 20px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .chip { border: 1.5px solid var(--line); background: var(--card); border-radius: 99px; padding: 8px 16px;
+    font-variant-numeric: tabular-nums; }
+  .chip.on { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
+  .label { font-weight: 600; font-size: 0.95rem; margin: 18px 0 2px; }
+  .hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 8px; }
+  .row { display: flex; gap: 8px; } .row > button { flex: 1; }
+  .details { white-space: pre-line; }
+  .answerbox { border-left: 3px solid var(--ok); padding: 8px 12px; background: var(--ok-bg);
+    border-radius: 0 10px 10px 0; margin: 0 0 14px; font-size: 0.95rem; }
+  textarea, select { width: 100%; font: inherit; color: var(--ink); background: var(--card);
+    border: 1.5px solid var(--line); border-radius: 12px; padding: 12px; }
+  textarea { min-height: 120px; resize: vertical; }
+  .fb { font-size: 0.9rem; } .fb .meta { color: var(--muted); font-size: 0.8rem; }
+  .fb .q { font-weight: 600; margin: 4px 0; }
+  .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 24px); transform: translateX(-50%);
+    background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 99px; font-size: 0.9rem; z-index: 9; }
+  .mastery { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0 2px; }
+  .mastery > div { height: 100%; background: var(--ok); }
 </style>
 </head>
 <body>
@@ -67,28 +86,58 @@
 // PsykQuiz. Frågorna ligger i questions/ som JSON-filer.
 // questions/index.json listar kapitlen. Lägg till ett kapitel genom att
 // lägga en ny fil i mappen och en rad i index.json – appen behöver inte byggas om.
+// Varje fråga har ett fast id (t.ex. "k1-07") som statistik och feedback knyts till.
 // ---------------------------------------------------------------------------
-const STORE_KEY = 'psykquiz.v1';
+const STORE_KEY = 'psykquiz.v2';
+const REPO = 'PeterJMeisel/psykquiz';
 const app = document.getElementById('app');
 const LETTERS = 'ABCD';
+const COUNTS = [5, 10, 15, 20, 0];          // 0 = alla
+const MAX_BOX = 5;                           // nivå 0–5, se weight()
+const FB_TYPES = ['Fel svar markerat som rätt', 'Otydlig eller felaktig fråga', 'Fel eller brist i förklaringen', 'Stavfel eller språk', 'Annat'];
 
 const store = {
   load() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; } },
   save(d) { try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch {} }
 };
 let saved = store.load();
-saved.best ??= {}; saved.wrong ??= {}; saved.cache ??= {};
+saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10;
+// Behåll bästa resultat från den första versionen av appen.
+try { const old = JSON.parse(localStorage.getItem('psykquiz.v1')); if (old?.best) for (const k in old.best) saved.best[k] ??= old.best[k]; } catch {}
+const persist = () => store.save(saved);
 
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const $ = id => document.getElementById(id);
+function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
 
+// --- Viktning -------------------------------------------------------------
+// Varje fråga har en nivå (box) 0–5. Rätt svar höjer nivån ett steg, fel svar
+// sänker den två steg. Sannolikheten att frågan väljs halveras för varje nivå,
+// så en fråga man kan bra (nivå 5) kommer ungefär 32 gånger mer sällan än en ny
+// eller ofta felbesvarad fråga (nivå 0).
+const stat = qid => saved.stats[qid] ??= { box: 0, right: 0, wrong: 0, last: false };
+const weight = qid => Math.pow(0.5, saved.stats[qid]?.box ?? 0);
+function weightedPick(qids, n) {
+  // Viktat urval utan återläggning (Efraimidis–Spirakis).
+  return qids.map(id => ({ id, k: Math.pow(Math.random(), 1 / weight(id)) }))
+    .sort((a, b) => b.k - a.k).slice(0, n).map(x => x.id);
+}
+function record(qid, ok) {
+  const s = stat(qid);
+  if (ok) { s.right++; s.box = Math.min(MAX_BOX, s.box + 1); }
+  else { s.wrong++; s.box = Math.max(0, s.box - 2); }
+  s.last = ok; persist();
+}
+
+// --- Data ------------------------------------------------------------------
 // Hämtar JSON och sparar en kopia, så att appen fungerar även utan nät.
 async function getJSON(path) {
   try {
     const r = await fetch(path + '?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
     const data = await r.json();
-    saved.cache[path] = data; store.save(saved);
+    saved.cache[path] = data; persist();
     return data;
   } catch (e) {
     if (saved.cache[path]) return saved.cache[path];
@@ -105,18 +154,20 @@ async function home() {
 
   const rows = index.chapters.map(c => {
     const best = saved.best[c.id];
-    const wrongN = (saved.wrong[c.id] || []).length;
     return `<button class="card chapter" data-id="${esc(c.id)}">
       <div><div><strong>Kapitel ${esc(c.number)}</strong> · ${esc(c.title)}</div>
-      <div class="meta">${c.count ? c.count + ' frågor' : ''}${wrongN ? ' · ' + wrongN + ' att repetera' : ''}</div></div>
+      <div class="meta">${c.count ? c.count + ' frågor' : ''}</div></div>
       <div class="best">${best != null ? best + ' %' : ''}</div></button>`;
   }).join('');
+  const fbN = saved.feedback.filter(f => !f.sent).length;
 
   app.innerHTML = `<h1>PsykQuiz</h1>
     <p class="sub">Gross: Psychology – The Science of Mind and Behaviour</p>
     ${rows || '<p class="card empty">Inga kapitel inlagda ännu.</p>'}
+    <button class="secondary" id="fb">Min feedback${saved.feedback.length ? ` (${saved.feedback.length}${fbN ? `, ${fbN} ej skickade` : ''})` : ''}</button>
     <p class="note">Frågorna uppdateras automatiskt när du har nät.</p>`;
   app.querySelectorAll('.chapter').forEach(b => b.onclick = () => chapterMenu(b.dataset.id));
+  $('fb').onclick = feedbackList;
 }
 
 async function chapterMenu(id) {
@@ -124,73 +175,194 @@ async function chapterMenu(id) {
   let data;
   try { data = await getJSON('questions/' + meta.file); }
   catch { alertBox('Kunde inte hämta kapitlet.'); return; }
-  const wrongIdx = saved.wrong[id] || [];
+  const qs = data.questions;
+  const ids = qs.map(q => q.id);
+  const wrongIds = ids.filter(q => saved.stats[q] && !saved.stats[q].last);
+  const mastered = ids.filter(q => (saved.stats[q]?.box ?? 0) >= 3).length;
+  const seen = ids.filter(q => saved.stats[q]).length;
+
+  const renderChips = () => COUNTS.filter(n => n === 0 || n < qs.length).map(n =>
+    `<button class="chip ${saved.count === n ? 'on' : ''}" data-n="${n}">${n === 0 ? `Alla (${qs.length})` : n}</button>`).join('');
+
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
-    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(meta.title)} · ${data.questions.length} frågor</p>
-    <button class="primary" id="all">Starta quiz</button>
-    ${wrongIdx.length ? `<button class="secondary" id="wrong">Repetera felsvar (${wrongIdx.length})</button>` : ''}`;
-  document.getElementById('back').onclick = home;
-  document.getElementById('all').onclick = () => start(id, data, data.questions.map((_, i) => i));
-  const w = document.getElementById('wrong');
-  if (w) w.onclick = () => start(id, data, wrongIdx.filter(i => i < data.questions.length));
+    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(data.title || meta.title)} · ${qs.length} frågor</p>
+    <div class="card">
+      <div class="label" style="margin-top:0">Antal frågor</div>
+      <div class="chips" id="chips">${renderChips()}</div>
+      <button class="primary" id="all">Starta quiz</button>
+      ${wrongIds.length ? `<button class="secondary" id="wrong">Repetera senaste felsvar (${wrongIds.length})</button>` : ''}
+    </div>
+    <div class="card">
+      <div><strong>${mastered}</strong> av ${qs.length} frågor sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte fått än` : ''}</div>
+      <div class="mastery"><div style="width:${mastered / qs.length * 100}%"></div></div>
+      <p class="hint" style="margin-top:8px">Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.</p>
+      ${seen ? '<button class="link" id="reset">Nollställ statistiken för kapitlet</button>' : ''}
+    </div>`;
+  $('back').onclick = home;
+  const bindChips = () => app.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+    saved.count = +b.dataset.n; persist(); $('chips').innerHTML = renderChips(); bindChips();
+  });
+  bindChips();
+  $('all').onclick = () => start(id, data, ids, saved.count);
+  if ($('wrong')) $('wrong').onclick = () => start(id, data, wrongIds, 0);
+  if ($('reset')) $('reset').onclick = () => {
+    if (!confirm('Nollställa statistiken för kapitel ' + meta.number + '?')) return;
+    ids.forEach(q => delete saved.stats[q]); persist(); chapterMenu(id);
+  };
 }
 
 function alertBox(msg) { app.insertAdjacentHTML('afterbegin', `<p class="card empty">${esc(msg)}</p>`); }
 
-function start(id, data, indices) {
-  quiz = { id, data, order: shuffle(indices), pos: 0, right: 0, wrong: [], full: indices.length === data.questions.length };
+// ids: frågor att välja bland. n: antal (0 = alla).
+function start(id, data, ids, n) {
+  const count = n && n < ids.length ? n : ids.length;
+  const byId = Object.fromEntries(data.questions.map(q => [q.id, q]));
+  quiz = { id, data, byId, ids, n, order: shuffle(weightedPick(ids, count)), pos: 0, right: 0, wrong: [],
+           full: count === data.questions.length, current: null };
   showQuestion();
 }
 
 function showQuestion() {
-  const { data, order, pos } = quiz;
-  const qi = order[pos];
-  const q = data.questions[qi];
+  const q = quiz.byId[quiz.order[quiz.pos]];
   const opts = shuffle(q.options.map((text, i) => ({ text, correct: i === q.answer })));
-  app.innerHTML = `<div class="topbar"><button class="link" id="quit">‹ Avsluta</button>
-      <span class="count">${pos + 1} / ${order.length}</span></div>
-    <div class="progress"><div style="width:${pos / order.length * 100}%"></div></div>
-    <p class="question">${esc(q.q)}</p>
-    <div id="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${esc(o.text)}</span></button>`).join('')}</div>
-    <div id="after"></div>`;
-  document.getElementById('quit').onclick = () => chapterMenu(quiz.id);
-  app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(+b.dataset.i, opts, qi));
+  quiz.current = { q, opts, chosen: null };
+  renderQuestion();
 }
 
-function answer(i, opts, qi) {
-  const q = quiz.data.questions[qi];
-  const ok = opts[i].correct;
-  const buttons = app.querySelectorAll('.opt');
-  buttons.forEach((b, j) => { b.disabled = true; if (opts[j].correct) b.classList.add('correct'); });
-  if (ok) quiz.right++; else { buttons[i].classList.add('wrong'); quiz.wrong.push(qi); }
+function renderQuestion() {
+  const { q, opts, chosen } = quiz.current;
+  const { order, pos } = quiz;
+  const answered = chosen !== null;
+  app.innerHTML = `<div class="topbar"><button class="link" id="quit">‹ Avsluta</button>
+      <span class="count">${pos + 1} / ${order.length}</span></div>
+    <div class="progress"><div style="width:${(pos + (answered ? 1 : 0)) / order.length * 100}%"></div></div>
+    <p class="question">${esc(q.q)}</p>
+    <div id="opts">${opts.map((o, i) => {
+      const cls = answered ? (o.correct ? 'correct' : i === chosen ? 'wrong' : '') : '';
+      return `<button class="opt ${cls}" data-i="${i}" ${answered ? 'disabled' : ''}><span class="letter">${LETTERS[i]}</span><span>${esc(o.text)}</span></button>`;
+    }).join('')}</div>
+    <div id="after"></div>`;
+  $('quit').onclick = () => chapterMenu(quiz.id);
+  if (!answered) { app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(+b.dataset.i)); return; }
 
-  // Uppdatera listan med frågor att repetera direkt, så att inget går förlorat om man avbryter.
-  const set = new Set(saved.wrong[quiz.id] || []);
-  ok ? set.delete(qi) : set.add(qi);
-  saved.wrong[quiz.id] = [...set]; store.save(saved);
-
-  const last = quiz.pos === quiz.order.length - 1;
-  document.getElementById('after').innerHTML = `<div class="explain">
-      <div class="verdict ${ok ? 'ok' : 'bad'}">${ok ? 'Rätt!' : 'Fel'}</div>${esc(q.explanation || '')}</div>
+  const ok = opts[chosen].correct;
+  const last = pos === order.length - 1;
+  $('after').innerHTML = `<div class="explain">
+      <div class="verdict ${ok ? 'ok' : 'bad'}">${ok ? 'Rätt!' : 'Fel'}</div>${esc(q.explanation)}</div>
+    <div class="row">
+      ${q.details ? '<button class="secondary" id="more">Mer info</button>' : ''}
+      <button class="secondary" id="give">Ge feedback</button>
+    </div>
     <button class="primary" id="next">${last ? 'Se resultat' : 'Nästa fråga'}</button>`;
-  document.getElementById('next').onclick = () => { quiz.pos++; last ? results() : showQuestion(); };
-  document.getElementById('next').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  if ($('more')) $('more').onclick = moreInfo;
+  $('give').onclick = () => feedbackForm(q, renderQuestion);
+  $('next').onclick = () => { quiz.pos++; last ? results() : showQuestion(); };
+}
+
+function answer(i) {
+  const cur = quiz.current;
+  cur.chosen = i;
+  const ok = cur.opts[i].correct;
+  if (ok) quiz.right++; else quiz.wrong.push(cur.q.id);
+  record(cur.q.id, ok);
+  renderQuestion();
+  $('next').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function moreInfo() {
+  const { q } = quiz.current;
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka till frågan</button></div>
+    <h2>${esc(q.q)}</h2>
+    <div class="answerbox"><strong>Rätt svar:</strong> ${esc(q.options[q.answer])}</div>
+    <div class="card details">${esc(q.details)}</div>
+    <button class="secondary" id="give">Ge feedback på frågan</button>
+    <button class="primary" id="back2">Tillbaka till frågan</button>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = $('back2').onclick = () => { renderQuestion(); window.scrollTo(0, 0); };
+  $('give').onclick = () => feedbackForm(q, moreInfo);
 }
 
 function results() {
   const total = quiz.order.length;
   const pct = Math.round(quiz.right / total * 100);
-  if (quiz.full) { saved.best[quiz.id] = Math.max(saved.best[quiz.id] ?? 0, pct); store.save(saved); }
+  if (quiz.full) { saved.best[quiz.id] = Math.max(saved.best[quiz.id] ?? 0, pct); persist(); }
   const msg = pct >= 90 ? 'Utmärkt!' : pct >= 70 ? 'Bra jobbat!' : pct >= 50 ? 'På god väg.' : 'Fortsätt öva.';
   app.innerHTML = `<div class="card center"><p class="score">${quiz.right} / ${total}</p>
       <p><strong>${pct} %</strong> · ${msg}</p></div>
     ${quiz.wrong.length ? `<button class="primary" id="retry">Öva på felsvaren (${quiz.wrong.length})</button>` : ''}
-    <button class="secondary" id="again">Gör om hela kapitlet</button>
-    <button class="secondary" id="home">Till kapitlen</button>`;
-  const r = document.getElementById('retry');
-  if (r) r.onclick = () => start(quiz.id, quiz.data, quiz.wrong);
-  document.getElementById('again').onclick = () => start(quiz.id, quiz.data, quiz.data.questions.map((_, i) => i));
-  document.getElementById('home').onclick = home;
+    <button class="secondary" id="again">Nytt quiz med ${total} frågor</button>
+    <button class="secondary" id="menu">Till kapitlet</button>`;
+  if ($('retry')) $('retry').onclick = () => start(quiz.id, quiz.data, quiz.wrong, 0);
+  $('again').onclick = () => start(quiz.id, quiz.data, quiz.data.questions.map(q => q.id), total);
+  $('menu').onclick = () => chapterMenu(quiz.id);
+}
+
+// --- Feedback --------------------------------------------------------------
+// Feedback sparas alltid i telefonen. Den kan sedan skickas som ett ärende
+// (issue) på GitHub, där den kan användas för att rätta frågorna.
+function feedbackForm(q, back) {
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
+    <h2>Feedback på frågan</h2>
+    <p class="hint">${esc(q.q)}</p>
+    <div class="label">Vad gäller det?</div>
+    <select id="type">${FB_TYPES.map(t => `<option>${esc(t)}</option>`).join('')}</select>
+    <div class="label">Beskriv</div>
+    <textarea id="text" placeholder="T.ex. vad som är fel och vad det borde vara, gärna med sidnummer i boken."></textarea>
+    <button class="primary" id="send">Spara och skicka</button>
+    <button class="secondary" id="save">Spara bara i telefonen</button>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = back;
+  const make = () => {
+    const text = $('text').value.trim();
+    if (!text) { toast('Skriv något först'); return null; }
+    const f = { at: new Date().toISOString(), chapter: quiz.id, qid: q.id, question: q.q, type: $('type').value, text, sent: false };
+    saved.feedback.push(f); persist(); return f;
+  };
+  $('save').onclick = () => { if (make()) { toast('Feedback sparad'); back(); } };
+  $('send').onclick = () => { const f = make(); if (f) { sendToGitHub([f]); back(); } };
+}
+
+function fbText(f) {
+  return `Fråga ${f.qid} (${f.chapter}): ${f.question}\nTyp: ${f.type}\nDatum: ${f.at.slice(0, 10)}\n\n${f.text}`;
+}
+
+function sendToGitHub(list) {
+  const title = list.length === 1 ? `Feedback ${list[0].qid}: ${list[0].type}` : `Feedback på ${list.length} frågor`;
+  let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från PsykQuiz_';
+  if (body.length > 6000) body = body.slice(0, 6000) + '\n\n[avkortad]';
+  const url = `https://github.com/${REPO}/issues/new?labels=feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  list.forEach(f => f.sent = true); persist();
+  const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  toast('Öppnar GitHub – tryck "Create" där för att skicka');
+}
+
+function feedbackList() {
+  const list = saved.feedback;
+  const unsent = list.filter(f => !f.sent);
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
+    <h1>Min feedback</h1>
+    <p class="sub">Feedback sparas i telefonen. Skicka den till GitHub, eller kopiera och klistra in den till den som rättar frågorna.</p>
+    ${list.length ? `
+      ${unsent.length ? `<button class="primary" id="sendall">Skicka ej skickade (${unsent.length})</button>` : ''}
+      <button class="secondary" id="copy">Kopiera all feedback</button>
+      <div style="margin-top:14px">${list.map((f, i) => `<div class="card fb">
+        <div class="meta">${esc(f.qid)} · ${esc(f.at.slice(0, 10))} · ${f.sent ? 'skickad' : 'ej skickad'}</div>
+        <div class="q">${esc(f.question)}</div>
+        <div><em>${esc(f.type)}</em></div><div>${esc(f.text)}</div>
+        <button class="link" data-del="${i}">Ta bort</button></div>`).reverse().join('')}</div>`
+      : '<p class="card empty">Du har inte skrivit någon feedback än. Tryck "Ge feedback" efter att du svarat på en fråga.</p>'}`;
+  $('back').onclick = home;
+  if ($('sendall')) $('sendall').onclick = () => { sendToGitHub(unsent); feedbackList(); };
+  if ($('copy')) $('copy').onclick = async () => {
+    const text = list.map(fbText).join('\n\n---\n\n');
+    try { await navigator.clipboard.writeText(text); toast('Kopierat'); }
+    catch { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Kopierat'); }
+  };
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
+    if (!confirm('Ta bort den här feedbacken?')) return;
+    list.splice(+b.dataset.del, 1); persist(); feedbackList();
+  });
 }
 
 home();

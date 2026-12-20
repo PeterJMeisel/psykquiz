@@ -28,11 +28,26 @@ Utan nät visar appen den version som byggdes in i APK-filen.
 
 ```json
 { "chapter": 2, "title": "...", "questions": [
-  { "q": "Frågan", "options": ["A", "B", "C", "D"], "answer": 0, "explanation": "Varför" }
+  { "id": "k2-01", "q": "Frågan", "options": ["A", "B", "C", "D"], "answer": 0,
+    "explanation": "Kort förklaring som visas direkt efter svaret",
+    "details": "Längre förklaring som visas under Mer info" }
 ] }
 ```
 
 `answer` är numret på rätt alternativ räknat från 0. Appen blandar ordningen på både frågor och svar.
+`id` ska vara unikt och aldrig ändras, eftersom statistiken (viktningen) och feedbacken knyts till det.
+Byt därför inte id när du rättar en fråga, och återanvänd inte ett id för en ny fråga.
+
+## Viktning
+
+Varje fråga har en nivå 0–5 i telefonen. Rätt svar höjer nivån ett steg, fel svar sänker den två.
+Chansen att frågan väljs halveras för varje nivå, så en fråga man kan bra kommer upp mer sällan.
+
+## Feedback
+
+Efter varje svar finns knappen "Ge feedback". Feedbacken sparas i telefonen och kan skickas som ett
+ärende (issue) med etiketten `feedback` i det här repot. Under "Min feedback" på startsidan går den
+också att kopiera. Ärendena används sedan för att rätta frågorna i `www/questions/`.
 
 ## Om signeringen
 

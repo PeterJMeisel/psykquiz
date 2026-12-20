@@ -1,380 +1,449 @@
 {
   "chapter": 1,
-  "title": "What is this thing called Psychology?",
+  "title": "Vad är psykologi?",
+  "source": "Gross: Psychology – The Science of Mind and Behaviour, 7:e uppl., kapitel 1",
   "questions": [
     {
-      "q": "Why is 1879 usually given as the year Psychology became a separate discipline?",
+      "id": "k1-01",
+      "q": "Varför anges 1879 oftast som året då psykologin blev en egen vetenskap?",
       "options": [
-        "Wundt opened the first psychological laboratory in Leipzig",
-        "James published his definition of Psychology as the science of mental life",
-        "Freud first published his psychoanalytic theory of personality",
-        "Watson published his behaviourist manifesto in the USA"
+        "Wundt öppnade det första psykologiska laboratoriet i Leipzig",
+        "James publicerade sin definition av psykologi som vetenskapen om själslivet",
+        "Freud publicerade för första gången sin psykoanalytiska personlighetsteori",
+        "Watson publicerade sitt behavioristiska manifest i USA"
       ],
       "answer": 0,
-      "explanation": "Wundt's laboratory in Leipzig (1879) marks the start. James wrote in 1890, Freud published in 1900 and Watson in 1913."
+      "explanation": "Wundts laboratorium i Leipzig (1879) markerar starten. James skrev 1890, Freud publicerade 1900 och Watson 1913.",
+      "details": "Ordet psykologi kommer från grekiskans psyche (själ, sinne) och logos (kunskap, lära), alltså bokstavligen \"läran om själen\". Filosofer hade diskuterat sinnet i tusentals år, men 1879 öppnade fysiologen Wilhelm Wundt det första psykologiska laboratoriet vid universitetet i Leipzig. Där studerades själsliga processer för första gången med vetenskapliga metoder under kontrollerade förhållanden. Därför räknas 1879 som psykologins födelseår som självständig disciplin.\n\nDe felaktiga alternativen gäller senare händelser: William James definierade psykologin som \"the Science of Mental Life\" 1890, Freud publicerade sin psykoanalytiska teori 1900 och John B. Watson lanserade behaviorismen 1913. Ett bra minnesstöd är ordningen Wundt (1879) → James (1890) → Freud (1900) → Watson (1913)."
     },
     {
-      "q": "What mainly separated Wundt's 'new Psychology' from its parent discipline, philosophy?",
+      "id": "k1-02",
+      "q": "Vad skilde främst Wundts \"nya psykologi\" från dess moderdisciplin, filosofin?",
       "options": [
-        "Its focus on the unconscious mind rather than conscious experience",
-        "Its emphasis on measurement and control under standardised conditions",
-        "Its rejection of the mind as a topic worth studying",
-        "Its reliance on studying non-human animals instead of people"
+        "Dess fokus på det omedvetna snarare än på medveten upplevelse",
+        "Dess betoning på mätning och kontroll under standardiserade förhållanden",
+        "Att den avvisade sinnet som ett ämne värt att studera",
+        "Att den studerade djur i stället för människor"
       ],
       "answer": 1,
-      "explanation": "Philosophers had discussed the mind for millennia. What was new was applying scientific methods: the same surroundings, stimuli and instructions for each participant."
+      "explanation": "Filosofer hade diskuterat sinnet i årtusenden. Det nya var de vetenskapliga metoderna: samma miljö, stimuli och instruktioner för varje deltagare.",
+      "details": "Wundt och hans medarbetare ville undersöka sinnet genom introspektion, men det avgörande var hur de gjorde det. De mätte och registrerade resultaten under kontrollerade förhållanden: samma fysiska miljö, samma stimulus (till exempel en tickande metronom) och samma muntliga instruktioner till varje deltagare. Denna betoning på mätning och kontroll är vad boken pekar ut som skiljelinjen mellan den nya psykologin och filosofin.\n\nAlternativet om det omedvetna hör till Freud, inte Wundt. Att avvisa sinnet som studieobjekt var Watsons linje, och djurstudier förknippas med behaviorismen och den jämförande psykologin. Wundt studerade tvärtom människors medvetna upplevelser."
     },
     {
-      "q": "Structuralism aimed to:",
+      "id": "k1-03",
+      "q": "Vad var strukturalismens mål?",
       "options": [
-        "Explain behaviour solely through conditioning and observable responses",
-        "Show that perception is organised into wholes that cannot be reduced",
-        "Break conscious thought down into its basic elements through introspection",
-        "Model the mind as an information-processing system like a computer"
+        "Att förklara beteende enbart genom betingning och observerbara reaktioner",
+        "Att visa att perceptionen organiseras i helheter som inte kan delas upp",
+        "Att bryta ner medvetet tänkande i dess grundelement med hjälp av introspektion",
+        "Att beskriva sinnet som ett informationsbearbetande system likt en dator"
       ],
       "answer": 2,
-      "explanation": "Structuralism used introspection to analyse conscious thought into basic elements, much as chemists break compounds into elements."
+      "explanation": "Strukturalismen använde introspektion för att dela upp medvetet tänkande i grundelement, ungefär som kemister delar upp föreningar i grundämnen.",
+      "details": "Introspektion (inåtskådning) innebär att man iakttar och analyserar sina egna medvetna mentala processer. Wundts mål var att analysera medvetet tänkande i dess grundelement och perceptionen i dess beståndsdelar, förnimmelserna (sensations). Jämförelsen i boken är kemin: precis som kemister bryter ner föreningar i grundämnen ville strukturalisterna kartlägga medvetandets struktur. Därav namnet strukturalism (structuralism).\n\nDe andra alternativen beskriver andra skolor: betingning och observerbart beteende är behaviorism, helheter som inte kan delas upp är gestaltpsykologi (som just var en reaktion mot strukturalismen), och datorliknelsen hör till kognitiv psykologi."
     },
     {
-      "q": "What was Watson's central objection to introspection?",
+      "id": "k1-04",
+      "q": "Vad var Watsons huvudsakliga invändning mot introspektion?",
       "options": [
-        "It was too time-consuming to be practical in a laboratory",
-        "It ignored the role of the unconscious mind in behaviour",
-        "It relied too heavily on studying non-human animals",
-        "Its results are subjective and can never be proved or disproved"
+        "Den var för tidskrävande för att fungera i ett laboratorium",
+        "Den bortsåg från det omedvetnas roll för beteendet",
+        "Den byggde för mycket på studier av djur",
+        "Dess resultat är subjektiva och kan aldrig bevisas eller motbevisas"
       ],
       "answer": 3,
-      "explanation": "Only the individual can observe their own mental processes, so if two people give different introspective reports there is no objective way to decide who is right."
+      "explanation": "Bara individen själv kan iaktta sina mentala processer. Om två personer ger olika introspektiva beskrivningar finns inget objektivt sätt att avgöra vem som har rätt.",
+      "details": "I början av 1900-talet ifrågasattes introspektionens giltighet och nytta, framför allt av den amerikanske psykologen John B. Watson. Hans argument var att introspektionens resultat aldrig kan bevisas eller motbevisas. Om två personer ger olika beskrivningar av sina inre processer finns det inget objektivt sätt att avgöra vems som stämmer, eftersom bara individen själv har tillgång till sitt medvetande.\n\nWatsons slutsats (1913) var att psykologin borde begränsa sig till beteende, eftersom bara beteende kan mätas och observeras av fler än en person. Kritiken handlade alltså om objektivitet och vetenskaplighet, inte om tidsåtgång. Det omedvetna var Freuds område, och djurstudier var snarare något behaviorismen själv förespråkade."
     },
     {
-      "q": "Which definition of Psychology is most clearly a behaviourist one?",
+      "id": "k1-05",
+      "q": "Vilken definition av psykologi är tydligast behavioristisk?",
       "options": [
-        "'The division of Natural Science which takes human behaviour – the doings and sayings – as its subject matter'",
-        "'The Science of Mental Life, both of its phenomena and of their conditions'",
-        "'The scientific study of people, the mind and behaviour'",
-        "'The scientific study of behaviour, including processes that can only be inferred, such as thoughts and dreams'"
+        "\"Den del av naturvetenskapen som har mänskligt beteende – det vi gör och säger – som sitt studieobjekt\"",
+        "\"Vetenskapen om själslivet, både dess fenomen och deras villkor\"",
+        "\"Det vetenskapliga studiet av människor, sinnet och beteende\"",
+        "\"Det vetenskapliga studiet av beteende, inklusive processer som bara kan härledas, som tankar och drömmar\""
       ],
       "answer": 0,
-      "explanation": "Watson (1919) limited Psychology to observable behaviour. James (1890) focused on mental life, the BPS definition includes the mind, and Clark and Miller (1970) include inferred processes."
+      "explanation": "Det är Watsons definition från 1919. Den nämner bara beteende och lämnar ingen plats för mentala processer.",
+      "details": "Bokens fyra definitioner speglar psykologins historia:\n\n• James (1890): \"the Science of Mental Life\" – fokus på medvetandet, i Wundts anda.\n• Watson (1919): \"that division of Natural Science which takes human behaviour – the doings and sayings, both learned and unlearned – as its subject matter\" – ren behaviorism.\n• Clark och Miller (1970): beteende, men också processer som bara kan härledas, som tankar och drömmar – en blandning av behaviorism och kognitiv psykologi.\n• BPS (British Psychological Society): \"the scientific study of people, the mind and behaviour\" – dagens breda definition.\n\nDet som gör Watsons definition behavioristisk är att den placerar psykologin inom naturvetenskapen och bara talar om observerbara handlingar, det vi gör och säger. Privata, oåtkomliga mentala processer hade enligt Watson ingen plats i en verkligt vetenskaplig psykologi."
     },
     {
-      "q": "According to Watson, how should people be studied?",
+      "id": "k1-06",
+      "q": "Hur skulle människor studeras enligt Watson?",
       "options": [
-        "Through in-depth analysis of their dreams, memories and unconscious motives",
-        "As complex animals, using the same objective methods as chemistry and physics",
-        "Through carefully trained introspection of their own perceptions and sensations",
-        "As information processors whose mental programs can be inferred"
+        "Genom djupgående analys av drömmar, minnen och omedvetna motiv",
+        "Som komplexa djur, med samma objektiva metoder som i kemi och fysik",
+        "Genom noggrant tränad introspektion av egna perceptioner och förnimmelser",
+        "Som informationsbearbetare vars mentala program kan härledas"
       ],
       "answer": 1,
-      "explanation": "Watson thought Psychology could only be scientific by copying the natural sciences and their objective methods."
+      "explanation": "Watson ville att psykologin skulle efterlikna naturvetenskaperna och betrakta människor som komplexa djur.",
+      "details": "Watsons behaviorism ersatte i stort sett introspektionismen. Han förespråkade att människor skulle betraktas som komplexa djur och studeras med samma vetenskapliga metoder som används i kemi och fysik. För Watson var det enda sättet för psykologin att göra anspråk på att vara vetenskaplig att efterlikna naturvetenskaperna och använda objektiva metoder.\n\nBehaviorismen dominerade, särskilt i USA, i ungefär 40 år. Betoningen på inlärning i form av betingning gjorde inlärning till ett av psykologins centrala forskningsområden.\n\nDe andra alternativen motsvarar psykoanalysen (drömmar och omedvetna motiv), strukturalismen (introspektion) och den kognitiva psykologin (informationsbearbetning), alltså precis de inriktningar Watson tog avstånd från eller som kom efter honom."
     },
     {
-      "q": "Both the Gestalt school and Freud's psychoanalytic theory are presented as:",
+      "id": "k1-07",
+      "q": "Hur beskrivs både gestaltskolan och Freuds psykoanalytiska teori i kapitlet?",
       "options": [
-        "Developments that grew directly out of Watson's behaviourism",
-        "Approaches mainly concerned with perceptual organisation",
-        "Alternatives or reactions to the dominant approaches of their time",
-        "Early versions of cognitive science based on the computer analogy"
+        "Som inriktningar som växte direkt fram ur Watsons behaviorism",
+        "Som inriktningar som främst handlade om perceptuell organisation",
+        "Som alternativ eller reaktioner mot sin tids dominerande inriktningar",
+        "Som tidiga former av kognitionsvetenskap byggda på datorliknelsen"
       ],
       "answer": 2,
-      "explanation": "Freud's theory was a major alternative to behaviourism. The Gestalt school reacted against both structuralism and behaviourism."
+      "explanation": "Freuds teori var en stor utmaning och ett alternativ till behaviorismen. Gestaltskolan var en reaktion mot både strukturalismen och behaviorismen.",
+      "details": "I bokens Box 1.1 beskrivs två inriktningar som gick emot strömmen:\n\n• Sigmund Freud, neurolog i Wien, publicerade 1900 sin psykoanalytiska personlighetsteori där det omedvetna spelar en avgörande roll. Parallellt utvecklade han behandlingsformen psykoanalys. Teorin är grunden för det psykodynamiska perspektivet och var en utmaning och ett viktigt alternativ till behaviorismen.\n• Gestaltskolan växte fram på 1920-talet i Österrike och Tyskland som en reaktion mot både strukturalismen och behaviorismen. Gestaltpsykologerna intresserade sig främst för perception och menade att den inte kunde brytas ner i delar.\n\nBara gestaltskolan handlade om perception, och ingen av dem byggde på behaviorismen eller datorliknelsen. Det gemensamma är att båda var motreaktioner."
     },
     {
-      "q": "The Gestalt principle 'the whole is greater than the sum of its parts' was a direct challenge to:",
+      "id": "k1-08",
+      "q": "Gestaltprincipen \"helheten är mer än summan av delarna\" var en direkt utmaning mot:",
       "options": [
-        "The psychodynamic idea that an unconscious mind drives behaviour",
-        "The lifespan approach in Developmental Psychology",
-        "The use of the computer analogy to explain human cognitive processes",
-        "Wundt's attempt to break perception down into constituent sensations"
+        "Den psykodynamiska idén att ett omedvetet sinne styr beteendet",
+        "Livsloppsperspektivet inom utvecklingspsykologin",
+        "Användningen av datorliknelsen för att förklara kognitiva processer",
+        "Wundts försök att bryta ner perceptionen i enskilda förnimmelser"
       ],
       "answer": 3,
-      "explanation": "The Gestalt psychologists argued that perceptions cannot be broken down in the way Wundt proposed, or in the way behaviourists broke down behaviour."
+      "explanation": "Gestaltpsykologerna menade att perceptioner inte kan brytas ner på det sätt Wundt föreslog.",
+      "details": "Strukturalismen ville dela upp perceptionen i sina beståndsdelar, förnimmelserna. Gestaltpsykologerna hävdade motsatsen: vi uppfattar helheter, och helheten har egenskaper som inte finns i delarna. En melodi är till exempel fortfarande samma melodi om den spelas i en annan tonart, trots att varje enskild ton har bytts ut.\n\nGestaltpsykologerna formulerade flera \"lagar\" eller principer för perceptuell organisation som har gett ett bestående bidrag till förståelsen av perceptionen. Principen riktade sig också mot behavioristernas sätt att bryta ner beteende i små enheter.\n\nDe övriga alternativen gäller inriktningar som antingen fanns parallellt (psykoanalysen) eller kom långt senare (datorliknelsen på 1950-talet, livsloppsperspektivet under de senaste decennierna)."
     },
     {
-      "q": "Why did many psychologists in the late 1950s turn to the work of computer scientists?",
+      "id": "k1-09",
+      "q": "Varför vände sig många psykologer till datavetenskapen i slutet av 1950-talet?",
       "options": [
-        "To study complex behaviours that learning theory had neglected or oversimplified",
-        "To replace laboratory experiments with field studies of everyday behaviour",
-        "To give more weight to unconscious motives and early childhood experience",
-        "To prove that introspection could be made objective and replicable"
+        "För att studera komplexa beteenden som inlärningsteorin hade försummat eller förenklat",
+        "För att ersätta laboratorieexperiment med fältstudier av vardagsbeteende",
+        "För att ge mer vikt åt omedvetna motiv och tidiga barndomsupplevelser",
+        "För att bevisa att introspektion kunde göras objektiv och upprepningsbar"
       ],
       "answer": 0,
-      "explanation": "Complex processes such as memory, problem-solving and language had been neglected or oversimplified by conditioning theory. Computer science offered a new way to model them."
+      "explanation": "Behaviorismens betingningsteori hade lämnat komplexa mentala processer utanför. Datavetenskapen gav ett sätt att studera dem igen.",
+      "details": "I slutet av 1950-talet började många brittiska och amerikanska psykologer intressera sig för datavetarnas arbete. De ville förstå mer komplexa beteenden som de ansåg att inlärningsteorin (betingning) antingen hade försummat helt eller förenklat kraftigt. Det var samma saker som Wundt, James och andra tidiga psykologer hade kallat \"sinnet\" eller mentala processer.\n\nNu kallades de kognition eller kognitiva processer: alla sätt på vilka vi lär känna världen omkring oss, hur vi tar in, behåller och plockar fram information genom perception, uppmärksamhet, minne, problemlösning, beslutsfattande, språk och tänkande. Kognitiva psykologer ser människan som en informationsbearbetare, och mänskliga kognitiva processer jämförs med datorprogram (datorliknelsen). Detta brukar kallas den kognitiva revolutionen, och kognitiv psykologi ingår idag i kognitionsvetenskapen som växte fram i slutet av 1970-talet."
     },
     {
-      "q": "How do cognitive processes count as acceptable scientific subject matter, even though they cannot be directly observed?",
+      "id": "k1-10",
+      "q": "Hur kan kognitiva processer räknas som godtagbart vetenskapligt studieobjekt, trots att de inte kan observeras direkt?",
       "options": [
-        "They can be measured directly through introspection carried out under controlled laboratory conditions",
-        "They can be inferred from public performance, such as memory tests and problem-solving tasks",
-        "They are identical to brain activity, so they can be recorded with brain scans",
-        "Watson showed that thinking is simply a form of verbal behaviour, which can be observed"
+        "De kan mätas direkt genom introspektion under kontrollerade laboratorieförhållanden",
+        "De kan härledas från offentliga prestationer, som minnestest och problemlösningsuppgifter",
+        "De är identiska med hjärnaktivitet och kan därför registreras med hjärnavbildning",
+        "Watson visade att tänkande bara är en form av verbalt beteende som kan observeras"
       ],
       "answer": 1,
-      "explanation": "The processes themselves stay inaccessible, but they can be studied indirectly through what people say and do, as long as they are made 'public'."
+      "explanation": "Processerna själva är dolda, men det människor säger och gör i exempelvis minnestest är offentligt och kan studeras av andra.",
+      "details": "Kognitiva processer kan bara härledas (infereras) från vad en person gör. De kan inte observeras bokstavligt eller direkt. Ändå godtas de idag som giltigt studieobjekt för psykologin, förutsatt att de kan göras \"offentliga\", som i minnestest eller problemlösningsuppgifter. Det människor säger och gör är alltså helt godtagbara informationskällor om deras kognitiva processer, men processerna själva förblir oåtkomliga för betraktaren, som bara kan studera dem indirekt.\n\nDetta löser Watsons invändning: forskningen bygger inte på subjektiva självrapporter (introspektion) utan på prestationer som flera personer kan observera och mäta. Att likställa tankar med hjärnaktivitet eller med verbalt beteende är påståenden som boken inte gör."
     },
     {
-      "q": "Clark and Miller's (1970) definition of Psychology reflects the combined influence of:",
+      "id": "k1-11",
+      "q": "Clark och Millers definition av psykologi (1970) speglar det sammantagna inflytandet från:",
       "options": [
-        "Structuralism and Gestalt Psychology",
-        "Psychoanalysis and the lifespan approach",
-        "Behaviourism and Cognitive Psychology",
-        "Comparative Psychology and evolutionary theory"
+        "Strukturalism och gestaltpsykologi",
+        "Psykoanalys och livsloppsperspektivet",
+        "Behaviorism och kognitiv psykologi",
+        "Jämförande psykologi och evolutionsteori"
       ],
       "answer": 2,
-      "explanation": "It calls Psychology the scientific study of behaviour (behaviourist), but includes inferred processes such as thoughts and dreams (cognitive)."
+      "explanation": "Definitionen talar om observerbart beteende (behaviorism) men också om processer som bara kan härledas, som tankar (kognitiv psykologi).",
+      "details": "Clark och Miller (1970) definierade psykologi som \"det vetenskapliga studiet av beteende\". Studieobjektet omfattar både observerbara beteendeprocesser, som gester, tal och fysiologiska förändringar, och processer som bara kan härledas, som tankar och drömmar.\n\nDefinitionen är en kompromiss mellan två epoker. Formuleringen \"det vetenskapliga studiet av beteende\" och betoningen på det observerbara kommer från behaviorismen. Att inkludera tankar och andra processer som bara kan härledas är kognitiv psykologis bidrag efter den kognitiva revolutionen. Boken pekar uttryckligen på detta som ett exempel på hur båda inriktningarna har påverkat hur psykologin definieras."
     },
     {
-      "q": "A study investigating how memory processes affect eyewitness testimony, with the aim of improving police procedures, is best described as:",
+      "id": "k1-12",
+      "q": "En studie av hur minnesprocesser påverkar vittnesmål, med syftet att förbättra polisens arbetssätt, beskrivs bäst som:",
       "options": [
-        "Pure research within the person approach",
-        "Pure research within Comparative Psychology",
-        "Applied research within Social Psychology only",
-        "Applied research drawing on Cognitive Psychology"
+        "Grundforskning inom personperspektivet",
+        "Grundforskning inom jämförande psykologi",
+        "Tillämpad forskning enbart inom socialpsykologi",
+        "Tillämpad forskning som bygger på kognitiv psykologi"
       ],
       "answer": 3,
-      "explanation": "It aims to solve a practical problem, which makes it applied research. Memory belongs to Cognitive Psychology, which the chapter notes has practical implications such as eyewitness testimony."
+      "explanation": "Syftet att lösa ett praktiskt problem gör den tillämpad, och minnesprocesser hör till kognitiv psykologi.",
+      "details": "Boken skiljer mellan två sorters forskning:\n\n• Grundforskning (pure research) görs för sin egen skull och syftar främst till att öka kunskap och förståelse.\n• Tillämpad forskning (applied research) syftar till att lösa ett visst problem och finansieras ofta av myndigheter eller företag.\n\nEftersom studien vill förbättra polisens arbetssätt är den tillämpad. Själva ämnet, minnesprocesser, hör till kognitiv psykologi, och boken nämner just vittnespsykologi som ett exempel på hur kognitiva processer som ofta studeras för sin egen skull kan få viktiga praktiska tillämpningar. Kognitiv psykologi ingår i processperspektivet, inte personperspektivet, och studien handlar inte om djur, vilket utesluter jämförande psykologi."
     },
     {
-      "q": "According to Legge (1975), the process approach includes which three areas?",
+      "id": "k1-13",
+      "q": "Vilka tre områden ingår i processperspektivet enligt Legge (1975)?",
       "options": [
-        "Physiological, Cognitive and Comparative Psychology",
-        "Social, Developmental and Cognitive Psychology",
-        "Physiological, Social and Individual differences",
-        "Clinical, Educational and Occupational Psychology"
+        "Fysiologisk, kognitiv och jämförande psykologi",
+        "Social-, utvecklings- och kognitiv psykologi",
+        "Fysiologisk psykologi, socialpsykologi och individuella skillnader",
+        "Klinisk psykologi, pedagogisk psykologi och arbetspsykologi"
       ],
       "answer": 0,
-      "explanation": "The process approach covers Physiological (Bio-), Cognitive and Comparative Psychology. The person approach covers Social and Developmental Psychology and individual differences."
+      "explanation": "Processperspektivet handlar om de underliggande mekanismerna bakom beteende: fysiologisk, kognitiv och jämförande psykologi.",
+      "details": "Legge (1975) delade in den akademiska psykologins forskning efter om den fokuserar på processerna eller mekanismerna bakom beteendet eller mer direkt på människor.\n\nProcessperspektivet (the process approach) består av tre områden:\n• Fysiologisk psykologi (biopsykologi): nervsystemet, hjärnan, hormoner, ärftlighet och miljö.\n• Kognitiv psykologi: uppmärksamhet, minne, perception, språk, tänkande och problemlösning.\n• Jämförande psykologi: djurs beteende, likheter och skillnader mellan arter.\n\nPersonperspektivet (the person approach) omfattar socialpsykologi, utvecklingspsykologi och individuella skillnader. Klinisk, pedagogisk och arbetspsykologi är tillämpade områden och hör inte till någon av de akademiska indelningarna, även om boken beskriver dem som tillämpningar av personperspektivet."
     },
     {
-      "q": "Which of these is classified under the person approach?",
+      "id": "k1-14",
+      "q": "Vilket av följande hör till personperspektivet?",
       "options": [
-        "Comparative Psychology",
-        "Individual differences",
-        "Physiological Psychology",
-        "Cognitive Psychology"
+        "Jämförande psykologi",
+        "Individuella skillnader",
+        "Fysiologisk psykologi",
+        "Kognitiv psykologi"
       ],
       "answer": 1,
-      "explanation": "The person approach covers Social Psychology, Developmental Psychology and individual differences. The other three belong to the process approach."
+      "explanation": "Personperspektivet omfattar socialpsykologi, utvecklingspsykologi och individuella skillnader. De andra tre hör till processperspektivet.",
+      "details": "Individuella skillnader (individual differences) handlar om hur människor skiljer sig från varandra, bland annat i personlighet, intelligens och psykisk ohälsa. Stora psykiska störningar som schizofreni, depression, ångestsyndrom och ätstörningar ingår, och området är nära kopplat till abnormalpsykologi och klinisk psykologi. Boken nämner också kriminellt beteende som en källa till individuella skillnader.\n\nTillsammans med socialpsykologi och utvecklingspsykologi bildar individuella skillnader personperspektivet. Jämförande, fysiologisk och kognitiv psykologi bildar processperspektivet. Ett sätt att minnas: processperspektivet frågar hur mekanismerna fungerar, personperspektivet frågar om människan som helhet och hur människor skiljer sig åt och förändras."
     },
     {
-      "q": "How do the process and person approaches typically view differences between humans and other species?",
+      "id": "k1-15",
+      "q": "Hur ser process- och personperspektivet vanligtvis på skillnader mellan människor och andra arter?",
       "options": [
-        "Both see them as qualitative (differences in kind)",
-        "Both see them as quantitative (differences of degree)",
-        "Process: quantitative (degree). Person: qualitative (kind)",
-        "Process: qualitative (kind). Person: quantitative (degree)"
+        "Båda ser dem som kvalitativa (skillnader i art)",
+        "Båda ser dem som kvantitativa (skillnader i grad)",
+        "Process: kvantitativa (grad). Person: kvalitativa (art)",
+        "Process: kvalitativa (art). Person: kvantitativa (grad)"
       ],
       "answer": 2,
-      "explanation": "The process approach assumes processes such as learning are essentially the same in all species and differ only in degree. The person approach assumes differences in kind."
+      "explanation": "Processperspektivet antar att processer som inlärning är i grunden desamma hos alla arter. Personperspektivet antar att människan skiljer sig i grunden.",
+      "details": "Enligt bokens Box 1.2 antar processperspektivet att psykologiska processer, särskilt inlärning, i grunden är desamma hos alla arter. Skillnaderna mellan arter är då bara kvantitativa, alltså skillnader i grad (differences of degree). Det är därför processperspektivet kan använda djurförsök för att dra slutsatser om människor.\n\nPersonperspektivet studerar oftast människor och antar att det finns kvalitativa skillnader, alltså skillnader i art (differences in kind), mellan människor och andra djur. Människan har förmågor som inte bara är \"mer\" av det djur har, utan något annorlunda.\n\nMinnesstöd: kvantitet = hur mycket (grad), kvalitet = vilken sort (art)."
     },
     {
-      "q": "Which research method is more typical of the person approach than the process approach?",
+      "id": "k1-16",
+      "q": "Vilken forskningsmetod är mer typisk för personperspektivet än för processperspektivet?",
       "options": [
-        "Laboratory experiments using non-human animals as participants",
-        "Introspection carried out under strictly controlled conditions",
-        "Brain-scanning to localise functions in specific brain areas",
-        "Field studies and correlational studies with human participants"
+        "Laboratorieexperiment med djur som försöksdeltagare",
+        "Introspektion under strikt kontrollerade förhållanden",
+        "Hjärnavbildning för att lokalisera funktioner till specifika hjärnområden",
+        "Fältstudier och korrelationsstudier med människor"
       ],
       "answer": 3,
-      "explanation": "The process approach relies mostly on laboratory experiments, often with animals. The person approach uses more field studies and non-experimental methods with humans."
+      "explanation": "Personperspektivet använder oftare fältstudier och icke-experimentella metoder med mänskliga deltagare.",
+      "details": "Box 1.2 i boken sammanfattar metodskillnaderna:\n\n• Processperspektivet är i regel begränsat till laboratoriet, där experiment är den föredragna metoden. Det använder djur i experiment i mycket högre grad.\n• Personperspektivet använder i större utsträckning fältstudier, till exempel observation av beteende i dess naturliga miljö, och icke-experimentella metoder som korrelationsstudier. Deltagarna är oftast människor.\n\nHjärnavbildning hör hemma i fysiologisk psykologi, alltså processperspektivet. Introspektion var Wundts metod och används inte som huvudmetod inom något av perspektiven idag."
     },
     {
-      "q": "What is the theoretical basis of Comparative Psychology?",
+      "id": "k1-17",
+      "q": "Vad är den teoretiska grunden för jämförande psykologi?",
       "options": [
-        "Evolutionary theory",
-        "Psychoanalytic theory",
-        "Information-processing theory",
-        "Structuralism"
+        "Evolutionsteorin",
+        "Den psykoanalytiska teorin",
+        "Informationsbearbetningsteorin",
+        "Strukturalismen"
       ],
       "answer": 0,
-      "explanation": "Comparative Psychology studies similarities and differences between species, partly to understand human behaviour better, and builds on evolutionary theory."
+      "explanation": "Jämförande psykologi jämför arter för att hitta likheter och skillnader, och vilar på evolutionsteorin.",
+      "details": "Jämförande psykologi (comparative psychology) studerar djurs beteende för att identifiera likheter och skillnader mellan arter. Den studerar också djurs beteende för att bättre förstå människans beteende. Grunden är evolutionsteorin: eftersom arter är besläktade genom evolutionen är det meningsfullt att jämföra dem och dra slutsatser över artgränserna.\n\nForskningsområden är bland annat klassisk och operant betingning, djurs kommunikation, språk och minne, samt evolutionära förklaringar av mänskligt beteende. Försök att lära djur språk diskuteras i samband med språkutveckling.\n\nPsykoanalysen, informationsbearbetningen och strukturalismen handlar alla om människans sinne och har inget med artjämförelser att göra."
     },
     {
-      "q": "Some psychologists claim that 'all Psychology is Social Psychology'. What is their reasoning?",
+      "id": "k1-18",
+      "q": "Vissa psykologer hävdar att \"all psykologi är socialpsykologi\". Vad är deras resonemang?",
       "options": [
-        "Social Psychology was the first branch of Psychology to use controlled experiments",
-        "All behaviour occurs in a social context, and others influence us even when we are alone",
-        "Every other branch of Psychology is ultimately based on social cognition",
-        "Only social behaviour can be observed and measured by more than one person"
+        "Socialpsykologin var den första grenen som använde kontrollerade experiment",
+        "Allt beteende sker i ett socialt sammanhang, och andra påverkar oss även när vi är ensamma",
+        "Alla andra grenar av psykologin bygger i grunden på social kognition",
+        "Bara socialt beteende kan observeras och mätas av fler än en person"
       ],
       "answer": 1,
-      "explanation": "The argument is that behaviour is always influenced by others, even when they are not present, although their influence is more direct when they are."
+      "explanation": "Eftersom allt beteende sker i ett socialt sammanhang, och andra påverkar oss även i ensamhet, kan man hävda att all psykologi är social.",
+      "details": "Socialpsykologin hör till personperspektivet. Argumentet att \"all psykologi är socialpsykologi\" bygger på att allt beteende äger rum i ett socialt sammanhang, och att andra människor fortsätter att påverka vårt beteende även när vi är ensamma. Boken tillägger dock att andra människor oftast har ett mer omedelbart och direkt inflytande när de faktiskt är närvarande, som vid konformitet och lydnad.\n\nSocialpsykologin studerar också social perception (hur vi bildar oss intryck av andra), mellanmänskliga relationer, fördomar och diskriminering samt prosocialt och antisocialt beteende, särskilt aggression. Boken påpekar att socialpsykologin har en starkt kognitiv prägel, eftersom många forskar om de mentala processer vi använder för att förklara andras beteende (social kognition)."
     },
     {
-      "q": "What is meant by the lifespan approach in Developmental Psychology?",
+      "id": "k1-19",
+      "q": "Vad menas med livsloppsperspektivet inom utvecklingspsykologin?",
       "options": [
-        "Development is mainly determined by genetic factors from birth",
-        "Development should be studied by following the same people over their whole lives",
-        "Development continues beyond childhood and adolescence into adulthood and old age",
-        "Each life stage must be completed before the next can begin"
+        "Utvecklingen bestäms främst av genetiska faktorer från födseln",
+        "Utveckling bör studeras genom att följa samma personer under hela livet",
+        "Utvecklingen fortsätter efter barndom och tonår, in i vuxenlivet och ålderdomen",
+        "Varje livsstadium måste vara avklarat innan nästa kan börja"
       ],
       "answer": 2,
-      "explanation": "The key change over recent decades is recognising that development is lifelong, not limited to childhood and adolescence."
+      "explanation": "Under de senaste decennierna har man insett att utveckling inte är begränsad till barndom och tonår utan pågår hela livet.",
+      "details": "Utvecklingspsykologer studerar de biologiska, kognitiva, sociala och emotionella förändringar som sker hos människor över tid. En viktig förändring under de senaste ungefär 30 åren är insikten att utveckling inte är begränsad till barndom och tonår utan är en livslång process. Det kallas livsloppsperspektivet (the lifespan approach): utvecklingen fortsätter in i vuxenlivet och ålderdomen.\n\nAlternativet om att följa samma personer hela livet beskriver en forskningsmetod (longitudinella studier), inte perspektivet i sig. Påståendet om stadier som måste avklaras påminner om stadieteorier som Piagets, och genetisk determinism är något annat än livsloppsperspektivet.\n\nBoken betonar också att utvecklingspsykologin inte är ett isolerat fält: framsteg där beror på framsteg inom psykologin som helhet, och Piagets teori om kognitiv utveckling har i sin tur bidragit till hela ämnet."
     },
     {
-      "q": "Hartley and Branthwaite argue that what mainly differs between psychologists working in different applied areas is:",
+      "id": "k1-20",
+      "q": "Enligt Hartley och Branthwaite skiljer sig psykologer inom olika tillämpade områden främst i:",
       "options": [
-        "The skills they use",
-        "The theoretical approach they must adopt",
-        "Whether they hold chartered status",
-        "The subject matter of their jobs"
+        "De färdigheter de använder",
+        "Vilken teoretisk inriktning de måste följa",
+        "Om de har legitimerad (chartered) status",
+        "Arbetsuppgifternas innehåll"
       ],
       "answer": 3,
-      "explanation": "They see the skills (counsellor, expert, toolmaker, etc.) as largely shared. The subject matter differs. An applied psychologist uses specialised skills appropriately in different situations."
+      "explanation": "Färdigheterna är i stort sett desamma. Det som skiljer är vad arbetet handlar om.",
+      "details": "Hartley och Branthwaite (1997) menar att det arbete psykologer gör inom olika tillämpade områden har mycket gemensamt. Det är innehållet i arbetet som skiljer sig, inte färdigheterna. De ser därför en tillämpad psykolog som en person som kan använda specialiserade färdigheter på rätt sätt i olika situationer.\n\nDe beskriver sju sådana roller (Box 1.3): rådgivare (counsellor), kollega, expert, verktygsmakare (toolmaker), opartisk forskare (detached investigator), teoretiker och förändringsagent. Samma roller förekommer oavsett om psykologen arbetar kliniskt, inom skolan eller i en organisation.\n\nAlternativet \"de färdigheter de använder\" är alltså raka motsatsen till deras poäng, och därför en vanlig fälla."
     },
     {
-      "q": "An applied psychologist who develops questionnaires, interview schedules and computer-based aptitude tests is mainly acting in which of the seven roles?",
+      "id": "k1-21",
+      "q": "En tillämpad psykolog som utvecklar enkäter, intervjuguider och datoriserade begåvningstest arbetar främst i vilken av de sju rollerna?",
       "options": [
-        "Toolmaker",
-        "Theoretician",
-        "Agent for change",
-        "Detached investigator"
+        "Verktygsmakare (toolmaker)",
+        "Teoretiker",
+        "Förändringsagent",
+        "Opartisk forskare (detached investigator)"
       ],
       "answer": 0,
-      "explanation": "The 'toolmaker' role means using and developing measures and techniques, such as psychometric tests, to analyse and assess problems."
+      "explanation": "Verktygsmakaren använder och utvecklar mätinstrument och tekniker för att analysera och bedöma problem.",
+      "details": "De sju rollerna enligt Hartley och Branthwaite (2000):\n\n• Rådgivare: hjälper människor att prata öppet, uttrycka känslor och se problem ur nya perspektiv.\n• Kollega: arbetar i team och lyfter de mänskliga aspekterna, till exempel slutanvändarens perspektiv.\n• Expert: ger råd utifrån specialistkunskap, till exempel som sakkunnigt vittne i domstol.\n• Verktygsmakare: använder och utvecklar mätinstrument och tekniker, som enkäter, intervjuguider, datoriserade förmåge- och begåvningstest och andra psykometriska test.\n• Opartisk forskare: gör utvärderingsstudier för att väga belägg för och emot en ståndpunkt.\n• Teoretiker: förklarar observerade fenomen och föreslår underliggande mekanismer.\n• Förändringsagent: hjälper människor och organisationer att förändras till det bättre. En del förändringar är kontroversiella, som användningen av psykometriska test för att bestämma utbildnings- och yrkesmöjligheter.\n\nAtt konstruera test och enkäter är kärnan i verktygsmakarrollen."
     },
     {
-      "q": "Which applied area forms the largest single division within the BPS?",
+      "id": "k1-22",
+      "q": "Vilket tillämpat område utgör den största enskilda sektionen inom BPS?",
       "options": [
-        "Occupational Psychology",
-        "Clinical Psychology",
-        "Educational Psychology",
-        "Forensic Psychology"
+        "Arbets- och organisationspsykologi",
+        "Klinisk psykologi",
+        "Pedagogisk psykologi (skolpsykologi)",
+        "Rättspsykologi"
       ],
       "answer": 1,
-      "explanation": "Clinical Psychology is the largest division both in the BPS and in the USA."
+      "explanation": "Klinisk psykologi är den största enskilda sektionen både inom BPS och i USA.",
+      "details": "Klinisk psykologi utgör den största enskilda sektionen inom BPS (British Psychological Society, den brittiska psykologorganisationen) enligt Coolican m.fl. (2007), och likaså i USA enligt Atkinson m.fl. (1990). Kliniska psykologer arbetar oftast i team med till exempel socialarbetare, läkare och annan vårdpersonal. I Storbritannien arbetar de flesta inom NHS (den offentliga sjukvården), men en del har privat praktik.\n\nTill de kliniska psykologernas uppgifter hör enligt Box 1.4 bland annat att bedöma personer med inlärningssvårigheter, göra psykologiska test med patienter med hjärnskador, planera och genomföra behandling (oftast beteendeterapi eller psykoterapi), forska om behandlingseffekter, arbeta inom öppenvården och undervisa andra yrkesgrupper som sjuksköterskor och psykiatriker."
     },
     {
-      "q": "How is psychotherapy distinguished from other forms of treatment in the chapter?",
+      "id": "k1-23",
+      "q": "Hur skiljs psykoterapi från andra behandlingsformer i kapitlet?",
       "options": [
-        "It is carried out only by Clinical Psychologists and is based on the principles of learning theory",
-        "It is a form of physical (somatic) treatment based on the medical model of illness",
-        "It derives from Freud's psychoanalysis and differs from both behavioural and physical treatments",
-        "It is the same as behaviour modification, but carried out in group rather than individual settings"
+        "Den utförs bara av kliniska psykologer och bygger på inlärningsteori",
+        "Den är en fysisk (somatisk) behandling som bygger på den medicinska modellen",
+        "Den härstammar från Freuds psykoanalys och skiljer sig från både beteendeinriktade och fysiska behandlingar",
+        "Den är samma sak som beteendemodifiering, men i grupp i stället för individuellt"
       ],
       "answer": 2,
-      "explanation": "In all its forms, psychotherapy derives from psychoanalysis. Behaviour therapy comes from learning theory, and somatic treatments from the medical model."
+      "explanation": "Alla former av psykoterapi härstammar från Freuds psykoanalys och skiljs från både beteendebehandlingar och fysiska behandlingar.",
+      "details": "Enligt boken utförs psykoterapi oftast av psykiatriker (läkare specialiserade på psykiatri) eller psykoterapeuter (som har gått en särskild utbildning, inklusive egen terapi). I alla sina former härstammar psykoterapin från Freuds psykoanalys.\n\nDen skiljs från två andra behandlingsfamiljer:\n• Beteendebehandlingar (beteendeterapi och beteendemodifiering) som bygger på inlärningsteorins principer.\n• Fysiska (somatiska) behandlingar som bygger på den medicinska modellen, till exempel läkemedel.\n\nKliniska psykologer kan använda psykoterapi i stället för eller som komplement till beteendetekniker, men det är inte de enda som utför den, och den bygger inte på inlärningsteori. Boken nämner också att psykoterapi ännu inte ger legitimerad (chartered) status inom BPS."
     },
     {
-      "q": "Who is the largest single employer of Forensic Psychologists in the UK?",
+      "id": "k1-24",
+      "q": "Vem är den största enskilda arbetsgivaren för rättspsykologer i Storbritannien?",
       "options": [
-        "The National Health Service",
-        "The police service",
-        "University departments",
-        "HM Prison Service"
+        "Den offentliga sjukvården (NHS)",
+        "Polisen",
+        "Universitetens institutioner",
+        "Kriminalvården (HM Prison Service)"
       ],
       "answer": 3,
-      "explanation": "HM Prison Service, which includes the Home Office Research and Development Unit, is the largest employer. Forensic psychologists also work in health services, the police and probation."
+      "explanation": "HM Prison Service, inklusive Home Office forsknings- och utvecklingsenhet, är den största enskilda arbetsgivaren.",
+      "details": "Rättspsykologi (forensic psychology) är tillämpningen av psykologiska principer och metoder inom rättsväsendet. Den bygger på empirisk forskning och hämtar från kognitiv psykologi, utvecklings-, social- och klinisk psykologi. Ett huvudfokus är kriminellt beteende och hur det hanteras.\n\nDen största enskilda arbetsgivaren i Storbritannien är HM Prison Service, som även omfattar Home Office forsknings- och utvecklingsenhet. Rättspsykologer (tidigare kallade kriminalpsykologer) arbetar också inom sjukvården, till exempel på rättspsykiatriska specialsjukhus som Broadmoor och Rampton, inom polisen, på ungdomsanstalter, inom frivården samt på universitet och som privata konsulter.\n\nAktuella forskningsområden (Box 1.5) är bland annat juryurval, vittnesmål, barns minnen som vittnen, falska och återvunna minnen, gärningsmannaprofilering, brottsprevention, behandlingsprogram (som aggressionshantering) och riskbedömning inför frigivning."
     },
     {
-      "q": "Designing equipment such as telephone dialling codes or decimal coins to suit human memory and perception is called:",
+      "id": "k1-25",
+      "q": "Att utforma utrustning som telefonnummer eller decimalmynt efter människans minne och perception kallas:",
       "options": [
-        "'Fitting the job to the person' (ergonomics)",
-        "'Fitting the person to the job' (training)",
-        "Organisational Psychology",
-        "Industrial rehabilitation"
+        "Att anpassa jobbet efter människan (ergonomi)",
+        "Att anpassa människan efter jobbet (utbildning)",
+        "Organisationspsykologi",
+        "Yrkesrehabilitering"
       ],
       "answer": 0,
-      "explanation": "Ergonomics (human or Engineering Psychology) applies experimental findings to the design of equipment to make best use of human abilities and reduce accidents and fatigue."
+      "explanation": "Att utforma utrustning så att den passar människans förmågor är \"fitting the job to the person\", även kallat ergonomi.",
+      "details": "Arbetspsykologer (occupational psychologists) har enligt Box 1.7 många uppgifter:\n\n• Att anpassa människan efter jobbet (fitting the person to the job): utforma utbildningsprogram, ofta med simulatorer som en flygplanscockpit.\n• Att anpassa jobbet efter människan (fitting the job to the person), även kallat ergonomi eller human engineering: resultat från experimentell psykologi används för att utforma utrustning och maskiner så att de utnyttjar människans förmågor bäst och minimerar olyckor och trötthet. Exempel är telefonriktnummer (minne och uppmärksamhet) och utformningen av decimalmynt (känsel och syn).\n• Organisationspsykologi: kommunikation och relationer på arbetsplatsen, med fokus på det sociala snarare än det fysiska.\n• Yrkesrehabilitering: hjälpa personer som på grund av sjukdom, olycka eller uppsägning måste byta yrke.\n\nNyckeln är att det är utrustningen som anpassas, inte människan."
     },
     {
-      "q": "Which activity is most characteristic of a Health Psychologist?",
+      "id": "k1-26",
+      "q": "Vilken arbetsuppgift är mest typisk för en hälsopsykolog?",
       "options": [
-        "Assessing the risk of releasing prisoners and devising anger-management programmes",
-        "Designing interventions to reduce damaging behaviours such as smoking and poor diet",
-        "Administering IQ tests to assess learning difficulties in schoolchildren",
-        "Advising on working conditions to maximise productivity among production-line workers"
+        "Att bedöma risken med att frige fångar och utforma program för aggressionshantering",
+        "Att utforma insatser för att minska skadliga beteenden som rökning och dålig kost",
+        "Att göra IQ-test för att bedöma inlärningssvårigheter hos skolbarn",
+        "Att ge råd om arbetsförhållanden för att öka produktiviteten bland fabriksarbetare"
       ],
       "answer": 1,
-      "explanation": "Health Psychology uses psychological principles to change attitudes and behaviour around health and illness. The other options describe forensic, educational and occupational work."
+      "explanation": "Hälsopsykologi använder psykologiska principer för att förändra människors attityder och beteenden kring hälsa och sjukdom.",
+      "details": "Hälsopsykologi är ett av de nyare tillämpade områdena. Det handlar om att använda psykologiska principer för att främja förändringar i människors attityder och beteenden kring hälsa och sjukdom. Hälsopsykologer arbetar på sjukhus, forskningsenheter, hälsomyndigheter och universitet.\n\nEnligt Box 1.8 omfattar området bland annat:\n• Insatser för att förebygga skadliga beteenden som rökning, drogmissbruk och dålig kost.\n• Att främja hälsa genom motion, bra kost, tandborstning och hälsokontroller.\n• Att undersöka hälsorelaterade tankemönster (health-related cognitions).\n• Kommunikationen mellan vårdpersonal och patienter, till exempel för att få patienter att ta sin medicin.\n• Den psykologiska påverkan av akut och kronisk sjukdom på patienter, anhöriga och familjer.\n\nDe andra alternativen beskriver rättspsykologi, skolpsykologi (pedagogisk psykologi) och arbetspsykologi."
     },
     {
-      "q": "Memory, learning and intelligence are described as hypothetical constructs. What risk does the chapter associate with such terms?",
+      "id": "k1-27",
+      "q": "Minne, inlärning och intelligens beskrivs som hypotetiska konstrukter. Vilken risk förknippar kapitlet med sådana begrepp?",
       "options": [
-        "Operationalisation: defining them so narrowly that they lose their usefulness",
-        "Introspection: relying on subjective self-reports to measure what they refer to",
-        "Reification: treating them as real 'things' instead of ways of making sense of behaviour",
-        "Reductionism: explaining them only in terms of activity in the brain and nervous system"
+        "Operationalisering: att de definieras så snävt att de förlorar sin användbarhet",
+        "Introspektion: att man förlitar sig på subjektiva självrapporter för att mäta dem",
+        "Reifiering (tingliggörande): att man behandlar dem som verkliga \"saker\" i stället för sätt att förstå beteende",
+        "Reduktionism: att de bara förklaras utifrån aktivitet i hjärnan och nervsystemet"
       ],
       "answer": 2,
-      "explanation": "Hypothetical constructs are inferred from behaviour, not directly observed. The danger is reification: thinking of them as actual entities."
+      "explanation": "Hypotetiska konstrukter kan inte observeras direkt. Risken är att man ändå börjar se dem som konkreta ting.",
+      "details": "Många begrepp inom experimentell psykologi, som minne, inlärning och intelligens, är hypotetiska konstrukter (hypothetical constructs). De syftar inte på något som kan observeras direkt, utan härleds från observerbart beteende. De behövs för att förklara det beteende man ser.\n\nRisken är reifiering (reification, tingliggörande): att man börjar tänka på dem som \"saker\" eller enheter som finns någonstans, i stället för som ett sätt att försöka förstå beteende. Ett exempel är att tala om intelligens som något man \"har\" en viss mängd av i huvudet, när det egentligen är ett samlingsnamn för hur någon presterar i olika situationer.\n\nOperationalisering och reduktionism är viktiga begrepp i psykologin, men det är inte dem kapitlet tar upp här."
     },
     {
-      "q": "How does the chapter distinguish a model from a theory?",
+      "id": "k1-28",
+      "q": "Hur skiljer kapitlet mellan en modell och en teori?",
       "options": [
-        "A model can be tested directly, whereas a theory can never be tested empirically",
-        "A model is a set of interrelated statements, whereas a theory is a single image",
-        "A model only describes the facts, while a theory is used only to make predictions",
-        "A model is built on a single fundamental idea or image, making it less complex than a theory"
+        "En modell kan prövas direkt, medan en teori aldrig kan prövas empiriskt",
+        "En modell är en uppsättning sammanhängande påståenden, medan en teori är en enda bild",
+        "En modell beskriver bara fakta, medan en teori bara används för att göra förutsägelser",
+        "En modell bygger på en enda grundläggande idé eller bild och är därför mindre komplex än en teori"
       ],
       "answer": 3,
-      "explanation": "A model is a kind of metaphor based on one idea. A theory is a complex set of interrelated statements that try to explain phenomena. A hypothesis is a testable statement, usually derived from a model or theory."
+      "explanation": "En modell är en sorts metafor med en enda grundidé. En teori är en komplex uppsättning sammanhängande påståenden.",
+      "details": "Kapitlets avsnitt om psykologins språk definierar några centrala begrepp:\n\n• Modell: en sorts metafor som bygger på en enda grundläggande idé eller bild. Det gör den mindre komplex än en teori, även om orden ibland används synonymt.\n• Teori: en komplex uppsättning sammanhängande påståenden som försöker förklara observerade fenomen. Thomas (1985) definierar en teori som \"en förklaring av hur fakta hänger ihop\" och liknar den vid en lins som filtrerar bort vissa fakta och ger dem den släpper igenom ett visst mönster. I praktiken innehåller teorier som Freuds eller Piagets även beskrivningar.\n• Hypotes: ett prövbart påstående om sambandet mellan två eller fler variabler, oftast härlett ur en modell eller teori.\n• Analogi: att jämföra något komplext med något enklare, som datorliknelsen.\n\nAlternativ B är en fälla eftersom den byter plats på modell och teori."
     },
     {
-      "q": "Which statement best describes a hypothesis?",
+      "id": "k1-29",
+      "q": "Vilket påstående beskriver bäst en hypotes?",
       "options": [
-        "A testable statement about the relationship between two or more variables",
-        "An explanation of how the facts fit together, acting like a lens",
-        "A metaphor that compares something complex with something simpler",
-        "A construct inferred from observable behaviour"
+        "Ett prövbart påstående om sambandet mellan två eller fler variabler",
+        "En förklaring av hur fakta hänger ihop, som fungerar som en lins",
+        "En metafor som jämför något komplext med något enklare",
+        "Ett begrepp som härleds från observerbart beteende"
       ],
       "answer": 0,
-      "explanation": "A hypothesis is testable and usually derived from a model or theory. 'How the facts fit together' is Thomas's (1985) definition of a theory."
+      "explanation": "En hypotes är ett prövbart påstående om sambandet mellan variabler, oftast härlett ur en modell eller teori.",
+      "details": "En hypotes är ett prövbart påstående om sambandet mellan två eller fler variabler, och den härleds oftast ur en modell eller teori. Det viktiga ordet är prövbar: hypotesen ska kunna stödjas eller motsägas av data. Ett exempel kan vara \"personer som sover mindre än sex timmar presterar sämre på ett minnestest\".\n\nDe andra alternativen beskriver andra begrepp ur samma avsnitt:\n• \"En förklaring av hur fakta hänger ihop, som en lins\" är Thomas (1985) definition av en teori.\n• \"En metafor som jämför något komplext med något enklare\" är en analogi (eller modell), som datorliknelsen.\n• \"Ett begrepp som härleds från observerbart beteende\" är en hypotetisk konstrukt, som minne eller intelligens."
     },
     {
-      "q": "Why would a psychologist say that telling a child to 'behave yourself' is meaningless?",
+      "id": "k1-30",
+      "q": "Varför skulle en psykolog säga att det är meningslöst att säga \"skärp dig och uppför dig\" (behave yourself) till ett barn?",
       "options": [
-        "Children cannot control their behaviour until adolescence",
-        "We are behaving all the time, even when asleep",
-        "Behaviour can only be judged within a social context",
-        "Behaviour refers only to learned responses"
+        "Barn kan inte styra sitt beteende förrän i tonåren",
+        "Vi beter oss hela tiden, även när vi sover",
+        "Beteende kan bara bedömas i ett socialt sammanhang",
+        "Beteende syftar bara på inlärda reaktioner"
       ],
       "answer": 1,
-      "explanation": "In technical usage, behaving is something we all do constantly, so 'behave yourself' makes no sense. It shows how psychologists use everyday words in a technical way."
+      "explanation": "För en psykolog är beteende allt vi gör, hela tiden. Man kan inte låta bli att bete sig.",
+      "details": "Psykologer använder ord från vardagsspråket på ett tekniskt sätt, och det kan göra ämnet förvirrande. Boken tar två exempel:\n\n• Beteende: när en förälder säger \"behave yourself\" menar hen \"bete dig väl\". För en psykolog är det meningslöst, eftersom vi alla beter oss hela tiden, även när vi sover. Beteende är inte något bra eller dåligt man kan slå av och på.\n• Personlighet: att säga att någon \"saknar personlighet\" är lika meningslöst, eftersom personlighet syftar på det som gör en person unik och annorlunda än andra. Man kan inte låta bli att ha en.\n\nUtöver vardagsord har psykologin, som alla vetenskaper, också sin egen fackjargong som man helt enkelt måste vänja sig vid."
     },
     {
-      "q": "What paradox does Joynson (1974) identify for Psychology?",
+      "id": "k1-31",
+      "q": "Vilken paradox pekar Joynson (1974) ut för psykologin?",
       "options": [
-        "Psychology studies behaviour but cannot observe it directly",
-        "Psychology claims to be a science but rejects experiments",
-        "Psychology tries to understand a creature that already understands itself",
-        "Psychology studies the mind but only animals can be studied objectively"
+        "Psykologin studerar beteende men kan inte observera det direkt",
+        "Psykologin gör anspråk på att vara en vetenskap men avvisar experiment",
+        "Psykologin försöker förstå en varelse som redan förstår sig själv",
+        "Psykologin studerar sinnet, men bara djur kan studeras objektivt"
       ],
       "answer": 2,
-      "explanation": "People already understand, predict and control their own behaviour to a large extent. Joynson asks: if the psychologist did not exist, would it be necessary to invent him?"
+      "explanation": "Människor är inte som naturvetenskapens objekt. Vi förstår oss själva och kan redan förutsäga och styra vårt beteende.",
+      "details": "I boken Psychology and Common Sense (1974) utgår Joynson från att människor inte är som naturvetenskapens studieobjekt. Vi förstår oss själva och kan redan förutsäga och styra vårt eget beteende i anmärkningsvärd grad. Det ger psykologen en paradoxal uppgift: vilken sorts förståelse kan man söka av en varelse som redan förstår sig själv?\n\nJoynsons grundfråga är: om psykologen inte fanns, skulle det då vara nödvändigt att uppfinna henne? Bakgrunden är att vi alla på sätt och vis är psykologer. Vi kan inte låta bli att försöka begripa vårt eget och andras beteende, och Heather (1976) pekar på vardagsspråket som en förfinad samling av vår \"naturliga\" förståelse av människor, utvecklad under tusentals år.\n\nKapitlet tar också upp den unika relationen att psykologer använder sina egna kognitiva processer, som perception och minne, för att studera just dessa processer."
     },
     {
-      "q": "How do Legge (1975) and others resolve the dilemma that 'we are all psychologists'?",
+      "id": "k1-32",
+      "q": "Hur löser Legge (1975) med flera dilemmat att \"vi alla är psykologer\"?",
       "options": [
-        "By rejecting common-sense understanding of people as completely invalid and unscientific",
-        "By arguing that only Clinical Psychologists are real psychologists",
-        "By limiting Psychology to the study of non-human animals in the laboratory",
-        "By distinguishing informal (common-sense) from formal (scientific) Psychology"
+        "Genom att avvisa vardagsförståelsen av människor som helt ogiltig och ovetenskaplig",
+        "Genom att hävda att bara kliniska psykologer är riktiga psykologer",
+        "Genom att begränsa psykologin till studier av djur i laboratoriet",
+        "Genom att skilja mellan informell (vardaglig) och formell (vetenskaplig) psykologi"
       ],
       "answer": 3,
-      "explanation": "Informal psychology is unsystematic and hard to check. Formal Psychology aims to provide a systematic, public and communicable body of knowledge."
+      "explanation": "Vardagspsykologin är osystematisk. Den formella psykologin ska bygga upp en systematisk och offentlig kunskapsmassa.",
+      "details": "Legge (1975) med flera löser dilemmat genom att skilja mellan formell och informell psykologi (eller professionell kontra amatörmässig, vetenskaplig kontra icke-vetenskaplig).\n\nVår vardagliga, intuitiva eller \"naturliga\" förståelse är osystematisk och utgör ingen samlad kunskapsmassa. Det gör det svårt att kontrollera en enskild persons \"teori\" om människans natur, särskilt som var och en måste lära sig av sina egna erfarenheter. En del av den formella psykologins mål är därför att erbjuda en sådan systematisk kunskapsmassa, som utgör den osynliga grunden för våra magkänslor.\n\nLegge menar att mycket forskning visserligen kommer att bekräfta \"det vi redan vet\", men att den också ska gå ett steg längre. Bara vetenskapens metoder kan enligt honom ge en offentlig och kommunicerbar kunskap. Allport (1947) formulerade vetenskapens mål som förståelse, förutsägelse och kontroll utöver vad sunt förnuft ensamt kan uppnå.\n\nAtt helt avvisa vardagsförståelsen var Skinners och Broadbents linje, inte Legges."
     },
     {
-      "q": "Proverbs such as 'Birds of a feather flock together' and 'Opposites attract' seem to contradict each other. How can formal Psychology help?",
+      "id": "k1-33",
+      "q": "Ordspråk som \"lika barn leka bäst\" och \"motsatser dras till varandra\" verkar säga emot varandra. Hur kan formell psykologi hjälpa?",
       "options": [
-        "By identifying the conditions under which each statement applies",
-        "By showing that one proverb is supported by research and the other is false",
-        "By proving that folk wisdom contains no grain of truth at all",
-        "By replacing proverbs with carefully controlled introspective reports"
+        "Genom att identifiera under vilka villkor respektive påstående gäller",
+        "Genom att visa att det ena ordspråket stöds av forskning och det andra är falskt",
+        "Genom att bevisa att folkvisdom inte innehåller ett uns av sanning",
+        "Genom att ersätta ordspråk med noggrant kontrollerade introspektiva rapporter"
       ],
       "answer": 0,
-      "explanation": "There is evidence for both. They only seem contradictory if we assume just one can be true. Scientific Psychology sheds light on everyday understanding without invalidating it."
+      "explanation": "Det finns belägg för båda ordspråken. De verkar motsägelsefulla bara om man antar att bara det ena kan vara sant.",
+      "details": "Man skulle kunna hävda att informell psykologi faktiskt har en kunskapsmassa i form av ordspråk och folkvisdom som förts vidare mellan generationer. Problemet är att det för nästan varje ordspråk finns ett annat som säger motsatsen (Rolls, 2007): \"lika barn leka bäst\" mot \"motsatser dras till varandra\", \"ju fler kockar, desto sämre soppa\" mot \"många händer gör arbetet lätt\".\n\nDen formella psykologin kan hjälpa till att förena sådana motsägelser. För det första ordspråksparet finns det forskningsbelägg för båda. Psykologin försöker identifiera under vilka villkor respektive påstående gäller. De ser bara motsägelsefulla ut om man antar att bara det ena kan vara sant.\n\nPå så sätt kastar den vetenskapliga psykologin ljus över vår vardagsförståelse i stället för att förneka eller ogiltigförklara den. Kapitlets slutsats är att den vetenskapliga psykologin kompletterar och belyser vår vardagliga psykologiska kunskap."
     },
     {
-      "q": "Joynson called the view that our everyday understanding of people has no validity 'the behaviourists' prejudice'. Who are named as holding this view?",
+      "id": "k1-34",
+      "q": "Joynson kallade uppfattningen att vår vardagliga förståelse av människor saknar giltighet för \"behavioristernas fördom\". Vilka nämns som företrädare för den?",
       "options": [
-        "Heather and Legge",
-        "Skinner and Broadbent",
-        "Wundt and James",
-        "Allport and Thomas"
+        "Heather och Legge",
+        "Skinner och Broadbent",
+        "Wundt och James",
+        "Allport och Thomas"
       ],
       "answer": 1,
-      "explanation": "Skinner (1971) said 'it is science or nothing', and Broadbent (1961) also rejected everyday understanding. Heather (1976), by contrast, saw ordinary language as a refined psychological tool."
+      "explanation": "Skinner (1971) menade att \"det är vetenskap eller ingenting\", och Broadbent (1961) avvisade också vår vardagsförståelse.",
+      "details": "Mot Joynsons syn att vardagsförståelsen har värde står Skinner (1971), för vilken \"it is science or nothing\", alltså vetenskap eller ingenting. Även Broadbent (1961) avvisar giltigheten i vår vardagliga förståelse av oss själva och andra. Joynson kallar denna hållning \"behavioristernas fördom\" (the behaviourists' prejudice).\n\nDe andra namnen i alternativen förekommer också i kapitlet, men i andra roller:\n• Heather (1976) ser vardagsspråket som bärare av vår naturliga förståelse av människor, och Legge (1975) skiljer mellan formell och informell psykologi.\n• Wundt och James hör till psykologins tidiga historia.\n• Allport (1947) beskrev vetenskapens mål som förståelse, förutsägelse och kontroll utöver sunt förnuft, och Thomas (1985) definierade teori som en lins.\n\nInget av de andra paren avvisade vardagsförståelsen helt."
     }
   ]
 }
