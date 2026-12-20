@@ -54,3 +54,10 @@ också att kopiera. Ärendena används sedan för att rätta frågorna i `www/qu
 Varje APK-bygge signeras med en ny nyckel. Om du någon gång bygger en ny APK måste du därför
 avinstallera den gamla appen först, och då försvinner din sparade statistik. Det behövs bara om du
 ändrar `capacitor.config.json`.
+
+## Regler för frågorna (från feedback)
+
+- Använd aldrig bara ett namn eller årtal, varken i frågor eller svarsalternativ. Namn och årtal ska alltid
+  kopplas till ett begrepp, en teori eller en modell, t.ex. "behaviorismen (Watson)".
+- Mer info ska ha tydliga exempel där det går.
+- Feedback där det står att den gäller alla frågor tillämpas på alla frågor, inte bara den den skrevs på.

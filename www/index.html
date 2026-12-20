@@ -94,7 +94,6 @@ const app = document.getElementById('app');
 const LETTERS = 'ABCD';
 const COUNTS = [5, 10, 15, 20, 0];          // 0 = alla
 const MAX_BOX = 5;                           // nivå 0–5, se weight()
-const FB_TYPES = ['Fel svar markerat som rätt', 'Otydlig eller felaktig fråga', 'Fel eller brist i förklaringen', 'Stavfel eller språk', 'Annat'];
 
 const store = {
   load() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; } },
@@ -304,10 +303,8 @@ function feedbackForm(q, back) {
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
     <h2>Feedback på frågan</h2>
     <p class="hint">${esc(q.q)}</p>
-    <div class="label">Vad gäller det?</div>
-    <select id="type">${FB_TYPES.map(t => `<option>${esc(t)}</option>`).join('')}</select>
-    <div class="label">Beskriv</div>
-    <textarea id="text" placeholder="T.ex. vad som är fel och vad det borde vara, gärna med sidnummer i boken."></textarea>
+    <textarea id="text" placeholder="Skriv vad som är fel, vad som saknas eller vad du vill ändra."></textarea>
+    <p class="hint">Skriv "gäller alla frågor" om det du skriver ska gälla alla frågor och inte bara den här.</p>
     <button class="primary" id="send">Spara och skicka</button>
     <button class="secondary" id="save">Spara bara i telefonen</button>`;
   window.scrollTo(0, 0);
@@ -315,7 +312,7 @@ function feedbackForm(q, back) {
   const make = () => {
     const text = $('text').value.trim();
     if (!text) { toast('Skriv något först'); return null; }
-    const f = { at: new Date().toISOString(), chapter: quiz.id, qid: q.id, question: q.q, type: $('type').value, text, sent: false };
+    const f = { at: new Date().toISOString(), chapter: quiz.id, qid: q.id, question: q.q, text, sent: false };
     saved.feedback.push(f); persist(); return f;
   };
   $('save').onclick = () => { if (make()) { toast('Feedback sparad'); back(); } };
@@ -323,11 +320,11 @@ function feedbackForm(q, back) {
 }
 
 function fbText(f) {
-  return `Fråga ${f.qid} (${f.chapter}): ${f.question}\nTyp: ${f.type}\nDatum: ${f.at.slice(0, 10)}\n\n${f.text}`;
+  return `Fråga ${f.qid} (${f.chapter}): ${f.question}\nDatum: ${f.at.slice(0, 10)}\n\n${f.text}`;
 }
 
 function sendToGitHub(list) {
-  const title = list.length === 1 ? `Feedback ${list[0].qid}: ${list[0].type}` : `Feedback på ${list.length} frågor`;
+  const title = list.length === 1 ? `Feedback ${list[0].qid}` : `Feedback på ${list.length} frågor`;
   let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från PsykQuiz_';
   if (body.length > 6000) body = body.slice(0, 6000) + '\n\n[avkortad]';
   const url = `https://github.com/${REPO}/issues/new?labels=feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
@@ -349,7 +346,7 @@ function feedbackList() {
       <div style="margin-top:14px">${list.map((f, i) => `<div class="card fb">
         <div class="meta">${esc(f.qid)} · ${esc(f.at.slice(0, 10))} · ${f.sent ? 'skickad' : 'ej skickad'}</div>
         <div class="q">${esc(f.question)}</div>
-        <div><em>${esc(f.type)}</em></div><div>${esc(f.text)}</div>
+        <div>${esc(f.text)}</div>
         <button class="link" data-del="${i}">Ta bort</button></div>`).reverse().join('')}</div>`
       : '<p class="card empty">Du har inte skrivit någon feedback än. Tryck "Ge feedback" efter att du svarat på en fråga.</p>'}`;
   $('back').onclick = home;
