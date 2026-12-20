@@ -1,0 +1,380 @@
+{
+  "chapter": 1,
+  "title": "What is this thing called Psychology?",
+  "questions": [
+    {
+      "q": "Why is 1879 usually given as the year Psychology became a separate discipline?",
+      "options": [
+        "Wundt opened the first psychological laboratory in Leipzig",
+        "James published his definition of Psychology as the science of mental life",
+        "Freud first published his psychoanalytic theory of personality",
+        "Watson published his behaviourist manifesto in the USA"
+      ],
+      "answer": 0,
+      "explanation": "Wundt's laboratory in Leipzig (1879) marks the start. James wrote in 1890, Freud published in 1900 and Watson in 1913."
+    },
+    {
+      "q": "What mainly separated Wundt's 'new Psychology' from its parent discipline, philosophy?",
+      "options": [
+        "Its focus on the unconscious mind rather than conscious experience",
+        "Its emphasis on measurement and control under standardised conditions",
+        "Its rejection of the mind as a topic worth studying",
+        "Its reliance on studying non-human animals instead of people"
+      ],
+      "answer": 1,
+      "explanation": "Philosophers had discussed the mind for millennia. What was new was applying scientific methods: the same surroundings, stimuli and instructions for each participant."
+    },
+    {
+      "q": "Structuralism aimed to:",
+      "options": [
+        "Explain behaviour solely through conditioning and observable responses",
+        "Show that perception is organised into wholes that cannot be reduced",
+        "Break conscious thought down into its basic elements through introspection",
+        "Model the mind as an information-processing system like a computer"
+      ],
+      "answer": 2,
+      "explanation": "Structuralism used introspection to analyse conscious thought into basic elements, much as chemists break compounds into elements."
+    },
+    {
+      "q": "What was Watson's central objection to introspection?",
+      "options": [
+        "It was too time-consuming to be practical in a laboratory",
+        "It ignored the role of the unconscious mind in behaviour",
+        "It relied too heavily on studying non-human animals",
+        "Its results are subjective and can never be proved or disproved"
+      ],
+      "answer": 3,
+      "explanation": "Only the individual can observe their own mental processes, so if two people give different introspective reports there is no objective way to decide who is right."
+    },
+    {
+      "q": "Which definition of Psychology is most clearly a behaviourist one?",
+      "options": [
+        "'The division of Natural Science which takes human behaviour – the doings and sayings – as its subject matter'",
+        "'The Science of Mental Life, both of its phenomena and of their conditions'",
+        "'The scientific study of people, the mind and behaviour'",
+        "'The scientific study of behaviour, including processes that can only be inferred, such as thoughts and dreams'"
+      ],
+      "answer": 0,
+      "explanation": "Watson (1919) limited Psychology to observable behaviour. James (1890) focused on mental life, the BPS definition includes the mind, and Clark and Miller (1970) include inferred processes."
+    },
+    {
+      "q": "According to Watson, how should people be studied?",
+      "options": [
+        "Through in-depth analysis of their dreams, memories and unconscious motives",
+        "As complex animals, using the same objective methods as chemistry and physics",
+        "Through carefully trained introspection of their own perceptions and sensations",
+        "As information processors whose mental programs can be inferred"
+      ],
+      "answer": 1,
+      "explanation": "Watson thought Psychology could only be scientific by copying the natural sciences and their objective methods."
+    },
+    {
+      "q": "Both the Gestalt school and Freud's psychoanalytic theory are presented as:",
+      "options": [
+        "Developments that grew directly out of Watson's behaviourism",
+        "Approaches mainly concerned with perceptual organisation",
+        "Alternatives or reactions to the dominant approaches of their time",
+        "Early versions of cognitive science based on the computer analogy"
+      ],
+      "answer": 2,
+      "explanation": "Freud's theory was a major alternative to behaviourism. The Gestalt school reacted against both structuralism and behaviourism."
+    },
+    {
+      "q": "The Gestalt principle 'the whole is greater than the sum of its parts' was a direct challenge to:",
+      "options": [
+        "The psychodynamic idea that an unconscious mind drives behaviour",
+        "The lifespan approach in Developmental Psychology",
+        "The use of the computer analogy to explain human cognitive processes",
+        "Wundt's attempt to break perception down into constituent sensations"
+      ],
+      "answer": 3,
+      "explanation": "The Gestalt psychologists argued that perceptions cannot be broken down in the way Wundt proposed, or in the way behaviourists broke down behaviour."
+    },
+    {
+      "q": "Why did many psychologists in the late 1950s turn to the work of computer scientists?",
+      "options": [
+        "To study complex behaviours that learning theory had neglected or oversimplified",
+        "To replace laboratory experiments with field studies of everyday behaviour",
+        "To give more weight to unconscious motives and early childhood experience",
+        "To prove that introspection could be made objective and replicable"
+      ],
+      "answer": 0,
+      "explanation": "Complex processes such as memory, problem-solving and language had been neglected or oversimplified by conditioning theory. Computer science offered a new way to model them."
+    },
+    {
+      "q": "How do cognitive processes count as acceptable scientific subject matter, even though they cannot be directly observed?",
+      "options": [
+        "They can be measured directly through introspection carried out under controlled laboratory conditions",
+        "They can be inferred from public performance, such as memory tests and problem-solving tasks",
+        "They are identical to brain activity, so they can be recorded with brain scans",
+        "Watson showed that thinking is simply a form of verbal behaviour, which can be observed"
+      ],
+      "answer": 1,
+      "explanation": "The processes themselves stay inaccessible, but they can be studied indirectly through what people say and do, as long as they are made 'public'."
+    },
+    {
+      "q": "Clark and Miller's (1970) definition of Psychology reflects the combined influence of:",
+      "options": [
+        "Structuralism and Gestalt Psychology",
+        "Psychoanalysis and the lifespan approach",
+        "Behaviourism and Cognitive Psychology",
+        "Comparative Psychology and evolutionary theory"
+      ],
+      "answer": 2,
+      "explanation": "It calls Psychology the scientific study of behaviour (behaviourist), but includes inferred processes such as thoughts and dreams (cognitive)."
+    },
+    {
+      "q": "A study investigating how memory processes affect eyewitness testimony, with the aim of improving police procedures, is best described as:",
+      "options": [
+        "Pure research within the person approach",
+        "Pure research within Comparative Psychology",
+        "Applied research within Social Psychology only",
+        "Applied research drawing on Cognitive Psychology"
+      ],
+      "answer": 3,
+      "explanation": "It aims to solve a practical problem, which makes it applied research. Memory belongs to Cognitive Psychology, which the chapter notes has practical implications such as eyewitness testimony."
+    },
+    {
+      "q": "According to Legge (1975), the process approach includes which three areas?",
+      "options": [
+        "Physiological, Cognitive and Comparative Psychology",
+        "Social, Developmental and Cognitive Psychology",
+        "Physiological, Social and Individual differences",
+        "Clinical, Educational and Occupational Psychology"
+      ],
+      "answer": 0,
+      "explanation": "The process approach covers Physiological (Bio-), Cognitive and Comparative Psychology. The person approach covers Social and Developmental Psychology and individual differences."
+    },
+    {
+      "q": "Which of these is classified under the person approach?",
+      "options": [
+        "Comparative Psychology",
+        "Individual differences",
+        "Physiological Psychology",
+        "Cognitive Psychology"
+      ],
+      "answer": 1,
+      "explanation": "The person approach covers Social Psychology, Developmental Psychology and individual differences. The other three belong to the process approach."
+    },
+    {
+      "q": "How do the process and person approaches typically view differences between humans and other species?",
+      "options": [
+        "Both see them as qualitative (differences in kind)",
+        "Both see them as quantitative (differences of degree)",
+        "Process: quantitative (degree). Person: qualitative (kind)",
+        "Process: qualitative (kind). Person: quantitative (degree)"
+      ],
+      "answer": 2,
+      "explanation": "The process approach assumes processes such as learning are essentially the same in all species and differ only in degree. The person approach assumes differences in kind."
+    },
+    {
+      "q": "Which research method is more typical of the person approach than the process approach?",
+      "options": [
+        "Laboratory experiments using non-human animals as participants",
+        "Introspection carried out under strictly controlled conditions",
+        "Brain-scanning to localise functions in specific brain areas",
+        "Field studies and correlational studies with human participants"
+      ],
+      "answer": 3,
+      "explanation": "The process approach relies mostly on laboratory experiments, often with animals. The person approach uses more field studies and non-experimental methods with humans."
+    },
+    {
+      "q": "What is the theoretical basis of Comparative Psychology?",
+      "options": [
+        "Evolutionary theory",
+        "Psychoanalytic theory",
+        "Information-processing theory",
+        "Structuralism"
+      ],
+      "answer": 0,
+      "explanation": "Comparative Psychology studies similarities and differences between species, partly to understand human behaviour better, and builds on evolutionary theory."
+    },
+    {
+      "q": "Some psychologists claim that 'all Psychology is Social Psychology'. What is their reasoning?",
+      "options": [
+        "Social Psychology was the first branch of Psychology to use controlled experiments",
+        "All behaviour occurs in a social context, and others influence us even when we are alone",
+        "Every other branch of Psychology is ultimately based on social cognition",
+        "Only social behaviour can be observed and measured by more than one person"
+      ],
+      "answer": 1,
+      "explanation": "The argument is that behaviour is always influenced by others, even when they are not present, although their influence is more direct when they are."
+    },
+    {
+      "q": "What is meant by the lifespan approach in Developmental Psychology?",
+      "options": [
+        "Development is mainly determined by genetic factors from birth",
+        "Development should be studied by following the same people over their whole lives",
+        "Development continues beyond childhood and adolescence into adulthood and old age",
+        "Each life stage must be completed before the next can begin"
+      ],
+      "answer": 2,
+      "explanation": "The key change over recent decades is recognising that development is lifelong, not limited to childhood and adolescence."
+    },
+    {
+      "q": "Hartley and Branthwaite argue that what mainly differs between psychologists working in different applied areas is:",
+      "options": [
+        "The skills they use",
+        "The theoretical approach they must adopt",
+        "Whether they hold chartered status",
+        "The subject matter of their jobs"
+      ],
+      "answer": 3,
+      "explanation": "They see the skills (counsellor, expert, toolmaker, etc.) as largely shared. The subject matter differs. An applied psychologist uses specialised skills appropriately in different situations."
+    },
+    {
+      "q": "An applied psychologist who develops questionnaires, interview schedules and computer-based aptitude tests is mainly acting in which of the seven roles?",
+      "options": [
+        "Toolmaker",
+        "Theoretician",
+        "Agent for change",
+        "Detached investigator"
+      ],
+      "answer": 0,
+      "explanation": "The 'toolmaker' role means using and developing measures and techniques, such as psychometric tests, to analyse and assess problems."
+    },
+    {
+      "q": "Which applied area forms the largest single division within the BPS?",
+      "options": [
+        "Occupational Psychology",
+        "Clinical Psychology",
+        "Educational Psychology",
+        "Forensic Psychology"
+      ],
+      "answer": 1,
+      "explanation": "Clinical Psychology is the largest division both in the BPS and in the USA."
+    },
+    {
+      "q": "How is psychotherapy distinguished from other forms of treatment in the chapter?",
+      "options": [
+        "It is carried out only by Clinical Psychologists and is based on the principles of learning theory",
+        "It is a form of physical (somatic) treatment based on the medical model of illness",
+        "It derives from Freud's psychoanalysis and differs from both behavioural and physical treatments",
+        "It is the same as behaviour modification, but carried out in group rather than individual settings"
+      ],
+      "answer": 2,
+      "explanation": "In all its forms, psychotherapy derives from psychoanalysis. Behaviour therapy comes from learning theory, and somatic treatments from the medical model."
+    },
+    {
+      "q": "Who is the largest single employer of Forensic Psychologists in the UK?",
+      "options": [
+        "The National Health Service",
+        "The police service",
+        "University departments",
+        "HM Prison Service"
+      ],
+      "answer": 3,
+      "explanation": "HM Prison Service, which includes the Home Office Research and Development Unit, is the largest employer. Forensic psychologists also work in health services, the police and probation."
+    },
+    {
+      "q": "Designing equipment such as telephone dialling codes or decimal coins to suit human memory and perception is called:",
+      "options": [
+        "'Fitting the job to the person' (ergonomics)",
+        "'Fitting the person to the job' (training)",
+        "Organisational Psychology",
+        "Industrial rehabilitation"
+      ],
+      "answer": 0,
+      "explanation": "Ergonomics (human or Engineering Psychology) applies experimental findings to the design of equipment to make best use of human abilities and reduce accidents and fatigue."
+    },
+    {
+      "q": "Which activity is most characteristic of a Health Psychologist?",
+      "options": [
+        "Assessing the risk of releasing prisoners and devising anger-management programmes",
+        "Designing interventions to reduce damaging behaviours such as smoking and poor diet",
+        "Administering IQ tests to assess learning difficulties in schoolchildren",
+        "Advising on working conditions to maximise productivity among production-line workers"
+      ],
+      "answer": 1,
+      "explanation": "Health Psychology uses psychological principles to change attitudes and behaviour around health and illness. The other options describe forensic, educational and occupational work."
+    },
+    {
+      "q": "Memory, learning and intelligence are described as hypothetical constructs. What risk does the chapter associate with such terms?",
+      "options": [
+        "Operationalisation: defining them so narrowly that they lose their usefulness",
+        "Introspection: relying on subjective self-reports to measure what they refer to",
+        "Reification: treating them as real 'things' instead of ways of making sense of behaviour",
+        "Reductionism: explaining them only in terms of activity in the brain and nervous system"
+      ],
+      "answer": 2,
+      "explanation": "Hypothetical constructs are inferred from behaviour, not directly observed. The danger is reification: thinking of them as actual entities."
+    },
+    {
+      "q": "How does the chapter distinguish a model from a theory?",
+      "options": [
+        "A model can be tested directly, whereas a theory can never be tested empirically",
+        "A model is a set of interrelated statements, whereas a theory is a single image",
+        "A model only describes the facts, while a theory is used only to make predictions",
+        "A model is built on a single fundamental idea or image, making it less complex than a theory"
+      ],
+      "answer": 3,
+      "explanation": "A model is a kind of metaphor based on one idea. A theory is a complex set of interrelated statements that try to explain phenomena. A hypothesis is a testable statement, usually derived from a model or theory."
+    },
+    {
+      "q": "Which statement best describes a hypothesis?",
+      "options": [
+        "A testable statement about the relationship between two or more variables",
+        "An explanation of how the facts fit together, acting like a lens",
+        "A metaphor that compares something complex with something simpler",
+        "A construct inferred from observable behaviour"
+      ],
+      "answer": 0,
+      "explanation": "A hypothesis is testable and usually derived from a model or theory. 'How the facts fit together' is Thomas's (1985) definition of a theory."
+    },
+    {
+      "q": "Why would a psychologist say that telling a child to 'behave yourself' is meaningless?",
+      "options": [
+        "Children cannot control their behaviour until adolescence",
+        "We are behaving all the time, even when asleep",
+        "Behaviour can only be judged within a social context",
+        "Behaviour refers only to learned responses"
+      ],
+      "answer": 1,
+      "explanation": "In technical usage, behaving is something we all do constantly, so 'behave yourself' makes no sense. It shows how psychologists use everyday words in a technical way."
+    },
+    {
+      "q": "What paradox does Joynson (1974) identify for Psychology?",
+      "options": [
+        "Psychology studies behaviour but cannot observe it directly",
+        "Psychology claims to be a science but rejects experiments",
+        "Psychology tries to understand a creature that already understands itself",
+        "Psychology studies the mind but only animals can be studied objectively"
+      ],
+      "answer": 2,
+      "explanation": "People already understand, predict and control their own behaviour to a large extent. Joynson asks: if the psychologist did not exist, would it be necessary to invent him?"
+    },
+    {
+      "q": "How do Legge (1975) and others resolve the dilemma that 'we are all psychologists'?",
+      "options": [
+        "By rejecting common-sense understanding of people as completely invalid and unscientific",
+        "By arguing that only Clinical Psychologists are real psychologists",
+        "By limiting Psychology to the study of non-human animals in the laboratory",
+        "By distinguishing informal (common-sense) from formal (scientific) Psychology"
+      ],
+      "answer": 3,
+      "explanation": "Informal psychology is unsystematic and hard to check. Formal Psychology aims to provide a systematic, public and communicable body of knowledge."
+    },
+    {
+      "q": "Proverbs such as 'Birds of a feather flock together' and 'Opposites attract' seem to contradict each other. How can formal Psychology help?",
+      "options": [
+        "By identifying the conditions under which each statement applies",
+        "By showing that one proverb is supported by research and the other is false",
+        "By proving that folk wisdom contains no grain of truth at all",
+        "By replacing proverbs with carefully controlled introspective reports"
+      ],
+      "answer": 0,
+      "explanation": "There is evidence for both. They only seem contradictory if we assume just one can be true. Scientific Psychology sheds light on everyday understanding without invalidating it."
+    },
+    {
+      "q": "Joynson called the view that our everyday understanding of people has no validity 'the behaviourists' prejudice'. Who are named as holding this view?",
+      "options": [
+        "Heather and Legge",
+        "Skinner and Broadbent",
+        "Wundt and James",
+        "Allport and Thomas"
+      ],
+      "answer": 1,
+      "explanation": "Skinner (1971) said 'it is science or nothing', and Broadbent (1961) also rejected everyday understanding. Heather (1976), by contrast, saw ordinary language as a refined psychological tool."
+    }
+  ]
+}
