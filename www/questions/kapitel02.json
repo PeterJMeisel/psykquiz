@@ -1,0 +1,436 @@
+{
+  "chapter": 2,
+  "title": "Teoretiska perspektiv inom psykologin",
+  "source": "Gross: Psychology – The Science of Mind and Behaviour, 7:e uppl., kapitel 2",
+  "questions": [
+    {
+      "id": "k2-01",
+      "q": "Vad är ett teoretiskt perspektiv (theoretical approach) enligt kapitlet?",
+      "options": [
+        "En enskild teori som har prövats och bekräftats i experiment",
+        "En allmän syn på människan med grundantaganden som teorierna inom perspektivet delar",
+        "En statistisk metod för att jämföra olika teoriers förklaringsvärde",
+        "En behandlingsmetod som bygger på en viss teori om psykisk ohälsa"
+      ],
+      "answer": 1,
+      "explanation": "Ett perspektiv är mindre tydligt avgränsat än en teori. Det ger en allmän bild av människan, och flera teorier inom samma perspektiv delar dess grundantaganden.",
+      "details": "Olika psykologer gör olika antaganden om vilka sidor hos människan som är viktigast att studera. Det ger en underliggande bild (modell) av vad människor är. Bilden styr i sin tur synen på vad som är normalt, hur utveckling går till, vilka forskningsmetoder som föredras, vad som orsakar psykisk ohälsa och hur den ska behandlas.\n\nEtt teoretiskt perspektiv är enligt Coolican m.fl. (1996) inte lika tydligt avgränsat som en teori. Det säger ungefär: \"vi ser människor som fungerande enligt dessa grundprinciper, och förklaringar av beteende måste hålla sig inom dem\". De flesta perspektiv rymmer två eller fler teorier som delar samma grundantaganden och därför får en gemensam \"smak\".\n\nKapitlet går igenom sju perspektiv: det biologiska, det behavioristiska, det psykodynamiska, det humanistiska, det kognitiva, socialkonstruktionismen och evolutionspsykologin.\n\nExempel: Inom det psykodynamiska perspektivet finns både Freuds psykoanalys och Eriksons psykosociala teori. Teorierna skiljer sig åt, men båda utgår från att inre, delvis omedvetna krafter driver beteendet."
+    },
+    {
+      "id": "k2-02",
+      "q": "Vilken fråga försöker beteendegenetiken (inom det biologiska perspektivet) besvara?",
+      "options": [
+        "Vilka hjärnområden som aktiveras när vi löser ett visst problem",
+        "Hur ett beteende har hjälpt våra förfäder att överleva på savannen",
+        "Hur stor del av variationen i en egenskap som beror på gener, delad miljö respektive icke-delad miljö",
+        "Hur förstärkning och bestraffning formar beteende över tid"
+      ],
+      "answer": 2,
+      "explanation": "Beteendegenetiker försöker räkna ut hur mycket av skillnaderna mellan människor i t.ex. intelligens som beror på ärftlighet, delad miljö och icke-delad miljö.",
+      "details": "Beteendegenetiker försöker kvantifiera hur mycket av variationen i en egenskap, som intelligens, aggressivitet eller schizofreni, som kan tillskrivas:\n• genetiska skillnader mellan människor (ärftlighet, heritability),\n• delad miljö (skillnader mellan familjer, som socioekonomisk status),\n• icke-delad miljö (skillnader inom en familj, som att föräldrar behandlar syskon olika).\n\nProblemet är att gener och miljö annars sammanblandas (confounding): ju mer genetiskt lika två personer är, desto mer lika är också deras miljöer, eftersom föräldrar och barn oftast bor tillsammans. De två huvudmetoderna för att reda ut detta är tvillingstudier och adoptionsstudier.\n\nHjärnaktivering hör till neurovetenskapen, överlevnadsvärde till evolutionspsykologin och förstärkning till behaviorismen.\n\nExempel: Om enäggstvillingar (som har samma gener) är mycket mer lika i intelligens än tvåäggstvillingar (som delar ungefär hälften av generna), trots att båda paren vuxit upp i samma familj, talar det för att gener spelar en betydande roll."
+    },
+    {
+      "id": "k2-03",
+      "q": "Varför är det särskilt värdefullt att jämföra enäggstvillingar som vuxit upp tillsammans med enäggstvillingar som vuxit upp åtskilda?",
+      "options": [
+        "Det gör det möjligt att skilja genetiska faktorer från miljöfaktorer",
+        "Det visar vilka hjärnområden som skiljer sig mellan tvillingar",
+        "Det bevisar att egenskapen är helt genetiskt bestämd",
+        "Det gör att man kan studera hur förstärkning påverkar syskon olika"
+      ],
+      "answer": 0,
+      "explanation": "Enäggstvillingar har samma gener. Om de liknar varandra även när de vuxit upp i olika miljöer talar det för genernas betydelse.",
+      "details": "Att barn till en förälder med schizofreni oftare själva får schizofreni kan förklaras både genetiskt och miljömässigt, eftersom de delar både gener och hem med föräldern. Genetisk likhet och miljölikhet följs alltså åt.\n\nEtt sätt att komma runt problemet är att jämföra hur ofta båda tvillingarna i ett par har en egenskap (överensstämmelse) hos enäggstvillingar uppvuxna tillsammans (MZsRT) och åtskilda (MZsRA). Generna är desamma i båda grupperna, men miljön skiljer sig i den andra. Studier av åtskilda enäggstvillingar är en sorts adoptionsstudie.\n\nMetoden visar hur mycket gener och miljö bidrar, men den bevisar aldrig att något är helt genetiskt bestämt.\n\nExempel: Om båda tvillingarna i ett par som separerats vid födseln och vuxit upp i olika familjer ändå utvecklar schizofreni betydligt oftare än slumpen skulle ge, är det svårt att förklara med gemensam uppväxtmiljö."
+    },
+    {
+      "id": "k2-04",
+      "q": "Vad är den centrala kritiken mot påståenden om att hjärnavbildning (fMRI) har hittat t.ex. ett \"kärlekscentrum\" i hjärnan?",
+      "options": [
+        "fMRI-bilderna är fotografier av hjärnan i realtid och därför för detaljerade att tolka",
+        "fMRI mäter syreförbrukning över sekunder och inte nervcellernas aktivitet direkt, så bilderna kan inte tas bokstavligt",
+        "fMRI kan bara användas på djur och resultaten går inte att överföra till människor",
+        "fMRI mäter bara medvetna tankar, inte omedvetna processer"
+      ],
+      "answer": 1,
+      "explanation": "Bilderna visar vilka områden som förbrukar mest syre, omräknat av en dator. Det är svårt att utifrån en \"lysande fläck\" säga vad personen tänker.",
+      "details": "Bokens diskussion om neurovetenskap (Critical Discussion 2.1) tar upp flera problem:\n• fMRI-bilder är inte fotografier av hjärnan i arbete. De är datorframställda representationer av de områden som förbrukar mest syre.\n• Nervcellernas aktivitet sker på millisekunder, medan förändringar i syreförbrukning sker på sekunder. fMRI mäter alltså inte nervaktivitet direkt.\n• Därför kan påståenden om ett \"religiöst centrum\" eller \"kärlekscentrum\" inte tas bokstavligt. Neuroforskare kallar sådana studier nedsättande för \"blobology\".\n• Vul m.fl. (2009) visade att många studier använt en partisk analys där samma data användes för att både hitta och bekräfta samband, vilket nästan garanterar signifikanta resultat.\n• Att ge hjärnbaserade förklaringar automatisk företräde kallas neurocentrism, en form av reduktionism.\n\nRobson (2013) varnar samtidigt för överdriven neuroskepticism: tekniken är ung och förbättras snabbt.\n\nExempel: En försvarsadvokat hävdar att klientens hjärnskanning visar att \"hjärnan fick honom att döda\" (neurodeterminism). Kritiken i kapitlet innebär att en aktiv fläck på en bild inte kan visa vad personen tänkte eller ville."
+    },
+    {
+      "id": "k2-05",
+      "q": "Det biologiska perspektivet kallas reduktionistiskt. Vad innebär det?",
+      "options": [
+        "Att beteende förklaras utifrån fysiologiska strukturer och processer, som i sin tur förklaras med ännu mindre delar",
+        "Att perspektivet minskar antalet antaganden till ett minimum, enligt sparsamhetsprincipen",
+        "Att perspektivet bara studerar en liten del av befolkningen",
+        "Att beteende förklaras som en produkt av kultur och historia"
+      ],
+      "answer": 0,
+      "explanation": "Reduktionism innebär att psykologi förklaras med biologi, som i sin tur kan förklaras med kemi och fysik.",
+      "details": "Det biologiska perspektivet försöker förklara psykologiska processer och beteende hos människor och djur utifrån fysiska och fysiologiska strukturer, som samspelet mellan nervceller och hormoner. Dessa förklaras i sin tur med ännu mindre processer, som signalöverföringen i synapserna. Ytterst hävdar reduktionismen att all psykologi kan förklaras med biologi, som kan förstås med kemi och fysik.\n\nKritik: vissa psykologer menar att man då tappar helheten, personens upplevelser och samspelet med andra.\n\nFörsvar: reduktionism har varit framgångsrik i forskning. Den största insikten om Parkinsons sjukdom kom från att reducera den till biologisk nivå, där man vet att sjukdomen beror på att vissa nervceller i ett visst hjärnområde slutar fungera och dör. Men den nedstämdhet som ofta följer med sjukdomen är svårare att förklara så, vilket leder till den filosofiska frågan om förhållandet mellan hjärna och medvetande (kropp–själ-problemet).\n\nSparsamhetsprincipen (Occams rakkniv) hör till behaviorismen, och kultur och historia är socialkonstruktionismens förklaringar.\n\nExempel: Att förklara depression enbart som brist på signalsubstansen serotonin är reduktionistiskt. Det bortser från att förlust av ett jobb, ensamhet eller sättet personen tolkar sin situation på också spelar roll."
+    },
+    {
+      "id": "k2-06",
+      "q": "Vad skiljer metodologisk behaviorism (Watson) från radikal behaviorism (Skinner)?",
+      "options": [
+        "Metodologisk behaviorism förnekar att inre tillstånd finns, medan radikal behaviorism ser dem som verkliga orsaker till beteende",
+        "Metodologisk behaviorism studerar bara djur, medan radikal behaviorism bara studerar människor",
+        "Metodologisk behaviorism bortser från inre tillstånd eftersom de inte går att observera, medan radikal behaviorism ser dem som irrelevanta för att förklara beteende",
+        "Det finns ingen skillnad, termerna används synonymt"
+      ],
+      "answer": 2,
+      "explanation": "Den metodologiska behaviorismen lämnar inre tillstånd därhän eftersom de är otillgängliga. För Skinner är de irrelevanta som förklaringar, eftersom de själva ska förklaras utifrån förstärkning.",
+      "details": "Watson (1913) ville byta psykologins studieobjekt från sinne till beteende. Det kallas metodologisk behaviorism: man accepterar ofta att känslor och tankar finns, men studerar dem inte eftersom de inte är offentliga och inte kan bekräftas av flera personer. Det som var revolutionerande 1913 har blivit självklart, och man kan hävda att alla psykologer idag är metodologiska behaviorister (Blackman, 1980), eftersom de tror på empiriska metoder, mätning och experiment.\n\nSkinners radikala behaviorism går längre. Han erkänner att privata händelser finns, men menar att så kallade mentala aktiviteter är \"metaforer eller förklarande fiktioner\". Det radikala är påståendet att känslor och förnimmelser inte kan förklara beteende, utan själva ska förklaras genom en analys av beteendet. För metodologisk behaviorism är inre tillstånd otillgängliga, för Skinner är de irrelevanta och kan översättas till förstärkningsteorins språk.\n\nExempel: En student pluggar mycket. En vardagsförklaring är \"hon vill lyckas\". En metodologisk behaviorist skulle säga att viljan inte kan studeras vetenskapligt och mäta hur många timmar hon pluggar. Skinner skulle säga att \"viljan\" inte förklarar något alls: det är hennes tidigare belöningar, som bra betyg och beröm, som förklarar både pluggandet och känslan av att vilja."
+    },
+    {
+      "id": "k2-07",
+      "q": "Inom behaviorismen kallas inlärning ofta för \"S–R-psykologi\". Varför är det enligt kapitlet fel att beskriva operant betingning så?",
+      "options": [
+        "Eftersom operant betingning inte handlar om inlärning",
+        "Eftersom operant betingning bara gäller djur, inte människor",
+        "Eftersom S–R syftar på sparsamhetsprincipen, inte på stimulus och respons",
+        "Eftersom bara klassisk betingning innebär att ett stimulus automatiskt och förutsägbart utlöser en respons"
+      ],
+      "answer": 3,
+      "explanation": "I klassisk betingning utlöser stimulus en respons automatiskt. I operant betingning styrs beteendet av dess konsekvenser.",
+      "details": "S–R står för stimulus–respons. Både klassisk och operant betingning förklarar beteende (responser) utifrån händelser i omgivningen (stimuli), men på helt olika sätt:\n\n• Klassisk betingning (pavlovsk eller respondent betingning), grunden i Watsons behaviorism: ett stimulus utlöser en respons på ett förutsägbart och automatiskt sätt. Det är det \"S–R\" betyder.\n• Operant betingning (instrumentell betingning), kärnan i Skinners radikala behaviorism: individen gör något, och konsekvensen (förstärkning eller bestraffning) avgör om beteendet blir vanligare eller ovanligare.\n\nBåda är former av associativ inlärning, där kopplingar som inte fanns före inlärningen bildas mellan stimuli och responser. Tillsammans kallas de inlärningsteori (learning theory), till skillnad från \"theories of learning\", som oftast syftar på icke-behavioristiska teorier.\n\nExempel: Klassisk betingning: du hör ljudet från tandläkarens borr och får automatiskt hjärtklappning. Operant betingning: ett barn städar sitt rum och får beröm, och städar därför oftare. Barnet utlöses inte automatiskt av något stimulus att städa, utan beteendet styrs av vad som hände efteråt."
+    },
+    {
+      "id": "k2-08",
+      "q": "Vilken princip används inom behaviorismen för att hävda att en förklaring med färre antaganden är bättre?",
+      "options": [
+        "Sparsamhetsprincipen (Occams rakkniv)",
+        "Operationalisering",
+        "Fenomenologi",
+        "Determinism"
+      ],
+      "answer": 0,
+      "explanation": "Enligt sparsamhetsprincipen är en teori bättre ju färre antaganden den gör. Watson menade att introspektionen använde för många vaga begrepp.",
+      "details": "Box 2.2 sammanfattar behaviorismens grundantaganden:\n• Miljön är avgörande för beteende, nästan helt utan hänsyn till medfödda faktorer. Fokus ligger alltså på inlärning, främst klassisk och operant betingning.\n• Både klassisk och operant betingning är associativ inlärning.\n• Sparsamhetsprincipen (law of parsimony, Occams rakkniv): ju färre antaganden en teori gör, desto bättre. Watson ansåg att introspektionismen använde för många vaga begrepp som var svåra eller omöjliga att definiera och mäta.\n• Operationella definitioner: begrepp definieras i termer av observerbara, mätbara händelser.\n• Målet för en vetenskap om beteende är att förutsäga och kontrollera beteende.\n\nOperationalisering är också en behavioristisk princip, men den handlar om hur begrepp definieras, inte om antalet antaganden. Fenomenologi hör till det humanistiska perspektivet.\n\nExempel: En hund springer till dörren när husse kommer hem. En sparsam förklaring är att hunden har lärt sig att ljudet av nycklar följs av mat och uppmärksamhet. En mindre sparsam förklaring är att hunden \"saknat husse och längtat\", vilket kräver antaganden om inre tillstånd som inte går att observera."
+    },
+    {
+      "id": "k2-09",
+      "q": "Vilket av följande är ett praktiskt bidrag från det behavioristiska perspektivet?",
+      "options": [
+        "Klientcentrerad terapi",
+        "Rationell emotiv beteendeterapi (REBT)",
+        "Beteendeterapi och beteendemodifiering",
+        "Fri association och drömtolkning"
+      ],
+      "answer": 2,
+      "explanation": "Beteendeterapi bygger på klassisk betingning och beteendemodifiering på operant betingning.",
+      "details": "Kapitlet tar upp flera praktiska bidrag från behaviorismen:\n• Den metodologiska behaviorismen, med experiment, operationella definitioner och mätning, har påverkat hur all vetenskaplig psykologi bedrivs.\n• Beteendeterapi (bygger på klassisk betingning) och beteendemodifiering (bygger på operant betingning) är viktiga behandlingar av psykisk ohälsa och ett av de kliniska psykologernas viktigaste verktyg.\n• Beteendefarmakologi: förstärkningsscheman används för att testa nya läkemedels effekter på beteende.\n• Biofeedback: en icke-medicinsk behandling av stressrelaterade symtom, som har sitt ursprung i försök att påverka råttors autonoma funktioner med operanta tekniker.\n• Undervisningsmaskiner och programmerad inlärning, idag ofta datorstödd inlärning.\n\nKlientcentrerad terapi är humanistisk, REBT är kognitiv och fri association och drömtolkning är psykoanalytiska tekniker.\n\nExempel: Systematisk desensibilisering vid spindelfobi är beteendeterapi: personen lär sig koppla bilder av spindlar till avslappning i stället för rädsla. Ett tokensystem på ett behandlingshem, där önskat beteende belönas med poäng som kan bytas mot förmåner, är beteendemodifiering."
+    },
+    {
+      "id": "k2-10",
+      "q": "Vilken kritik riktar kapitlet mot Skinners sätt att mäta operant inlärning i \"Skinner-boxen\"?",
+      "options": [
+        "Att boxen gav djuren för stor frihet för att resultaten skulle bli tillförlitliga",
+        "Att den bara mätte hur ofta ett beteende förekom och bortsåg från intensitet, varaktighet och kvalitet",
+        "Att den byggde på introspektiva rapporter från försöksledaren",
+        "Att den bara kunde användas för att studera klassisk betingning"
+      ],
+      "answer": 1,
+      "explanation": "Antalet spaktryck blev standardmåttet. Det var praktiskt, men blev till slut en del av teorin, ett fall där forskningsmetoden styrde teorin.",
+      "details": "Skinner-boxen är en kammare där råttors och duvors miljö kan kontrolleras helt av försöksledaren. En råtta som trycker på en spak skulle motsvara katten som öppnade en lucka i Thorndikes problemlåda (1898), och antalet spaktryck (svarsfrekvensen) blev standardmåttet på operant inlärning.\n\nGlassman (1995) påpekar att fokuset på frekvens var ett praktiskt val som till slut blev en del av hela teorin, \"ett fall där forskningsmetoder styrde teorin\". I vardagen är frekvens inte alltid det mest meningsfulla. Ska vi bedöma en författare efter hur många böcker hen ger ut, i stället för vad de innehåller?\n\nEn andra kritik är att Skinners påstående att människor kan förutsägas och kontrolleras på samma sätt som djur oftast bara accepteras av andra beteendeanalytiker. Språket gör att vi kan tänka på regler och principer som aldrig har observerats, och mycket av vårt beteende styrs av dem. Beteendevetenskapen kan inte heller förklara kreativitet, som i musik, litteratur och vetenskap.\n\nExempel: Två elever räcker upp handen lika många gånger på en lektion. Den ena ställer genomtänkta frågor och den andra säger samma sak varje gång. Räknar man bara frekvensen ser de likadana ut."
+    },
+    {
+      "id": "k2-11",
+      "q": "Vad betyder \"psykodynamisk\"?",
+      "options": [
+        "Att beteende formas av belöningar och bestraffningar i omgivningen",
+        "Att människan strävar mot personlig utveckling och självförverkligande",
+        "Att beteende förklaras utifrån hur hjärnan bearbetar information",
+        "Att aktiva krafter inom personligheten, särskilt omedvetna konflikter, driver beteendet"
+      ],
+      "answer": 3,
+      "explanation": "Psykodynamisk syftar på de inre krafterna i personligheten som motiverar beteende, särskilt omedvetna konflikter mellan personlighetens delar.",
+      "details": "Termen psykodynamisk syftar på de aktiva krafterna inom personligheten som motiverar beteende, och på beteendets inre orsaker, särskilt den omedvetna konflikten mellan de olika strukturer som tillsammans bildar personligheten.\n\nFreuds psykoanalytiska teori var den första psykodynamiska teorin, men alla psykodynamiska teorier är inte psykoanalytiska. Jungs analytiska psykologi, Adlers individualpsykologi och Eriksons psykosociala teori är psykodynamiska men inte psykoanalytiska. De bygger vidare på Freud men har förkastat några av hans grundantaganden.\n\nDe andra alternativen beskriver behaviorismen (belöningar), det humanistiska perspektivet (självförverkligande) och det kognitiva perspektivet (informationsbearbetning).\n\nExempel: En person blir ovanligt arg på sin chef utan att förstå varför. En psykodynamisk förklaring kan vara att chefen omedvetet påminner om en sträng förälder, och att gamla, bortträngda känslor riktas mot chefen."
+    },
+    {
+      "id": "k2-12",
+      "q": "Vad är bortträngning (repression) inom psykoanalysen, och varför såg Freud den som så viktig?",
+      "options": [
+        "Att man medvetet väljer att inte tänka på något obehagligt, vilket Freud såg som ett tecken på psykisk hälsa",
+        "Att hotfulla eller obehagliga upplevelser \"glöms\" och blir otillgängliga för medvetandet. Freud kallade den hörnstenen som hela psykoanalysen vilar på",
+        "Att barnets sexualdrift trycks ner under latensperioden, vilket Freud såg som grunden för moralen",
+        "Att terapeuten styr bort klienten från smärtsamma ämnen för att undvika ångest"
+      ],
+      "answer": 1,
+      "explanation": "Bortträngning gör hotfulla minnen omedvetna. Den är en viktig försvarsmekanism, och Freud kallade den den mest väsentliga delen av psykoanalysen.",
+      "details": "Box 2.3 sammanfattar psykoanalysens grundprinciper:\n• Mycket av vårt beteende styrs av omedvetna tankar, önskningar och minnen. Det vi är medvetna om är toppen av ett isberg. Mycket är förmedvetet (inte tillgängligt just nu) eller omedvetet (helt otillgängligt). Det omedvetna kan göras medvetet med tekniker som fri association, drömtolkning och överföring, psykoanalysens hörnstenar.\n• Mycket har blivit omedvetet genom bortträngning: hotfulla eller obehagliga upplevelser \"glöms\" och låses in utanför medvetandet. Bortträngning är en viktig försvarsmekanism (jagförsvar). Freud (1914) kallade den hörnstenen \"som hela psykoanalysens byggnad vilar på\". Den hänger ihop med motstånd, vars tolkning är en annan viktig teknik.\n• Infantil sexualitet: sexualdriften är aktiv från födseln och utvecklas genom fem psykosexuella stadier. Det viktigaste är det falliska stadiet (3–5/6 år), då alla barn går igenom oidipuskomplexet.\n• Tidiga erfarenheter formar den senare personligheten: \"barnet är mannens fader\".\n\nBortträngning är omedveten, inte ett medvetet val, vilket utesluter första alternativet.\n\nExempel: En vuxen som var med om en svår olycka som barn minns ingenting av den, men får stark ångest i bilar utan att veta varför. Enligt psykoanalysen kan minnet vara bortträngt men ändå påverka beteendet."
+    },
+    {
+      "id": "k2-13",
+      "q": "Varför kallas Freuds teori ofta ovetenskaplig, med reaktionsbildning som exempel?",
+      "options": [
+        "Eftersom den bara bygger på studier av djur",
+        "Eftersom den bygger på för få begrepp för att förklara komplext beteende",
+        "Eftersom den inte går att falsifiera: både ett utfall och dess motsats kan förklaras av teorin",
+        "Eftersom den förnekar att barndomen påverkar den vuxna personligheten"
+      ],
+      "answer": 2,
+      "explanation": "Om förutsägelsen stämmer stöds teorin, och om motsatsen inträffar förklaras det med reaktionsbildning. Det blir \"krona jag vinner, klave du förlorar\".",
+      "details": "Kritiken (Eysenck, 1985; Popper, 1959) är att psykodynamiska teorier är ofalsifierbara, det vill säga omöjliga att motbevisa. Exempel: Freudianer förutsade att \"beroende\" män föredrar kvinnor med stora bröst. Om det stämmer stöds teorin. Om männen i stället föredrar små bröst (Scodel, 1957) kan man hänvisa till reaktionsbildning, en försvarsmekanism där en omedveten önskan visar sig som sin motsats. Teorin vinner alltid.\n\nMotargument i kapitlet:\n• Kline (1984, 1989): det är fel att se reaktionsbildning som typiskt för hela teorin. Teorin är en samling hypoteser, vissa mer centrala och bättre underbyggda än andra.\n• Zeldow (1995): de teorier som har störst förklaringsvärde har ofta varit svårast att pröva, som Newtons andra lag och Einsteins relativitetsteori. Psykoanalytiska teorier har dessutom inspirerat mer empirisk forskning än någon annan grupp av teorier.\n• Neuropsykoanalysen och dagens kognitiva psykologi (automatiska kontra kontrollerade processer, Kahneman 2011) har gett stöd åt vissa av Freuds idéer om det omedvetna.\n\nExempel: En person som uttalar sig mycket hårt mot något kan enligt reaktionsbildning ha en omedveten dragning till just det. Men om personen istället uttalar sig positivt tolkas det som att dragningen är medveten. Oavsett vad personen gör kan teorin förklara det, och då kan den inte prövas."
+    },
+    {
+      "id": "k2-14",
+      "q": "Vad menas med att Freuds teori har stor hermeneutisk styrka?",
+      "options": [
+        "Att den ger metoder och begrepp för att tolka och \"packa upp\" underliggande meningar i beteende och upplevelser",
+        "Att den har bekräftats i ett stort antal kontrollerade experiment",
+        "Att den går att mäta med stor precision med psykometriska test",
+        "Att den förklarar beteende med så få antaganden som möjligt"
+      ],
+      "answer": 0,
+      "explanation": "Hermeneutik handlar om tolkning. Freud ger verktyg för att förstå meningen i beteende, även om meningarna inte kan mätas exakt.",
+      "details": "Freuds teori ger metoder och begrepp som gör det möjligt att tolka och \"packa upp\" underliggande meningar, både medvetna och omedvetna. Det kallas hermeneutisk styrka. Kritiken från Popper och Eysenck visar att dessa meningar inte kan mätas exakt, men Freud erbjuder ett sätt att förstå som, även om det är svårare att pröva, kanske fångar mänsklig erfarenhet och handling bättre (Stevens, 1995).\n\nKapitlet betonar också Freuds stora inflytande: begrepp som bortträngning och omedvetet har blivit en del av psykologins vardagsspråk, och hans teorier finns inom motivation, sömn och drömmar, glömska, anknytning, moral- och könsutveckling, aggression och psykisk ohälsa. Kline (1998) sammanfattar: efter 100 år kan Freuds teori varken accepteras okritiskt eller förkastas helt.\n\nExempel: En person drömmer upprepade gånger att hen missar ett tåg. En psykodynamisk tolkning kan vara att drömmen uttrycker en rädsla för att missa chanser i livet. Tolkningen kan inte mätas, men den kan hjälpa personen att förstå något om sig själv."
+    },
+    {
+      "id": "k2-15",
+      "q": "Vilka terapeuter nämns i kapitlet som exempel på att Freud påverkat även sina kritiker, eftersom de själva var utbildade i hans tekniker?",
+      "options": [
+        "Pavlov (klassisk betingning) och Thorndike (problemlådan)",
+        "Wundt (strukturalismen) och James (funktionalismen)",
+        "Buss (evolutionär partnerval) och Pinker (språket som anpassning)",
+        "Rogers (klientcentrerad terapi) och Wolpe (systematisk desensibilisering)"
+      ],
+      "answer": 3,
+      "explanation": "Både Rogers och Wolpe var ursprungligen utbildade i freudianska tekniker innan de utvecklade egna, helt annorlunda terapier.",
+      "details": "Enligt Fancher (1996) använder de flesta moderna terapeuter tekniker som utvecklats antingen av Freud och hans efterföljare eller av avhoppare som uttryckligen reagerade mot hans teorier. Freud är en figur som nästan alla terapeuter känner sig tvungna att ta ställning för eller emot.\n\nExempel på terapeuter som var utbildade i Freuds tekniker:\n• Rogers, den främsta humanistiska terapeuten (klientcentrerad terapi).\n• Wolpe, som utvecklade systematisk desensibilisering, en viktig form av beteendeterapi.\n• Perls, grundaren av gestaltterapi.\n• Ellis, grundaren av rationell emotiv terapi (RET).\n• Berne, som skapade transaktionsanalys (TA).\n\nAlla former av psykoterapi härstammar alltså direkt eller indirekt från psykoanalysen.\n\nExempel: En KBT-terapeut som aldrig läst Freud möter ändå klienter som talar om att \"tränga bort\" saker eller ha \"omedvetna\" motiv. Freuds begrepp finns i den kultur som klienten tar med sig in i terapirummet."
+    },
+    {
+      "id": "k2-16",
+      "q": "Varför kallade Maslow det humanistiska perspektivet för en \"tredje kraft\"?",
+      "options": [
+        "Eftersom det var det tredje perspektivet som använde experiment",
+        "Eftersom det var ett alternativ till de två dominerande krafterna, behaviorismen och psykoanalysen",
+        "Eftersom det tredje steget i behovstrappan är behovet av kärlek",
+        "Eftersom det kombinerade biologi, kognition och kultur"
+      ],
+      "answer": 1,
+      "explanation": "De två första krafterna var behaviorismen och freudianismen. Maslow ville inte förkasta dem utan förena dem i en helhetssyn på människan.",
+      "details": "Termen humanistisk psykologi myntades av den brittiske psykologen Cohen (1958), men perspektivet växte främst fram i USA under 1950-talet. Maslow (1968) spred termen och kallade det en \"tredje kraft\" vid sidan av behaviorismen och freudianismen. Han ville inte förkasta de andra två utan förena dem, och integrera det subjektiva och objektiva, det privata och offentliga, i en helhetlig (holistisk) psykologi.\n\nBox 2.4 sammanfattar grundantagandena:\n• Både psykoanalysen och behaviorismen är deterministiska: människor drivs av krafter de inte kontrollerar, inifrån (Freud) eller utifrån (Skinner). Humanistiska psykologer tror på fri vilja.\n• Fenomenologi: beteende måste förstås utifrån individens egen upplevelse. Individen är \"expert\" på sig själv.\n• Freud stod för den \"sjuka halvan\" av psykologin, Maslow och Rogers för den \"friska halvan\": självförverkligande och strävan efter växt.\n• Påverkan från gestaltpsykologin: vikten av att förstå hela personen, inte enskilda beteenden.\n\nExempel: Två studenter misslyckas på en tenta. En behaviorist ser misslyckandet som resultat av tidigare förstärkning, en psykoanalytiker letar efter omedvetna konflikter. En humanistisk psykolog frågar hur studenterna själva upplever misslyckandet och vad de väljer att göra härnäst."
+    },
+    {
+      "id": "k2-17",
+      "q": "Vad innebär det fenomenologiska synsättet inom det humanistiska perspektivet?",
+      "options": [
+        "Att forskaren ska studera människor som en opartisk iakttagare utifrån",
+        "Att beteende ska förklaras utifrån evolutionära anpassningar",
+        "Att beteende måste förstås utifrån individens egen subjektiva upplevelse, där individen är expert på sig själv",
+        "Att bara observerbart beteende kan studeras vetenskapligt"
+      ],
+      "answer": 2,
+      "explanation": "Bara individen själv kan förklara vad ett beteende betyder. Det står i kontrast till naturvetenskapens positivistiska synsätt med en distanserad iakttagare.",
+      "details": "Humanistiska psykologer menar att en verkligt vetenskaplig psykologi måste behandla sitt studieobjekt som fullt mänskligt. Det innebär att erkänna människor som tolkare av sig själva och sin värld. Beteende måste därför förstås utifrån individens subjektiva upplevelse, ur aktörens perspektiv. Det kallas ett fenomenologiskt synsätt, och därför kallas perspektivet ibland humanistiskt-fenomenologiskt.\n\nDetta står i kontrast till naturvetenskapens positivistiska synsätt, där människor studeras från en distanserad iakttagares position. Bara individen kan förklara vad ett visst beteende betyder, och det är individen som är expert, inte forskaren eller terapeuten.\n\nRogers (1951) begrepp det fenomenala fältet uttrycker samma idé: var och en lever i en värld av egen skapelse, och det är vår uppfattning av verkligheten, inte verkligheten själv, som formar våra liv. Det viktigaste i det fenomenala fältet är självet, en helhet som ständigt formas om.\n\nExempel: Två personer blir avskedade från samma jobb. Den ena upplever det som en katastrof, den andra som en befrielse och en chans att byta bana. Den yttre händelsen är densamma, men deras upplevelser, och därför deras beteenden, skiljer sig helt."
+    },
+    {
+      "id": "k2-18",
+      "q": "Hur kan Maslows behovstrappa ses som en förlängning av det psykodynamiska perspektivet?",
+      "options": [
+        "Trappans nivåer motsvarar olika psykodynamiska teoretikers fokus, och Maslow lade till självförverkligande i toppen",
+        "Trappan bygger på Freuds fem psykosexuella stadier",
+        "Trappan beskriver hur försvarsmekanismer skyddar jaget",
+        "Trappan visar att alla behov är inlärda genom betingning"
+      ],
+      "answer": 0,
+      "explanation": "Freuds id motsvarar de fysiologiska behoven, Horneys fokus motsvarar trygghet och kärlek och Adlers fokus motsvarar självkänsla. Maslow lade till självförverkligande.",
+      "details": "Maslows behovstrappa skiljer mellan motiv som människor delar med djur och motiv som är unikt mänskliga. Enligt Glassman (1995) kan den ses som en förlängning av det psykodynamiska perspektivet:\n• Fysiologiska behov (basen) motsvarar Freuds id.\n• Trygghet och kärlek (nästa två nivåer) motsvarar Horneys fokus. Horney var en viktig kritiker av den manliga slagsidan i Freuds teori.\n• Behovet av självkänsla och uppskattning (fjärde nivån) motsvarar Adlers fokus.\n• Självförverkligande i toppen var Maslows eget tillägg.\n\nMaslow ställde självförverkligande i toppen av trappan, medan Rogers talade om en förverkligandetendens (actualising tendency), en inneboende strävan att växa och utveckla sina förmågor. Idealet är en fullt fungerande människa.\n\nExempel: En person som saknar mat och tak över huvudet tänker knappast på att utvecklas som konstnär. Först när de lägre behoven (mat, trygghet, gemenskap, uppskattning) är någorlunda uppfyllda blir självförverkligande, att bli den man kan vara, något som driver en."
+    },
+    {
+      "id": "k2-19",
+      "q": "Vilket är Rogers viktigaste praktiska bidrag enligt kapitlet?",
+      "options": [
+        "Rationell emotiv beteendeterapi, som utmanar irrationella tankar",
+        "Systematisk desensibilisering för behandling av fobier",
+        "Psykoanalys med fri association och drömtolkning",
+        "Klient- eller personcentrerad terapi, som också öppnade psykoterapin för psykologer och andra utan läkarutbildning"
+      ],
+      "answer": 3,
+      "explanation": "Personcentrerad terapi bygger på att terapeuten lyssnar noga och visar acceptans och ärlighet. Rogers forskade dessutom mycket på terapins effekter.",
+      "details": "Rogers terapi kallades från början klientcentrerad terapi (1950-talet) och har sedan mitten av 1970-talet kallats personcentrerad terapi. Namnbytet skulle visa att det är hela personen som står i centrum, och att antagandena gäller i stort sett allt mänskligt beteende, inte bara terapi. Rogers (1959) såg psykoterapi som att frigöra en förmåga som redan finns hos en potentiellt kompetent individ.\n\nRogers bidrag:\n• Många terapeuter, kuratorer, socialarbetare och präster har påverkats av hans syn att man kan hjälpa någon genom att lyssna noggrant och visa acceptans och ärlighet.\n• Han forskade mycket på sin terapi under 1940–60-talen och visade att psykoterapi kan och bör granskas vetenskapligt. Han utvecklade metoder som Q-sort för att mäta självbild och idealsjälv.\n• Genom att betona terapeutens personliga egenskaper öppnade han psykoterapin för psykologer och andra utan läkarutbildning. I Storbritannien ledde det till ett eget kuratorsyrke (counselling).\n\nREBT är kognitiv (Ellis), systematisk desensibilisering är beteendeterapi (Wolpe) och fri association är psykoanalys (Freud).\n\nExempel: En klient berättar om sin oro inför framtiden. En personcentrerad terapeut ger inga råd och tolkar inte, utan speglar vad klienten säger (\"det låter som att du känner dig vilsen\") och visar villkorslös acceptans, så att klienten själv kan hitta sina svar."
+    },
+    {
+      "id": "k2-20",
+      "q": "Vilken kritik riktas mot det humanistiska perspektivet enligt kapitlet?",
+      "options": [
+        "Att det är för deterministiskt och förnekar den fria viljan",
+        "Att begrepp som självförverkligande är svåra att pröva empiriskt, och att det beskriver men inte förklarar personligheten",
+        "Att det bara bygger på djurförsök",
+        "Att det reducerar människan till biologiska processer"
+      ],
+      "answer": 1,
+      "explanation": "Liksom Freuds teori har den svårprövade begrepp. Eftersom den beskriver utan att förklara drabbas den av namngivningsfelet (nominal fallacy).",
+      "details": "Kapitlets värdering av det humanistiska perspektivet:\n• Wilson m.fl. (1996): perspektivet är inte en utarbetad personlighetsteori, utan snarare en samling personliga teorier om livet, skapade av humana människor med en optimistisk syn på människans möjligheter. Det tilltalar den som söker ett alternativ till mer mekaniska och deterministiska teorier.\n• Kritik: precis som Freuds teori har det många begrepp som är svåra att pröva empiriskt, som självförverkligande. Det kan inte förklara personlighetens ursprung. Eftersom det beskriver men inte förklarar personligheten drabbas det av namngivningsfelet (nominal fallacy): att ge något ett namn är inte samma sak som att förklara det (Carlson och Buskist, 1997).\n• Styrka: det är en motvikt till psykoanalysen och behaviorismen och har fört tillbaka \"personen\" till psykologin. Självet, personligt ansvar, valfrihet och fri vilja är nu legitima forskningsfrågor.\n\nDeterminism var det humanistiska perspektivets egen kritik mot de andra, inte en kritik mot det.\n\nExempel: Namngivningsfelet: \"Varför målar hon tavlor varje dag?\" \"För att hon självförverkligar sig.\" \"Hur vet vi att hon självförverkligar sig?\" \"För att hon målar varje dag.\" Förklaringen går i cirkel."
+    },
+    {
+      "id": "k2-21",
+      "q": "Varför är det kognitiva perspektivet svårare att avgränsa än de andra perspektiven?",
+      "options": [
+        "Eftersom det helt saknar praktiska tillämpningar",
+        "Eftersom det bara studerar djur och därför är svårt att jämföra med de andra",
+        "Eftersom det saknar en central gestalt och en sammanhållande teori, och många teorier har bara en \"kognitiv lutning\"",
+        "Eftersom det förkastar alla forskningsmetoder som bygger på experiment"
+      ],
+      "answer": 2,
+      "explanation": "Det finns ingen motsvarighet till Watson, Freud eller Rogers, och ingen enhetlig uppsättning antaganden.",
+      "details": "Trots sitt stora inflytande är det kognitiva perspektivet svårare att avgränsa:\n• Det är inte en specifik, sammanhållen uppsättning antaganden och begrepp, utan har flera samtida former. Många teorier, forskningsprogram och terapiformer har bara en \"kognitiv lutning\" (Nye, 2000).\n• Det finns ingen central figur som kan knytas till det, så som Watson (behaviorismen), Freud (psykoanalysen) och Rogers (det humanistiska perspektivet). Wade och Tavris (1990): kognitiv psykologi har ännu ingen enande teori och saknar en erkänd talesperson.\n\nSamtidigt har det påverkat nästan hela psykologin: Tolmans kognitiva behaviorism och Banduras sociala inlärningsteori betonar kognitiva processer i inlärning, social kognition finns inom socialpsykologin, informationsbearbetning används för att förstå kognitiv utveckling och intelligens, och KBT är en av de viktigaste behandlingarna av psykisk ohälsa.\n\nExempel: Social inlärningsteori (Bandura) kan sägas höra till både behaviorismen och det kognitiva perspektivet: barn lär sig genom förstärkning, men också genom att iaktta andra och tänka på vad som händer dem. Det visar hur flytande gränserna för det kognitiva perspektivet är."
+    },
+    {
+      "id": "k2-22",
+      "q": "Varför måste kognitiva psykologer enligt Parkin använda analogier och metaforer, som datorliknelsen?",
+      "options": [
+        "Eftersom hjärnans struktur, till skillnad från andra organs, inte avslöjar något om hur den fungerar",
+        "Eftersom det är förbjudet att studera den mänskliga hjärnan direkt",
+        "Eftersom kognitiva processer kan observeras direkt och därför inte behöver förklaras",
+        "Eftersom behaviorismen krävde att alla teorier skulle bygga på datorer"
+      ],
+      "answer": 0,
+      "explanation": "Man ser att hjärtat är en pump och njuren ett filter, men hjärnans massa av celler och fibrer visar inte hur vi tänker, talar och minns.",
+      "details": "Enligt Parkin (2000) har psykologer ett problem som andra forskare inte har: hjärnan är inte som kroppens andra organ. Tunntarmens vägg är en absorberande yta, hjärtat en pump och njuren ett filter, och det kan man se. Men hjärnan är en stor massa celler och fibrer som, hur noga man än tittar, inte visar hur vi tänker, talar och minns.\n\nDärför jämför kognitiva psykologer hjärnans funktion med något vi redan förstår. Den mest dominerande analogin är att våra mentala förmågor är informationsbearbetande system, med idéer från telekommunikation och datavetenskap (datorliknelsen). Centrala begrepp är:\n• Kodning: information omvandlas till en kod, som när en telefon gör om rösten till elektromagnetiska signaler. När vi ser en bild extraherar vi information som bildar en kod, en symbol för det ursprungliga stimulit.\n• Kanalkapacitet: varje överföringssystem har en gräns för hur mycket information det kan hantera, och det gäller också människan, till exempel uppmärksamheten.\n• Seriell och parallell bearbetning.\n\nExempel: Kanalkapacitet i vardagen: du kan inte följa två samtal samtidigt på en fest. Men människan är flexiblare än en dator. Genom att gruppera information (chunking) kan du minnas 0701234567 som tre grupper, 070-123-4567, och på så sätt få plats med mer."
+    },
+    {
+      "id": "k2-23",
+      "q": "Vilken av följande är en likhet mellan datorer och människor som informationsbearbetare (enligt datorliknelsen)?",
+      "options": [
+        "Både datorer och människor reducerar all information till samma grundenheter (bitar)",
+        "Både datorer och människor har en exakt mätbar total kapacitet",
+        "Datorns permanenta databas motsvarar människans långtidsminne",
+        "Både datorer och människor påverkas av känslor när de bearbetar information"
+      ],
+      "answer": 2,
+      "explanation": "Datorns lagrade databaser och informationsförråd jämförs med vårt långtidsminne.",
+      "details": "Box 2.6 listar likheter mellan datorer och människor (Parkin, 2000):\n• Informationsflöden: information flyttas mellan systemets olika delar, som i Atkinson och Shiffrins flerlagermodell av minnet.\n• Centralprocessor: datorn har en enhet som bearbetar information, till exempel beräknar ett medelvärde, vilket jämförs med hur människor gör samma sak.\n• Databaser och informationsförråd: permanenta lager av kunskap som motsvarar vårt långtidsminne.\n• Informationsbuffert: ett tillfälligt lager för information medan annat bearbetas, som i modeller av uppmärksamhet och korttidsminne.\n\nSkillnader: datorer reducerar all information till bitar, så deras absoluta kapacitet kan anges, vilket är omöjligt för människor. Människans kodning är flexiblare. Och en viktig begränsning hos datorliknelsen är känslornas roll, som datorer saknar.\n\nExempel: När du räknar 47 + 38 i huvudet håller du 7 + 8 = 15 i minnet medan du adderar tiotalen. Det motsvarar datorns buffert. Att du vet att 4 tiotal plus 3 tiotal är 70 hämtas från långtidsminnet, som motsvarar datorns databas."
+    },
+    {
+      "id": "k2-24",
+      "q": "Vilken grundtanke ligger bakom Ellis rationella emotiva beteendeterapi (REBT)?",
+      "options": [
+        "Att människor störs av omedvetna konflikter från barndomen",
+        "Att problem uppstår genom felaktig klassisk betingning",
+        "Att människor inte störs av händelserna själva utan av hur de uppfattar dem",
+        "Att människor behöver villkorslös acceptans för att kunna växa"
+      ],
+      "answer": 2,
+      "explanation": "REBT utmanar irrationella föreställningar och ersätter dem med rationella, eftersom det är tolkningen av en händelse som ger negativa känslor.",
+      "details": "Enligt Rorer (1998) började den kognitiva revolutionen inom psykoterapin med Ellis bok Reason and Emotion in Psychotherapy (1962). REBT (tidigare RET) är föregångaren till dagens kognitiva terapier och KBT, och Ellis betoning på kognitionens företräde vid psykisk ohälsa ligger i framkant inom klinisk psykologi.\n\nREBT försöker direkt och aktivt få klienter att ifrågasätta sina irrationella och ovetenskapliga föreställningar och ersätta dem med rationella, som är mindre förknippade med starka negativa känslor och dåligt fungerande beteenden. Nyckelbegreppet är att människor inte störs av händelserna själva, utan av sin uppfattning av dem. Detta liknar Rogers fenomenala fält.\n\nÄven om Ellis menar att människor har en biologisk tendens att tänka irrationellt är REBT optimistisk: människor har stor förmåga att tänka på sitt eget tänkande och förändra sitt känslomässiga öde, om de verkligen arbetar för det.\n\nOmedvetna konflikter är psykoanalys, betingning är behaviorism och villkorslös acceptans är Rogers humanistiska terapi.\n\nExempel: En student får underkänt på en tenta och tänker \"jag måste klara allt, annars är jag värdelös\". REBT utmanar tanken: \"Varför måste du klara allt? Gör ett underkänt dig verkligen värdelös?\" Ett rationellt alternativ är \"det är tråkigt, men jag kan lära mig av det och göra om tentan\"."
+    },
+    {
+      "id": "k2-25",
+      "q": "Vilken kritik riktades mot den tidiga kognitiva psykologins nomotetiska syn?",
+      "options": [
+        "Att den antog att en informationsbearbetningsmodell gäller lika för alla, trots att individuella skillnader visade sig viktiga",
+        "Att den bara studerade enskilda fall och därför inte kunde generalisera",
+        "Att den förnekade att kognitiva processer finns",
+        "Att den byggde på introspektion i stället för experiment"
+      ],
+      "answer": 0,
+      "explanation": "Ju mer komplex en kognitiv process är, desto troligare är det att det finns individuella skillnader (Parkin, 2000).",
+      "details": "Kapitlets värdering av det kognitiva perspektivet:\n• Informationsbearbetningsmodeller handlar alltid om en specifik del av den mentala bearbetningen, inte om hela kognitionen. Ett exempel är Bruce och Youngs modell för ansiktsigenkänning. En modell är mer än en analogi: systemet beskrivs så detaljerat att man kan göra tydliga förutsägelser om hur människor beter sig.\n• Nomotetisk syn: tidiga kognitiva psykologer antog att en modell skulle gälla lika för alla (nomotetisk = sökande efter allmänna lagar). Men individuella skillnader visade sig snart viktiga. Den allmänna regeln är att ju mer komplex en kognitiv process är, desto troligare är individuella skillnader.\n• Fram till mitten av 1980-talet intresserade sig kognitiva psykologer föga för hur hjärnskador påverkar kognitionen. Idag studerar kognitiva neuropsykologer personer med förvärvade kognitiva skador för att förstå hur normal kognition är organiserad.\n\nExempel: En modell för hur vi känner igen bokstäver fungerar förmodligen ungefär likadant för alla. Men när det gäller hur vi löser ett komplicerat schackproblem skiljer sig en stormästare och en nybörjare så mycket att en och samma modell knappast räcker."
+    },
+    {
+      "id": "k2-26",
+      "q": "Vad innebär socialkonstruktionismens kritiska hållning till \"självklar\" kunskap?",
+      "options": [
+        "Att all kunskap är falsk och därför bör förkastas",
+        "Att vetenskaplig kunskap alltid är överlägsen vardagskunskap",
+        "Att endast kunskap från experiment kan räknas som sann",
+        "Att våra kategorier inte nödvändigtvis motsvarar naturliga kategorier i världen, vilket gör socialkonstruktionister antiessentialistiska"
+      ],
+      "answer": 3,
+      "explanation": "Det vi tar för givet speglar inte världen på något enkelt sätt. Tron på naturliga kategorier kallas essentialism, och den förkastas.",
+      "details": "Socialkonstruktionismens framväxt dateras oftast till Gergens artikel \"Social psychology as history\" (1973). Burr (2003) beskriver fyra hållningar man \"absolut måste tro på\" för att vara socialkonstruktionist (efter Gergen, 1985):\n\n1. En kritisk hållning till självklar kunskap: våra iakttagelser avslöjar inte världens sanna natur, och kategorierna vi använder motsvarar inte nödvändigtvis naturliga kategorier. Tron på naturliga kategorier kallas essentialism, så socialkonstruktionister är antiessentialister.\n2. Historisk och kulturell specificitet: våra begrepp är produkter av en viss kultur och tid. Det gäller även psykologins teorier, som därför inte kan ses som eviga beskrivningar av människans natur.\n3. Kunskap upprätthålls av sociala processer: \"sanningen\" konstrueras av människor i vardagliga samspel, särskilt genom språket.\n4. Kunskap och social handling hör ihop: olika konstruktioner av världen leder till olika handlingar.\n\nPerspektivet säger inte att all kunskap är falsk, bara att den är konstruerad och kulturellt bunden.\n\nExempel: Kategorin \"tonåring\" upplevs idag som naturlig, men som egen livsfas med egna förväntningar växte den fram under 1900-talet i västvärlden. Socialkonstruktionister menar att kategorin är skapad av samhället, inte en naturlig indelning av människor."
+    },
+    {
+      "id": "k2-27",
+      "q": "Hur ser socialkonstruktionismen på språkets roll?",
+      "options": [
+        "Språket är bara ett neutralt verktyg för att uttrycka tankar och känslor man redan har",
+        "Språket är en medfödd modul som utvecklats genom naturligt urval",
+        "Språket är en form av handling: när vi talar med varandra är vi med och konstruerar världen",
+        "Språket är ett inlärt beteende som formas genom operant betingning"
+      ],
+      "answer": 2,
+      "explanation": "Språket har en \"performativ\" roll. Begreppen vi tänker med får vi från språket, så språket är en förutsättning för tänkandet.",
+      "details": "Inom huvudfåran av psykologin ses språket oftast som ett sätt att uttrycka tankar och känslor man redan har. Socialkonstruktionister menar att språket är mer än så.\n\nVi föds in i en värld där kulturens begrepp och kategorier redan finns. Var och en tar över dem när hen lär sig språket, och de reproduceras varje dag av alla som delar kultur och språk. Det betyder att de begrepp som ger mening åt en persons tänkande kommer från språket hen använder. Språket är därför en förutsättning för tänkandet (Burr, 2003).\n\nNär människor talar med varandra är de med och konstruerar världen. Språkanvändning är alltså en form av handling, den har en \"performativ\" roll. Kunskap blir något människor gör tillsammans, inte något en person har eller saknar.\n\nSocialkonstruktionister söker därför förklaringar varken inne i individen (som attityder och kognitioner) eller i samhällsstrukturer, utan i de samspel som sker mellan människor.\n\nExempel: Om ett barn som har svårt att sitta still beskrivs som \"stökigt\" leder det ofta till straff. Om samma beteende beskrivs som \"ett barn med koncentrationssvårigheter\" leder det i stället till stöd. Orden konstruerar hur vi ser på barnet och därmed hur vi behandlar det."
+    },
+    {
+      "id": "k2-28",
+      "q": "Vad visade Moscovicis klassiska studie av sociala representationer i efterkrigstidens Frankrike?",
+      "options": [
+        "Att psykoanalytiska begrepp hade sipprat ut i vardagsförståelsen i förenklad form, så att människor tänkte med dem utan att det kändes teoretiskt",
+        "Att fransmän var mer konforma än amerikaner",
+        "Att psykoanalysen helt saknade inflytande utanför terapirummet",
+        "Att attityder alltid är bättre på att förutsäga beteende än sociala representationer"
+      ],
+      "answer": 0,
+      "explanation": "Människor använde begrepp som bortträngning i vardagen, men andra, som libido, fick inget fäste. De arbetade med en förenklad bild av teorin.",
+      "details": "Enligt teorin om sociala representationer (social representation theory, SRT) förstår människor sin sociala värld genom bilder och föreställningar som delas inom en grupp. Representationerna fungerar som en karta som gör ett förvirrande eller nytt landskap bekant och framkomligt. Attityder ses som sekundära och vilar på sociala representationer. SRT är en socialkonstruktionistisk teori: världen ses som konstruerad, och en social representation är ett verktyg för att konstruera den.\n\nPå 1950-talet undersökte Moscovici hur psykoanalysens begrepp hade tagits upp i fransk kultur, genom att analysera damtidningar, kyrkliga skrifter och intervjuer. Slutsatsen var att psykoanalysen hade sipprat ner från terapisoffan och de vetenskapliga tidskrifterna till både finkultur och vardagligt sunt förnuft. Människor \"tänkte\" med psykoanalytiska begrepp utan att det kändes teoretiskt. Men det var en förenklad bild: vissa begrepp var spridda (bortträngning), andra inte (libido).\n\nSRT har haft stort genomslag i Europa, Australien och Sydamerika men har till stor del ignorerats av nordamerikansk experimentell socialpsykologi.\n\nExempel: Idag säger många \"jag är så OCD\" om att de gillar ordning, eller \"det där var en trigger\". Det visar hur psykiatriska begrepp har blivit sociala representationer i förenklad form, ungefär som psykoanalysen i Moscovicis studie."
+    },
+    {
+      "id": "k2-29",
+      "q": "Vad skiljer evolutionspsykologin från sociobiologin som den växte fram ur?",
+      "options": [
+        "Evolutionspsykologin förnekar att gener påverkar beteende",
+        "Evolutionspsykologin förklarar beteende utifrån beräkningar i sinnet och omfattar därför även kognitiva fenomen som minne, resonerande och perception",
+        "Evolutionspsykologin studerar bara djur, medan sociobiologin studerar människor",
+        "Evolutionspsykologin bygger på operant betingning i stället för naturligt urval"
+      ],
+      "answer": 1,
+      "explanation": "Sociobiologin fokuserade på gener och beteende. Evolutionspsykologin satte sinnet i centrum och tog därmed plats mitt i psykologin.",
+      "details": "Sociobiologin, \"det systematiska studiet av den biologiska grunden för allt socialt beteende\" (Wilson, 1975), växte fram ur evolutionsbiologin på 1960-talet. Den förklarade allt socialt beteende hos djur och människor med evolution och betonade evolutionära ursprung, ofta med en underförstådd stel genetisk styrning.\n\nEvolutionspsykologin (Buss, 1995), ibland kallad neo- eller moderndarwinism, är en vidareutveckling. Skillnaden är att evolutionspsykologer försöker förklara mänskligt beteende utifrån de underliggande beräkningarna i sinnet. Utöver sociobiologins ämnen, som partnerval och konflikter mellan föräldrar och barn, studerar evolutionspsykologin därför också fenomen från kognitiv psykologi, som minne, resonerande och perception. Det placerade den mitt i psykologin (Workman och Reader, 2008).\n\nEvolutionspsykologer menar att sociobiologin ofta förbisåg sinnets roll som mellanled mellan gener och beteende.\n\nExempel: En sociobiolog kan konstatera att människor oftare hjälper släktingar än främlingar, eftersom släktingar delar ens gener. En evolutionspsykolog frågar dessutom vilken mental mekanism som gör att vi känner igen släktingar och känner mer omsorg om dem."
+    },
+    {
+      "id": "k2-30",
+      "q": "Vad är skillnaden mellan proximala och ultimata förklaringar enligt evolutionspsykologin?",
+      "options": [
+        "Proximala förklaringar gäller djur och ultimata förklaringar gäller människor",
+        "Proximala förklaringar bygger på experiment och ultimata på observation",
+        "Proximala förklaringar handlar om kultur och ultimata om språk",
+        "Proximala förklaringar gäller individens mål, kunskap och livshistoria, medan ultimata förklaringar frågar vilken evolutionär fördel ett beteende gett"
+      ],
+      "answer": 3,
+      "explanation": "Psykologin frågar traditionellt varför vissa är mer fördomsfulla än andra (proximalt). Evolutionspsykologin frågar varför fördomar alls finns hos människor (ultimat).",
+      "details": "Box 2.7 sammanfattar evolutionspsykologins grundantaganden:\n• Människans sinne är en produkt av evolutionen, precis som kroppens organ. Det formades i den miljö där vi utvecklades (EEA, Environment of Evolutionary Adaptedness), troligen den afrikanska savannen under pleistocen, för mellan 10 000 och en miljon år sedan.\n• Sinnet består av specialiserade, oberoende mekanismer eller moduler, formade av naturligt urval för att lösa jägar-samlarnas problem, som att hitta en partner, uppfostra barn och hantera rivaler. Tillsammans med känslor som lust, rädsla, svartsjuka och ilska utgör de människans natur.\n• Proximala förklaringar handlar om orsaker som rör individens mål, kunskap, läggning eller livshistoria. Ultimata förklaringar frågar varför beteendet finns hos människan överhuvudtaget, alltså vilken evolutionär fördel det gav.\n• Evolutionspsykologin förkastar standardmodellen inom samhällsvetenskapen (SSSM): att vi föds som oskrivna blad, att beteende är oändligt formbart och att kulturen är en självständig kraft.\n\nExempel: Varför äter du en kaka? Proximal förklaring: du är hungrig, kakan ser god ut och du har lärt dig att kakor smakar bra. Ultimat förklaring: hos våra förfäder, där socker och fett var sällsynt, överlevde de som tyckte om energirik mat bättre och fick fler barn."
+    },
+    {
+      "id": "k2-31",
+      "q": "Vilken kritik riktar Buller mot evolutionspsykologins idé att \"våra moderna skallar rymmer ett stenålderssinne\"?",
+      "options": [
+        "Att människan inte har förändrats alls sedan stenåldern",
+        "Att vissa mekanismer är mycket äldre än pleistocen, och att naturligt urval kan förändra en population på bara omkring 18 generationer",
+        "Att stenålderns människor saknade språk",
+        "Att evolutionen bara påverkar kroppen och inte sinnet"
+      ],
+      "answer": 1,
+      "explanation": "Påståendet är fel åt båda hållen: vissa känslosystem är mycket äldre, och miljöförändringar sedan pleistocen har påverkat urvalet.",
+      "details": "Buller (2009, 2013) pekar ut fyra felslut i det han kallar \"pop-evolutionspsykologi\":\n1. Att analys av problemen under pleistocen avslöjar sinnets uppbyggnad. Men vår kunskap om förfäderna är delvis fiktion eller \"just so-historier\" (Rose, 2000), och att föreställa sig ett förflutet och sedan använda det som förklaring är cirkelresonemang.\n2. Att vi vet varför typiskt mänskliga egenskaper utvecklades. Den jämförande metoden fungerar dåligt för till exempel språk, eftersom våra närmaste släktingar inte använder språk spontant.\n3. Att våra moderna skallar rymmer ett stenålderssinne. Fel i båda ändar: vissa mekanismer är mycket äldre (enligt Panksepp går känslosystem som rädsla och ilska tillbaka till tiden före däggdjuren), och urvalet kan förändra en population på cirka 18 generationer (omkring 450 år för människor). Jordbruk och industrialisering har förändrat urvalstrycket.\n4. Att psykologiska data tydligt stöder evolutionspsykologin.\n\nExempel: Laktostolerans hos vuxna, förmågan att dricka mjölk, har spridits i delar av världen under de senaste cirka 10 000 åren, efter att människor började hålla mjölkdjur. Det visar att evolution kan ske efter stenåldern när miljön förändras."
+    },
+    {
+      "id": "k2-32",
+      "q": "Pinker förklarade att mödrar i fattigdom dödar sina nyfödda som en evolutionär anpassning, där samma modul annars skyddar barnet. Varför kritiseras förklaringen?",
+      "options": [
+        "Eftersom den bygger på för få fall för att vara statistiskt säker",
+        "Eftersom den förklarar både att döda och att skydda med samma princip, och därmed förklarar allt och således ingenting",
+        "Eftersom den bygger på introspektion",
+        "Eftersom den bara gäller djur"
+      ],
+      "answer": 1,
+      "explanation": "När både ett beteende och dess motsats förklaras med evolutionärt urval kan förklaringen inte prövas. Rose (2000): den förklarar allt och därmed ingenting.",
+      "details": "Bullers fjärde felslut gäller påståendet att psykologiska data tydligt stöder evolutionspsykologin. Två exempel i kapitlet:\n\n• Daly och Wilson (1988) fann att barn under två år löpte minst 60 gånger större risk att dödas av en styvförälder, nästan alltid en styvfar, än av en biologisk förälder. Det stämmer med evolutionsteorin, eftersom styvföräldrar inte delar barnets gener. Men de flesta styvfäder dödar eller misshandlar inte, och en minoritet av biologiska fäder gör det, vilket är svårt att förklara med gener.\n• Pinker (1997) hävdade att när kvinnor i fattigdom dödar sina nyfödda kan det ses som en anpassning: modulen som normalt får mödrar att skydda barnet stängs av i en fattig miljö. Då förklaras både att döda och att skydda med evolutionärt urval. Som Rose (2000) säger förklarar det allt, och därför ingenting.\n\nKritiken är densamma som den mot Freuds reaktionsbildning: en teori som kan förklara alla utfall går inte att falsifiera.\n\nExempel: Jämför med en astrolog som säger att din personlighet beror på stjärntecknet, och att du är \"ett typiskt lejon\" när du är utåtriktad men \"ett lejon som döljer sin natur\" när du är blyg. En förklaring som passar alla utfall kan aldrig visa sig fel."
+    },
+    {
+      "id": "k2-33",
+      "q": "Vilka människobilder sammanfattar Nye (2000) för psykoanalysen, behaviorismen och det humanistiska perspektivet?",
+      "options": [
+        "Den informationsbearbetande, den evolutionärt formade och den kulturellt konstruerade människan",
+        "Den rationella, den irrationella och den sociala människan",
+        "Den spänningsreducerande människan (Freud), den miljöstyrda människan (Skinner) och den växtmotiverade människan (Rogers)",
+        "Den biologiska, den kognitiva och den sociala människan"
+      ],
+      "answer": 2,
+      "explanation": "Kapitlets slutsats är att perspektiven skiljer sig i hur de ser på människan, men att varje perspektiv har något att bidra med.",
+      "details": "Kapitlets slutsats fokuserar på hur varje perspektiv ser på människan. Enligt Nye (2000) är de tre klassiska bilderna mycket olika:\n• Freud: den spänningsreducerande människan, driven av inre konflikter.\n• Skinner: den miljöstyrda människan, formad av förstärkning.\n• Rogers: den växtmotiverade människan, som strävar mot självförverkligande.\n\nDe övriga perspektiven ger ytterligare bilder: människan som organism (det biologiska), som informationsbearbetare (det kognitiva) och som formad av vårt evolutionära förflutna (evolutionspsykologin). Socialkonstruktionismens bild är mindre konkret: vad människor är och gör beror på kultur och historisk period.\n\nDet finns också likheter, som att både Freuds och Skinners teorier är deterministiska, och att det biologiska och det informationsbearbetande perspektivet har påverkat evolutionspsykologin. Varje perspektiv har något att bidra med, och mångfalden av perspektiv speglar hur komplext ämnet är.\n\nExempel: Varför röker en person? Freud: rökningen lindrar en inre spänning, kanske en oral fixering. Skinner: rökningen har förstärkts av nikotinets effekt och av sociala belöningar. Rogers: hur upplever personen själv rökningen, och vad hindrar hen från att växa och välja annorlunda? Biologiskt: nikotinberoende i hjärnans belöningssystem. Kognitivt: tankar som \"jag klarar inte stress utan cigaretter\"."
+    }
+  ]
+}

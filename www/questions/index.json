@@ -5,7 +5,14 @@
       "number": 1,
       "title": "Vad är psykologi?",
       "file": "kapitel01.json",
-      "count": 32
+      "count": 31
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "Teoretiska perspektiv inom psykologin",
+      "file": "kapitel02.json",
+      "count": 33
     }
   ]
 }
