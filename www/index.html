@@ -76,17 +76,43 @@
     background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 99px; font-size: 0.9rem; z-index: 9; }
   .mastery { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0 2px; }
   .mastery > div { height: 100%; background: var(--ok); }
+  input { width: 100%; font: inherit; color: var(--ink); background: var(--card);
+    border: 1.5px solid var(--line); border-radius: 12px; padding: 12px; }
+  textarea:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button:disabled { opacity: .55; cursor: default; } .opt:disabled { opacity: 1; }
+  .answer { min-height: 200px; } .chatin { min-height: 80px; }
+  .micbtn { display: flex; align-items: center; justify-content: center; gap: 8px; font-variant-numeric: tabular-nums; }
+  .micbtn.rec { border-color: var(--bad); color: var(--bad); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bad); }
+  .ainote { margin: 8px 0 0; font-size: 0.95rem; } .codeform { margin: 8px 0 0; }
+  .err { color: var(--bad); font-size: 0.9rem; margin: 6px 0 0; } .err:empty { display: none; }
+  .bubble { white-space: pre-line; overflow-wrap: anywhere; border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; font-size: 0.97rem; }
+  .bubble.me { background: var(--accent); color: #fff; margin-left: 15%; }
+  .bubble.ai { background: var(--bg); margin-right: 5%; }
+  .spin { display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; border-radius: 50%;
+    border: 2px solid var(--line); border-top-color: var(--accent); animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .point { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .point:first-of-type { border-top: 0; } .point p { margin: 2px 0 0; font-size: 0.95rem; }
+  .mark { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 0.85rem; font-weight: 700; color: #fff; }
+  .mark.ja { background: var(--ok); } .mark.nej { background: var(--bad); } .mark.delvis { background: #b7791f; }
+  .status { font-size: 0.85rem; color: var(--muted); }
+  .pre { white-space: pre-line; overflow-wrap: anywhere; }
+  summary { cursor: pointer; font-weight: 600; } details .pre { margin: 10px 0 0; }
 </style>
 </head>
 <body>
 <main id="app"><p class="empty">Laddar…</p></main>
 
+<script src="ai.js?v=1"></script>
 <script>
 // ---------------------------------------------------------------------------
 // PsykQuiz. Frågorna ligger i questions/ som JSON-filer.
 // questions/index.json listar kapitlen. Lägg till ett kapitel genom att
 // lägga en ny fil i mappen och en rad i index.json – appen behöver inte byggas om.
 // Varje fråga har ett fast id (t.ex. "k1-07") som statistik och feedback knyts till.
+// Seminariefrågor ligger i seminariumNN.json ("seminar" i index.json): q = frågan, punkter = det
+// svaret bedöms mot, modell = modellsvar, details = Mer info. AI-delen finns i ai.js.
 // ---------------------------------------------------------------------------
 const STORE_KEY = 'psykquiz.v2';
 const REPO = 'PeterJMeisel/psykquiz';
@@ -100,7 +126,7 @@ const store = {
   save(d) { try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch {} }
 };
 let saved = store.load();
-saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10;
+saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10; saved.sem ??= {};
 // Behåll bästa resultat från den första versionen av appen.
 try { const old = JSON.parse(localStorage.getItem('psykquiz.v1')); if (old?.best) for (const k in old.best) saved.best[k] ??= old.best[k]; } catch {}
 const persist = () => store.save(saved);
@@ -164,9 +190,11 @@ async function home() {
     <p class="sub">Gross: Psychology – The Science of Mind and Behaviour</p>
     ${rows || '<p class="card empty">Inga kapitel inlagda ännu.</p>'}
     <button class="secondary" id="fb">Min feedback${saved.feedback.length ? ` (${saved.feedback.length}${fbN ? `, ${fbN} ej skickade` : ''})` : ''}</button>
+    <button class="secondary" id="set">Inställningar</button>
     <p class="note">Frågorna uppdateras automatiskt när du har nät.</p>`;
   app.querySelectorAll('.chapter').forEach(b => b.onclick = () => chapterMenu(b.dataset.id));
   $('fb').onclick = feedbackList;
+  $('set').onclick = settings;
 }
 
 async function chapterMenu(id) {
@@ -191,6 +219,8 @@ async function chapterMenu(id) {
       <button class="primary" id="all">Starta quiz</button>
       ${wrongIds.length ? `<button class="secondary" id="wrong">Repetera senaste felsvar (${wrongIds.length})</button>` : ''}
     </div>
+    ${meta.seminar ? `<button class="card chapter" id="sem"><div><strong>Seminariefrågor</strong>
+      <div class="meta">Svara med egna ord, i text eller tal, och få svaret rättat av AI.</div></div><div class="best">›</div></button>` : ''}
     <div class="card">
       <div><strong>${mastered}</strong> av ${qs.length} frågor sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte fått än` : ''}</div>
       <div class="mastery"><div style="width:${mastered / qs.length * 100}%"></div></div>
@@ -204,6 +234,7 @@ async function chapterMenu(id) {
   bindChips();
   $('all').onclick = () => start(id, data, ids, saved.count);
   if ($('wrong')) $('wrong').onclick = () => start(id, data, wrongIds, 0);
+  if ($('sem')) $('sem').onclick = () => semMenu(id);
   if ($('reset')) $('reset').onclick = () => {
     if (!confirm('Nollställa statistiken för kapitel ' + meta.number + '?')) return;
     ids.forEach(q => delete saved.stats[q]); persist(); chapterMenu(id);
@@ -274,11 +305,13 @@ function moreInfo() {
     <h2>${esc(q.q)}</h2>
     <div class="answerbox"><strong>Rätt svar:</strong> ${esc(q.options[q.answer])}</div>
     <div class="card details">${esc(q.details)}</div>
+    <div id="chat"></div>
     <button class="secondary" id="give">Ge feedback på frågan</button>
     <button class="primary" id="back2">Tillbaka till frågan</button>`;
   window.scrollTo(0, 0);
   $('back').onclick = $('back2').onclick = () => { renderQuestion(); window.scrollTo(0, 0); };
   $('give').onclick = () => feedbackForm(q, moreInfo);
+  AI.chat($('chat'), q.id, `Fråga: ${q.q}\nRätt svar: ${q.options[q.answer]}\nKort förklaring: ${q.explanation}\n\n${q.details}`);
 }
 
 function results() {
@@ -296,10 +329,147 @@ function results() {
   $('menu').onclick = () => chapterMenu(quiz.id);
 }
 
+// --- Seminariefrågor ---------------------------------------------------------
+// saved.sem[id] = { draft: text som inte är rättad, svar, result: AI:ns rättning, at: datum }
+let sem = null;                              // { id: kapitel, data }
+const MARK = { ja: ['✓', 'Finns med'], delvis: ['~', 'Delvis'], nej: ['✕', 'Saknas eller fel'] };
+const num = n => String(n).replace('.', ',');
+const semPoints = r => r.punkter.reduce((s, p) => s + (p.status === 'ja' ? 1 : p.status === 'delvis' ? 0.5 : 0), 0);
+const semScore = r => `${num(semPoints(r))} av ${r.punkter.length} punkter`;
+const semSaved = q => saved.sem[q.id] ??= {};
+
+async function semMenu(id) {
+  const meta = index.chapters.find(c => c.id === id);
+  let data;
+  try { data = await getJSON('questions/' + meta.seminar); }
+  catch { alertBox('Kunde inte hämta seminariefrågorna.'); return; }
+  sem = { id, data };
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel ${esc(meta.number)}</button></div>
+    <h1>Seminariefrågor</h1>
+    <p class="sub">Kapitel ${esc(meta.number)} · ${esc(meta.title)}. Svara som på en skriftlig tenta eller ett seminarium.</p>
+    ${data.questions.map((q, i) => { const s = saved.sem[q.id]; return `<button class="card chapter" data-i="${i}">
+      <div><div>${esc(q.q)}</div>
+      <div class="meta">${s?.result ? 'Senast: ' + semScore(s.result) : s?.draft ? 'Påbörjat svar' : 'Inte besvarad'}</div></div></button>`; }).join('')}`;
+  window.scrollTo(0, 0);
+  $('back').onclick = () => chapterMenu(id);
+  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => semQuestion(+b.dataset.i));
+}
+
+function semQuestion(i) {
+  const q = sem.data.questions[i], s = semSaved(q);
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Seminariefrågor</button>
+      <span class="count">${i + 1} / ${sem.data.questions.length}</span></div>
+    <p class="question">${esc(q.q)}</p>
+    ${s.result ? '<button class="link" id="prev">Visa senaste rättningen</button>' : ''}
+    <textarea class="answer" id="ans" aria-label="Ditt svar" maxlength="12000" placeholder="Skriv eller tala in ditt svar"></textarea>
+    <button class="secondary micbtn" id="mic"></button>
+    <div id="msg"></div>
+    <button class="primary" id="grade">Rätta mitt svar</button>
+    <button class="secondary" id="more">Visa svaret och Mer info</button>
+    <p class="hint" style="margin-top:12px">Svaret sparas i telefonen medan du skriver. När du trycker på Rätta skickas det till AI:n.</p>`;
+  window.scrollTo(0, 0);
+  const area = $('ans'), btn = $('grade'), msg = $('msg'), micBtn = $('mic');
+  area.value = s.draft || '';
+  area.oninput = () => { s.draft = area.value; persist(); };
+  $('back').onclick = () => semMenu(sem.id);
+  $('more').onclick = () => semInfo(i, () => semQuestion(i));
+  if ($('prev')) $('prev').onclick = () => semResult(i);
+  AI.mic(micBtn, area, msg, busy => { btn.disabled = busy; });
+
+  const grade = async () => {
+    const svar = area.value.trim();
+    if (!svar) { toast('Skriv eller tala in ett svar först'); area.focus(); return; }
+    btn.disabled = micBtn.disabled = area.readOnly = true;
+    try {
+      if (!await AI.ready(msg, grade)) return;
+      msg.innerHTML = '<p class="card ainote" role="status"><span class="spin"></span>AI:n läser ditt svar. Det kan ta en halv minut.</p>';
+      const result = await AI.call('ratta', { fraga: q.q, punkter: q.punkter, modell: q.modell, svar });
+      Object.assign(s, { svar, result, at: new Date().toISOString(), draft: '' }); persist();
+      if (area.isConnected) semResult(i); else toast('Ditt seminariesvar är rättat');
+    } catch (e) {
+      if (e.message === 'kod') AI.codeForm(msg, grade); else AI.note(msg, AI.message(e.message));
+    } finally { btn.disabled = micBtn.disabled = area.readOnly = false; }
+  };
+  btn.onclick = grade;
+}
+
+function semResult(i) {
+  const q = sem.data.questions[i], s = semSaved(q), r = s.result, last = i === sem.data.questions.length - 1;
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Seminariefrågor</button>
+      <span class="count">${esc(s.at.slice(0, 10))}</span></div>
+    <p class="question">${esc(q.q)}</p>
+    <div class="card"><h2>${semScore(r)}</h2><div class="pre">${esc(r.omdome)}</div></div>
+    <div class="card"><h2>Punkt för punkt</h2>${r.punkter.map((p, j) => `<div class="point">
+      <span class="mark ${p.status}" aria-hidden="true">${MARK[p.status][0]}</span>
+      <div><strong>${esc(q.punkter[j] ?? '')}</strong><div class="status">${MARK[p.status][1]}</div><p>${esc(p.kommentar)}</p></div></div>`).join('')}</div>
+    ${r.fel.length ? `<div class="card"><h2>Att rätta till</h2>${r.fel.map(f => `<p class="pre">${esc(f)}</p>`).join('')}</div>` : ''}
+    ${r.tips ? `<div class="explain"><div class="verdict">Tips till nästa gång</div><span class="pre">${esc(r.tips)}</span></div>` : ''}
+    <details class="card" style="margin-top:12px"><summary>Ditt svar</summary><p class="pre">${esc(s.svar)}</p></details>
+    <div class="row"><button class="secondary" id="more">Mer info</button><button class="secondary" id="improve">Förbättra svaret</button></div>
+    <button class="secondary" id="give">Ge feedback</button>
+    <button class="primary" id="next">${last ? 'Till seminariefrågorna' : 'Nästa fråga'}</button>
+    <p class="hint" style="margin-top:12px">AI:n kan bedöma fel. Se rättningen som hjälp och jämför med boken.</p>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = () => semMenu(sem.id);
+  $('more').onclick = () => semInfo(i, () => semResult(i));
+  $('improve').onclick = () => { s.draft ||= s.svar; persist(); semQuestion(i); };
+  $('give').onclick = () => feedbackForm(q, () => semResult(i), sem.id);
+  $('next').onclick = () => last ? semMenu(sem.id) : semQuestion(i + 1);
+}
+
+function semInfo(i, back) {
+  const q = sem.data.questions[i], s = semSaved(q);
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
+    <h2>${esc(q.q)}</h2>
+    <div class="card"><h2>Exempel på ett bra svar</h2><div class="pre">${esc(q.modell)}</div></div>
+    <div class="card"><h2>Mer info</h2><div class="pre">${esc(q.details)}</div></div>
+    <div id="chat"></div>
+    <button class="secondary" id="give">Ge feedback på frågan</button>
+    <button class="primary" id="back2">Tillbaka</button>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = $('back2').onclick = back;
+  $('give').onclick = () => feedbackForm(q, () => semInfo(i, back), sem.id);
+  AI.chat($('chat'), q.id, `Fråga: ${q.q}\n\nExempel på ett bra svar: ${q.modell}\n\nMer info: ${q.details}`
+    + (s.result ? `\n\nStudentens senaste svar: ${s.svar.slice(0, 5000)}\n\nRättningen: ${s.result.omdome}\n${s.result.punkter.map((p, j) => `${q.punkter[j]}: ${p.status}. ${p.kommentar}`).join('\n')}` : ''));
+}
+
+// --- Inställningar -----------------------------------------------------------
+// AI-koden och en säkerhetskopia av statistiken (behövs när appen avinstalleras).
+function settings() {
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
+    <h1>Inställningar</h1>
+    <div class="card"><h2>AI-kod</h2>
+      <p>${saved.aiKod ? 'En AI-kod är sparad i telefonen.' : 'Ingen AI-kod är sparad. Den behövs för rättning, Fråga AI och Tala in.'}</p>
+      <button class="secondary" id="code">${saved.aiKod ? 'Byt AI-kod' : 'Skriv in AI-kod'}</button><div id="codebox"></div></div>
+    <div class="card"><h2>Säkerhetskopia</h2>
+      <p class="hint">Statistik, seminariesvar och feedback finns bara i telefonen och försvinner om appen avinstalleras. Kopiera dem och klistra in texten i till exempel ett mejl till dig själv. AI-koden följer inte med.</p>
+      <button class="secondary" id="export">Kopiera säkerhetskopia</button>
+      <div class="label"><label for="imp">Återställ</label></div>
+      <textarea id="imp" class="chatin" placeholder="Klistra in säkerhetskopian här"></textarea>
+      <button class="secondary" id="import">Återställ från säkerhetskopian</button></div>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = home;
+  $('code').onclick = () => AI.codeForm($('codebox'), () => { toast('AI-koden är sparad'); settings(); });
+  $('export').onclick = () => { const { cache, aiKod, ...rest } = saved; copyText(JSON.stringify({ psykquiz: 2, ...rest })); };
+  $('import').onclick = () => {
+    let d; try { d = JSON.parse($('imp').value.trim()); } catch {}
+    if (d?.psykquiz !== 2 || typeof d.stats !== 'object' || !Array.isArray(d.feedback)) { toast('Texten är inte en hel säkerhetskopia'); return; }
+    if (!confirm('Ersätta statistiken i telefonen med säkerhetskopian?')) return;
+    for (const k of ['best', 'stats', 'feedback', 'count', 'sem']) if (d[k] != null) saved[k] = d[k];
+    persist(); toast('Återställt'); home();
+  };
+}
+
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+  toast('Kopierat');
+}
+
 // --- Feedback --------------------------------------------------------------
 // Feedback sparas alltid i telefonen. Den kan sedan skickas som ett ärende
 // (issue) på GitHub, där den kan användas för att rätta frågorna.
-function feedbackForm(q, back) {
+function feedbackForm(q, back, chapter = quiz?.id) {
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
     <h2>Feedback på frågan</h2>
     <p class="hint">${esc(q.q)}</p>
@@ -312,7 +482,7 @@ function feedbackForm(q, back) {
   const make = () => {
     const text = $('text').value.trim();
     if (!text) { toast('Skriv något först'); return null; }
-    const f = { at: new Date().toISOString(), chapter: quiz.id, qid: q.id, question: q.q, text, sent: false };
+    const f = { at: new Date().toISOString(), chapter, qid: q.id, question: q.q, text, sent: false };
     saved.feedback.push(f); persist(); return f;
   };
   $('save').onclick = () => { if (make()) { toast('Feedback sparad'); back(); } };
@@ -351,11 +521,7 @@ function feedbackList() {
       : '<p class="card empty">Du har inte skrivit någon feedback än. Tryck "Ge feedback" efter att du svarat på en fråga.</p>'}`;
   $('back').onclick = home;
   if ($('sendall')) $('sendall').onclick = () => { sendToGitHub(unsent); feedbackList(); };
-  if ($('copy')) $('copy').onclick = async () => {
-    const text = list.map(fbText).join('\n\n---\n\n');
-    try { await navigator.clipboard.writeText(text); toast('Kopierat'); }
-    catch { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Kopierat'); }
-  };
+  if ($('copy')) $('copy').onclick = () => copyText(list.map(fbText).join('\n\n---\n\n'));
   app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
     if (!confirm('Ta bort den här feedbacken?')) return;
     list.splice(+b.dataset.del, 1); persist(); feedbackList();

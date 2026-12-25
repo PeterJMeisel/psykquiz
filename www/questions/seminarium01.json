@@ -1,0 +1,101 @@
+{
+ "title": "Vad är psykologi?",
+ "questions": [
+  {
+   "id": "s1-01",
+   "q": "Förklara vad introspektion innebär och varför behaviorismen, med Watson som förgrundsgestalt, förkastade metoden. Vad fick det för följder för vad psykologin skulle studera?",
+   "punkter": [
+    "Introspektion är att iaktta och rapportera sina egna medvetna tankar, känslor och förnimmelser",
+    "Metoden användes i Wundts laboratorium för att bryta ner medvetandet i dess grundelement (strukturalism)",
+    "Behaviorismens kritik: upplevelserna är privata, så ingen annan kan kontrollera, bevisa eller motbevisa rapporterna",
+    "Följden: psykologin skulle studera observerbart beteende med objektiva metoder i stället för medvetandet"
+   ],
+   "modell": "Introspektion betyder att man iakttar sitt eget medvetande och rapporterar vad man upplever. I Wundts laboratorium användes metoden av tränade deltagare under kontrollerade förhållanden, med målet att bryta ner medvetet tänkande i dess grundelement. Den inriktningen kallas strukturalism. Behaviorismen, som Watson formulerade, invände att resultaten är subjektiva. Upplevelsen är privat, och om två personer rapporterar olika saker går det inte att avgöra vem som har rätt. Därför borde psykologin studera det som alla kan observera och mäta, alltså beteende, med lika objektiva metoder som andra naturvetenskaper.",
+   "details": "Tänk dig att två deltagare får lyssna på samma ton. Den ena säger att tonen känns \"varm\", den andra att den känns \"spänd\". Med introspektion finns inget sätt att kontrollera vem som beskriver sin upplevelse rätt. Det är kärnan i behaviorismens kritik.\n\nJämför med ett beteendemått: hur snabbt trycker deltagarna på en knapp när tonen hörs? Den tiden kan vem som helst mäta och upprepa.\n\nKritiken handlade alltså inte om att människor saknar tankar, utan om att tankar inte dög som vetenskapliga data.\n\nKognitiv psykologi förde senare tillbaka tänkandet som studieobjekt, men på ett nytt sätt. Inre processer härleds från prestationer som andra kan observera, till exempel hur många ord någon minns från en lista. På så vis tog man vara på behaviorismens krav på objektivitet utan att ge upp intresset för sinnet."
+  },
+  {
+   "id": "s1-02",
+   "q": "Beskriv hur synen på vad psykologin ska studera har förändrats från strukturalismen, via behaviorismen, till den kognitiva psykologin.",
+   "punkter": [
+    "Strukturalismen (Wundt): det medvetna sinnet och dess grundelement, studerat med introspektion",
+    "Behaviorismen (Watson): observerbart beteende, studerat med objektiva metoder",
+    "Den kognitiva psykologin: mentala processer som minne, perception och problemlösning återkom, med människan som informationsbearbetare",
+    "Kognitiva processer studeras indirekt, genom att härledas från observerbara prestationer"
+   ],
+   "modell": "Strukturalismen, som växte fram ur Wundts laboratorium, studerade det medvetna sinnet genom introspektion och ville hitta dess minsta beståndsdelar. Behaviorismen bröt med detta. Enligt Watson skulle psykologin studera observerbart beteende, eftersom bara det kan mätas objektivt. I slutet av 1950-talet hade många tröttnat på att behaviorismen försummade eller förenklade komplexa processer. Den kognitiva psykologin tog då upp sinnet igen, nu med datorn som förebild: människan sågs som en informationsbearbetare. Skillnaden mot strukturalismen är metoden. Kognitiva processer kan inte observeras direkt, men de kan härledas från det människor gör, till exempel i minnestest. Dagens definition av psykologi som det vetenskapliga studiet av beteende och kognitiva processer speglar båda inriktningarna.",
+   "details": "Ett sätt att se skillnaden är att fråga hur varje inriktning skulle studera minne.\n\n– Strukturalismen: be en tränad person beskriva hur det känns att minnas något, och dela upp upplevelsen i förnimmelser och känslor.\n– Behaviorismen: undersöka hur övning och förstärkning påverkar hur ofta rätt svar ges, utan att tala om vad som händer i huvudet.\n– Den kognitiva psykologin: låta personer lära sig ordlistor under olika villkor och dra slutsatser om hur minnet är uppbyggt utifrån vilka ord de minns.\n\nDen tredje varianten använder observerbara resultat, som behaviorismen krävde, men för att säga något om inre processer, som strukturalismen var intresserad av.\n\nGestaltskolan och psykoanalysen utvecklades också som reaktioner mot sin tids dominerande inriktningar. Gestaltskolan menade att helheten är mer än summan av delarna, vilket ifrågasatte strukturalismens uppdelning. Freuds psykoanalys lyfte fram det omedvetna, som varken strukturalismen eller behaviorismen studerade."
+  },
+  {
+   "id": "s1-03",
+   "q": "Jämför processperspektivet och personperspektivet inom akademisk psykologi. Ge exempel på områden och typiska metoder för båda.",
+   "punkter": [
+    "Processperspektivet: mekanismerna bakom beteendet, till exempel fysiologisk, kognitiv och jämförande psykologi",
+    "Personperspektivet: hela människan i sitt sammanhang, till exempel socialpsykologi, utvecklingspsykologi och individuella skillnader",
+    "Metoder: laboratorieexperiment, ofta även med djur, är typiska för processperspektivet, medan fältstudier och korrelationsstudier med människor är vanligare i personperspektivet",
+    "Synen på människor och andra arter: processperspektivet ser skillnader i grad (kvantitativa), personperspektivet skillnader i art (kvalitativa)"
+   ],
+   "modell": "Processperspektivet intresserar sig för mekanismerna bakom beteendet, till exempel hur minnet eller nervsystemet fungerar. Hit hör fysiologisk, kognitiv och jämförande psykologi. Forskningen sker ofta med experiment i laboratorium, ibland med djur, eftersom skillnaden mellan människor och andra arter ses som en fråga om grad. Personperspektivet utgår från den hela människan och hur människor påverkar och skiljer sig från varandra. Hit hör socialpsykologi, utvecklingspsykologi och studiet av individuella skillnader. Där är fältstudier och korrelationsstudier med människor vanligare, och människan ses som kvalitativt annorlunda än andra arter. Perspektiven kompletterar varandra och gränsen mellan dem är inte skarp.",
+   "details": "Ta stress som exempel, och se hur frågorna skiljer sig åt.\n\nProcessperspektivet kan fråga: Vad händer i nervsystemet och hormonsystemet när vi blir stressade? Hur påverkar stress hur mycket vi kan hålla i minnet? Det går att undersöka i ett laboratorium, och vissa delar även hos djur.\n\nPersonperspektivet kan fråga: Varför blir en person stressad av att tala inför grupp medan en annan tycker att det är roligt? Hur påverkar stödet från vänner hur vi hanterar stress? Sådana frågor kräver ofta studier av människor i deras vanliga miljö.\n\nSkillnad i grad betyder att en egenskap finns hos båda men i olika mängd. Skillnad i art betyder att något är av ett annat slag. Uppdelningen i process och person är ett sätt att sortera fältet, inte en vägg. En forskare kan till exempel studera hur sociala situationer påverkar minnet."
+  },
+  {
+   "id": "s1-04",
+   "q": "Vad är skillnaden mellan ren (akademisk) och tillämpad forskning inom psykologin? Ge ett eget exempel på hur de två kan höra ihop.",
+   "punkter": [
+    "Ren forskning drivs av att öka kunskapen och förståelsen för dess egen skull",
+    "Tillämpad forskning syftar till att lösa ett praktiskt problem",
+    "De påverkar varandra: teorier används i praktiken, och praktiska problem kan ge upphov till ny teori",
+    "Ett rimligt eget exempel som visar kopplingen"
+   ],
+   "modell": "Ren forskning görs för kunskapens egen skull, till exempel för att förstå hur minnet lagrar information. Tillämpad forskning vill lösa ett praktiskt problem, till exempel hur polisen bör ställa frågor för att vittnen ska minnas rätt. De två hör ihop. Den tillämpade forskningen bygger ofta på teorier från den rena, och erfarenheter från praktiken kan visa att teorin behöver ändras. Ett exempel är inlärningsteori: principer om förstärkning som studerats i laboratorium har använts för att hjälpa barn att förändra problematiskt beteende.",
+   "details": "Vittnesmål är ett tydligt exempel. Grundforskning visar att minnet inte fungerar som en inspelning, utan att vi delvis bygger upp minnet på nytt när vi berättar. Den kunskapen kan användas av polisen: ställ öppna frågor (\"Berätta vad du såg\") i stället för ledande (\"Hade mannen en röd jacka?\").\n\nPåverkan går också åt andra hållet. När man upptäcker problem i verkliga förhör kan det väcka nya frågor om hur minnet fungerar, som sedan undersöks i laboratoriet.\n\nFlera yrkesområden bygger på tillämpad psykologi: klinisk psykologi, hälsopsykologi, pedagogisk psykologi, arbets- och organisationspsykologi samt rättspsykologi.\n\nDet som avgör om forskningen är ren eller tillämpad är alltså främst syftet, inte var den utförs eller vilken metod som används."
+  },
+  {
+   "id": "s1-05",
+   "q": "Vad är ett hypotetiskt konstrukt? Förklara varför risken för reifiering är viktig att känna till, och använd intelligens som exempel.",
+   "punkter": [
+    "Ett hypotetiskt konstrukt kan inte observeras direkt, utan härleds från beteende",
+    "Intelligens är ett konstrukt: vi ser hur någon löser uppgifter, inte intelligensen i sig",
+    "Reifiering (tingliggörande) är att behandla ett abstrakt begrepp som om det vore en verklig sak",
+    "Varför det är viktigt: man kan till exempel tro att ett testresultat mäter en fast egenskap inuti personen, eller nöja sig med en cirkelförklaring"
+   ],
+   "modell": "Ett hypotetiskt konstrukt är ett begrepp för något som inte kan observeras direkt, utan som vi drar slutsatser om utifrån beteende. Minne, inlärning och intelligens är exempel. När någon löser många problem snabbt säger vi att personen är intelligent, men det vi har sett är beteendet. Reifiering betyder att man börjar behandla begreppet som en verklig sak, ungefär som om intelligens vore ett ämne som finns i olika mängd i hjärnan. Risken är att man övertolkar testresultat som något fast och oföränderligt och att man tror sig ha förklarat ett beteende när man bara har gett det ett namn.",
+   "details": "Lägg märke till hur lätt vi hamnar i en cirkel:\n\n– Varför löste hon uppgiften så snabbt? För att hon är intelligent.\n– Hur vet du att hon är intelligent? För att hon löste uppgiften så snabbt.\n\nHär förklarar ordet \"intelligent\" ingenting. Det är bara ett annat sätt att beskriva beteendet. Så kan det bli när ett konstrukt behandlas som en sak som orsakar något.\n\nDet betyder inte att hypotetiska konstrukt är dåliga. De behövs för att ordna iakttagelser och ställa frågor. Gravitation observeras inte heller direkt, utan genom sina effekter. Poängen är att komma ihåg att begreppet är ett verktyg som forskare har skapat.\n\nSamma resonemang kan användas på till exempel motivation, personlighet och självkänsla."
+  },
+  {
+   "id": "s1-06",
+   "q": "Förklara skillnaden mellan teori, modell och hypotes, och hur de hänger ihop i forskningen. Använd gärna ett eget exempel.",
+   "punkter": [
+    "Teori: en sammanhängande uppsättning idéer som förklarar och ordnar många iakttagelser",
+    "Modell: en enklare bild eller liknelse som bygger på en grundläggande idé, till exempel att se minnet som en dator",
+    "Hypotes: ett prövbart påstående om sambandet mellan två eller fler variabler",
+    "Sambandet: hypoteser härleds ur teorier och prövas, och resultatet stödjer teorin eller leder till att den ändras"
+   ],
+   "modell": "En teori är ett system av idéer som förklarar många iakttagelser och hur de hänger ihop. En modell är mindre komplex och bygger på en enda grundläggande idé eller bild, till exempel att människans tänkande liknar en dators informationsbearbetning. En hypotes är ett prövbart påstående om sambandet mellan två eller fler variabler. Ur en teori om att sömn stärker minnet kan man härleda hypotesen att personer som sover efter att ha läst en ordlista minns fler ord än personer som hålls vakna. När hypotesen prövas kan resultatet ge stöd åt teorin eller visa att den behöver ändras.",
+   "details": "En bra hypotes är så tydlig att den kan visa sig vara fel. Jämför:\n\n– \"Musik påverkar oss.\" För vagt. Vad ska mätas, och åt vilket håll?\n– \"Studenter som läser i tystnad minns fler ord efter 30 minuter än studenter som lyssnar på musik med sång.\" Prövbart. Variablerna är ljudmiljön och antalet ord.\n\nTeorin bakom skulle kunna vara att sång konkurrerar om samma resurser i arbetsminnet som läsningen. Modellen skulle kunna vara att se uppmärksamheten som en kanal med begränsad kapacitet.\n\nEtt vanligt missförstånd är att en teori är \"bara en gissning\". I vardagen används ordet så, men i vetenskapen är en teori en genomarbetad förklaring. Det är hypotesen som ligger närmast en kvalificerad gissning, och den ska kunna prövas."
+  },
+  {
+   "id": "s1-07",
+   "q": "Det sägs att \"vi alla är psykologer\". Diskutera skillnaden mellan informell (vardaglig) och formell (vetenskaplig) psykologi, och hur de kan ha nytta av varandra.",
+   "punkter": [
+    "Informell psykologi: vardaglig förståelse där vi förutsäger och förklarar andras beteende utifrån egen erfarenhet",
+    "Formell psykologi: systematisk undersökning med prövbara hypoteser och kontrollerade metoder",
+    "Vardagsförståelsen kan vara motsägelsefull eller bygga på få fall, till exempel ordspråk som säger emot varandra",
+    "De kan ha nytta av varandra: vardagsförståelsen ger idéer att pröva, och forskningen kan visa när ett påstående gäller"
+   ],
+   "modell": "I vardagen är vi alla psykologer på så vis att vi hela tiden försöker förstå, förklara och förutsäga vad andra gör. Den informella psykologin bygger på egna erfarenheter och är oftast inte prövad på ett systematiskt sätt. Den formella psykologin formulerar hypoteser och undersöker dem med kontrollerade metoder. Ordspråk som \"lika barn leka bäst\" och \"motsatser dras till varandra\" visar problemet med vardagskunskapen, eftersom de säger emot varandra och ändå kan låta rimliga. Forskningen kan ta reda på under vilka villkor respektive påstående stämmer. Samtidigt är vardagsförståelsen inte värdelös. Den ger forskningen idéer, och människor har ofta en god förståelse för sig själva och andra.",
+   "details": "Tänk på hur du svarar på frågan \"Varför är din vän sur i dag?\". Du tänker kanske på vad som hände i går, hur vännen brukar vara och hur du själv hade känt. Det är informell psykologi, och den fungerar ofta bra.\n\nDet svåra är att vi sällan prövar om vi har fel. Vi minns gärna de gånger vi gissade rätt.\n\nI kritiken av psykologin som naturvetenskap pekar Joynson på en paradox: psykologin studerar en varelse som redan förstår sig själv. En kemist behöver inte fundera på vad molekylerna själva tror att de gör. En psykolog måste förhålla sig till att människor har egna förklaringar. Joynson varnade också för \"behavioristernas fördom\", alltså att avfärda all vardagsförståelse som värdelös.\n\nEtt balanserat svar tar därför upp både vardagsförståelsens brister och dess värde."
+  },
+  {
+   "id": "s1-08",
+   "q": "Diskutera påståendet att \"all psykologi är socialpsykologi\". Vilka argument finns för påståendet, och vad kan man invända?",
+   "punkter": [
+    "För: allt beteende sker i ett socialt sammanhang",
+    "För: andra påverkar oss även när vi är ensamma, till exempel genom normer, språk eller tankar om vad andra tycker",
+    "Invändning: vissa processer, till exempel biologiska och perceptuella, kan studeras meningsfullt utan att den sociala situationen står i centrum",
+    "En egen slutsats eller avvägning som följer av argumenten"
+   ],
+   "modell": "Argumentet för påståendet är att allt vi gör sker i ett socialt sammanhang. Även när vi är ensamma påverkas vi av andra, till exempel genom det språk vi tänker med, de normer vi har lärt oss och våra föreställningar om vad andra skulle tycka. Till och med ett experiment om minne är en social situation, där deltagaren vill göra rätt inför forskaren. En invändning är att vissa processer, som hur ögat reagerar på ljus eller hur nervceller skickar signaler, kan förklaras utan att utgå från sociala faktorer. En rimlig slutsats är att den sociala dimensionen nästan alltid finns med och bör beaktas, men att psykologin också behöver andra förklaringsnivåer.",
+   "details": "Prova med några exempel och fråga dig hur socialt beteendet egentligen är.\n\n– Du äter lunch ensam. Vad du äter, när du äter och med vilka redskap är inlärt av andra.\n– Du sjunger i duschen men tystnar när någon kommer hem. Bara tanken på att bli hörd ändrar beteendet.\n– Du drar undan handen från en het platta. Reflexen kräver ingen annan människa, men om du svär eller skrattar efteråt kan bero på vilka som ser på.\n\nDet sista exemplet visar varför frågan inte har något enkelt svar. En och samma händelse kan förklaras på flera nivåer samtidigt: biologiskt, kognitivt och socialt.\n\nPå en tenta är det resonemanget som räknas. Visa att du förstår båda sidorna och motivera din slutsats."
+  }
+ ]
+}
