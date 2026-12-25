@@ -1,0 +1,101 @@
+{
+ "title": "Psykologi som vetenskap",
+ "questions": [
+  {
+   "id": "s3-01",
+   "q": "Förklara positivism och empirism, och hur de har påverkat psykologin som vetenskap.",
+   "punkter": [
+    "Empirism (bland andra Locke): kunskap kommer från sinneserfarenheten, i motsats till nativismens tanke att kunskap är medfödd",
+    "Positivism (Comte): människans beteende och samhället kan studeras objektivt, med naturvetenskapens ideal",
+    "Påverkan på metoden: observation, mätning och experiment blev centrala",
+    "Tydligast i behaviorismen: objektivt studium av beteende, där miljön formar individen"
+   ],
+   "modell": "Empirismen är tanken att all kunskap om världen kommer genom sinnena. Filosofen Locke beskrev sinnet vid födseln som en tom tavla som erfarenheten skriver på. Motsatsen är nativismen, som säger att kunskap till stor del är medfödd. Positivismen, som Comte formulerade, innebär att det objektiva naturvetenskapliga idealet också ska gälla studiet av människor och samhällen. Tillsammans har de gjort att psykologin lägger stor vikt vid observation, mätning och experiment. Det syns tydligast i behaviorismen. Watson krävde att psykologin skulle vara helt objektiv och såg beteendet som format av miljön, ungefär som empirismen såg sinnet som format av erfarenheten.",
+   "details": "Skillnaden mellan empirism och nativism kan du se i frågan hur barn lär sig språk.\n\nEn empirist säger: barnet hör språk, härmar och får respons. Allt kommer från erfarenheten.\nEn nativist säger: barnet föds med en förmåga att upptäcka språkets regler. Erfarenheten sätter bara i gång den.\n\nOrdet \"empirisk\" används i dag ofta i betydelsen \"byggd på data\". En empirisk studie samlar in observationer, till skillnad från en rent teoretisk text.\n\nBakgrunden till den objektiva vetenskapen är också dualismen hos filosofen Descartes, alltså uppdelningen mellan själ och materia. Om materian är helt skild från människans sinne kan den beskrivas utan hänvisning till den som observerar. Positivismen förde över det idealet till studiet av människan, och det är just det steget som senare har kritiserats: kan människor studeras som om de vore ting?"
+  },
+  {
+   "id": "s3-02",
+   "q": "Beskriv de tre viktigaste dragen i Watsons \"behavioristiska manifest\" och diskutera varför det fick så stor betydelse för psykologin.",
+   "punkter": [
+    "Psykologin ska vara helt objektiv: beteende i stället för medvetande, och ingen introspektion",
+    "Målet är att förutsäga och kontrollera beteende",
+    "Det finns bara en gradskillnad (kvantitativ) mellan människors och djurs beteende",
+    "Betydelsen, till exempel att djurförsök blev vanliga, att psykologin blev mer naturvetenskaplig eller att behaviorismen dominerade i årtionden"
+   ],
+   "modell": "I manifestet slog Watson fast tre saker. För det första ska psykologin vara en objektiv naturvetenskap om beteende, utan introspektion och utan tolkningar i termer av medvetande. För det andra är målet att förutsäga och kontrollera beteende, inte att beskriva medvetandet. För det tredje finns ingen skarp gräns mellan människor och andra djur, eftersom skillnaden bara är en fråga om grad. Det sista bygger på Darwins evolutionsteori. Manifestet fick stor betydelse eftersom det gav psykologin en tydlig metod och ett tydligt studieobjekt. Råttor och duvor blev vanliga försöksdjur, och behaviorismen dominerade den akademiska psykologin i USA och Storbritannien i omkring 40 år. Priset var att tankar och upplevelser länge hamnade utanför psykologin.",
+   "details": "Varför var det så viktigt att skillnaden mellan människor och djur bara är en gradskillnad? Jo, för att det gör det möjligt att dra slutsatser från djurförsök. Om en råtta lär sig genom förstärkning, och människan bara är en mer komplex variant, borde samma principer gälla även oss.\n\nProva argumenten för och emot.\n\n– För: vi delar evolutionär historia och grundläggande inlärningsprocesser. Både hundar och människor kan bli rädda för ett ljud som har följts av smärta.\n– Emot: människor har språk, kan planera flera år framåt och reflektera över sig själva. Är det verkligen bara mer av samma sak?\n\nMålet att kontrollera beteende väcker också etiska frågor. Vem bestämmer vilket beteende som är önskvärt? Den frågan blir särskilt viktig när metoderna används på människor i en utsatt situation."
+  },
+  {
+   "id": "s3-03",
+   "q": "Vad var den \"kognitiva revolutionen\", och varför kan man säga att sinnet då blev tillåtet att studera igen?",
+   "punkter": [
+    "Bakgrunden: missnöje med behaviorismen, som bortsåg från mentala processer",
+    "1950-talets nya idéer om till exempel språk, korttidsminne, problemlösning och artificiell intelligens",
+    "Informationsbearbetning med datorliknelsen i centrum",
+    "Sinnet kunde studeras igen, men på ett annat sätt än hos Wundt och James: genom experiment och modeller i stället för introspektion"
+   ],
+   "modell": "Den kognitiva revolutionen är namnet på det skifte som brukar förläggas till 1956, då flera nya idéer presenterades. Chomsky lade fram en teori om språket, Miller beskrev korttidsminnets begränsade kapacitet, och Newell och Simon visade ett datorprogram som kunde lösa logiska problem. Samma år möttes forskare för att diskutera artificiell intelligens. Bakgrunden var ett växande missnöje med behaviorismen, som inte kunde förklara komplexa förmågor som språk och problemlösning. Det nya synsättet såg människan som en informationsbearbetare, med datorn som liknelse. Då blev det åter godtaget att studera sinnet, men inte med introspektion som hos Wundt. Mentala processer beskrevs i modeller och prövades i experiment.",
+   "details": "Språket är ett bra exempel på vad behaviorismen hade svårt att förklara. Barn säger saker som de aldrig har hört, till exempel \"jag gådde\" eller \"två musar\". De har alltså inte bara härmat. De verkar ha upptäckt en regel och använder den även där den inte passar. För att förklara det behöver man tala om något som händer i sinnet.\n\nDatorn visade samtidigt att det går att tala om inre processer utan att bli mystisk. Ett program har inre steg som inte syns utifrån, men stegen kan beskrivas exakt. Kanske kunde människans tänkande beskrivas på samma sätt.\n\nVar det verkligen en revolution? Vissa menar att behaviorismen ersattes av ett nytt paradigm. Andra påpekar att mycket fanns kvar, till exempel experimentet som den viktigaste metoden. Det är en bra punkt att ta upp om frågan ber dig diskutera."
+  },
+  {
+   "id": "s3-04",
+   "q": "Vad menas med scientism inom psykologin? Diskutera vilka problem det kan innebära att studera människor med naturvetenskapliga metoder.",
+   "punkter": [
+    "Scientism: att låna metoder och språk från naturvetenskapen och se dem som den enda vägen till objektiv kunskap om människan",
+    "Sammanhanget skalas bort (context-stripping), till exempel i laboratorieexperimentet",
+    "Forskningen antas vara värderingsfri, vilket kan ifrågasättas",
+    "Ett problem för studiet av människor, till exempel att människor tolkar situationen, att laboratoriet är konstlat eller att människan ses som passiv eller mekanisk"
+   ],
+   "modell": "Scientism är uppfattningen att allt mänskligt beteende kan och bör studeras med naturvetenskapens metoder, och att bara de ger objektiv sanning. I praktiken betyder det att man studerar fenomen lösryckta ur sitt sammanhang, helst i laboratorieexperiment, och att forskaren antas vara värderingsfri. Ett problem är att människor inte är som kemikalier. De tolkar situationen, har förväntningar och påverkas av kultur och relationer. Om sammanhanget tas bort kan just det försvinna som gör beteendet begripligt. Ett annat problem är att forskaren också har värderingar som påverkar vilka frågor som ställs. Samtidigt har de naturvetenskapliga metoderna gett psykologin noggrannhet och möjlighet till kontroll. En rimlig hållning är att använda experiment där de passar och komplettera med andra metoder.",
+   "details": "Tänk dig att du vill studera kärlek. I ett laboratorium skulle du kunna visa bilder på personer och mäta pulsen. Du får exakta siffror, men är det kärlek du har mätt? Det gemensamma livet, historien och betydelsen saknas.\n\nDet kallas på engelska context-stripping, att skala bort sammanhanget. Tanken är att fenomenet ska framträda i ren form. Risken är att det blir ett annat fenomen.\n\nVar noga med orden. Vetenskaplighet är inte samma sak som scientism. Den som kritiserar scientism behöver inte vara emot vetenskap, utan emot tanken att naturvetenskapens metoder är de enda som duger.\n\nAlternativ är till exempel intervjuer, observationer i vardagsmiljö och fallstudier. De ger ofta rikare beskrivningar men sämre möjlighet att fastställa orsak och verkan. Det är en avvägning som är bra att visa i ett tentasvar."
+  },
+  {
+   "id": "s3-05",
+   "q": "Jämför den induktiva metoden med den hypotetisk-deduktiva metoden, som förknippas med vetenskapsfilosofen Popper. Varför är falsifiering viktig?",
+   "punkter": [
+    "Induktiv metod: från observationer till allmänna slutsatser",
+    "Hypotetisk-deduktiv metod: börjar i ett problem eller en teori, härleder prövbara hypoteser och prövar dem",
+    "Falsifiering: en teori ska kunna visas vara fel, och forskaren försöker motbevisa snarare än bekräfta",
+    "Observation är aldrig helt förutsättningslös, eller metoderna kompletterar varandra i praktiken"
+   ],
+   "modell": "Enligt den klassiska, induktiva synen börjar forskaren med förutsättningslösa observationer och drar sedan allmänna slutsatser av dem. Popper menade att det inte går att observera utan förväntningar, eftersom man måste veta vad man letar efter. I den hypotetisk-deduktiva metoden börjar man i stället med ett problem, föreslår en teori och härleder hypoteser som kan prövas. Falsifiering är central: en teori kan aldrig bevisas slutgiltigt av fler bekräftande exempel, men den kan visa sig vara fel. En teori som inte kan motbevisas säger därför ingenting bestämt om världen. I praktiken används båda metoderna och de kompletterar varandra. Observationer ger idéer, och idéerna prövas.",
+   "details": "Ett klassiskt exempel gäller svanar. Du kan se tusen vita svanar utan att ha bevisat att alla svanar är vita. En enda svart svan räcker för att visa att påståendet är fel.\n\nProva på psykologiska påståenden:\n\n– \"Personer som sover mindre än fem timmar presterar sämre på ett minnestest dagen efter.\" Kan falsifieras. Det räcker att jämföra resultaten.\n– \"Människor gör alltid det som de innerst inne vill.\" Svårt att falsifiera. Vad personen än gör kan man säga att det var det hen ville.\n\nAtt observation påverkas av teori kan du testa själv. Be någon att \"observera\" i en minut utan att säga vad. Den första frågan blir nästan alltid: \"Vad ska jag titta på?\"\n\nDärför säger man ibland att fakta är data plus teori. En siffra från ett test betyder inget förrän man har en uppfattning om vad testet mäter."
+  },
+  {
+   "id": "s3-06",
+   "q": "Vad menas med ett paradigm i Kuhns vetenskapsteori? Diskutera om psykologin har ett paradigm.",
+   "punkter": [
+    "Paradigm: ett gemensamt perspektiv med antaganden och metoder som de flesta forskare inom ett fält delar",
+    "Stadierna: förvetenskap, normalvetenskap och revolution (paradigmskifte)",
+    "Argument för att psykologin saknar ett gemensamt paradigm, till exempel att flera perspektiv finns samtidigt",
+    "Argument för att psykologin har haft paradigm: strukturalism, behaviorism och kognitiv psykologi har avlöst varandra"
+   ],
+   "modell": "Ett paradigm är enligt Kuhn den gemensamma ram av antaganden, metoder och mål som de flesta forskare inom ett fält delar. Ett fält utan paradigm är i ett förvetenskapligt stadium. När ett paradigm har etablerats råder normalvetenskap, och när tillräckligt mycket talar emot det sker en revolution, ett paradigmskifte. Vissa menar att psykologin är förvetenskaplig, eftersom många perspektiv finns samtidigt och är oense om vad som ska studeras. Andra menar att psykologin har haft flera skiften: från strukturalism till behaviorism och sedan till kognitiv psykologi. En tredje hållning är att psykologin har flera paradigm på samma gång. Jag tycker att den tredje beskrivningen stämmer bäst, eftersom de äldre perspektiven inte försvann när nya kom, till skillnad från vad som brukar hända i fysiken.",
+   "details": "Fysiken är Kuhns typexempel. Newtons mekanik var länge den gemensamma ramen. När Einsteins relativitetsteori kom fick fysikerna en ny grund att stå på.\n\nHur är det i psykologin? Behaviorismen är det som har kommit närmast ett paradigm. Den hade ett tydligt studieobjekt (beteende), grundantaganden (inlärning är centralt) och en metod (det kontrollerade experimentet). Men psykoanalysen fanns kvar under samma tid, med helt andra utgångspunkter.\n\nBlanda inte ihop paradigm med perspektiv eller teori. Inom ett perspektiv kan flera teorier rymmas, till exempel Freuds och Eriksons teorier inom det psykodynamiska perspektivet. Ett paradigm har också en social sida: det är något som ett helt forskarsamhälle är överens om.\n\nDet finns inget facit på frågan om psykologin har ett paradigm. Det viktiga är att du definierar begreppet, visar fler än en ståndpunkt och motiverar din egen."
+  },
+  {
+   "id": "s3-07",
+   "q": "Förklara försöksledareffekter (experimenter bias) och kravkaraktäristika (demand characteristics). Hur kan de påverka resultatet i ett experiment, och hur kan man minska problemet?",
+   "punkter": [
+    "Försöksledareffekter: forskarens förväntningar påverkar deltagarna, oftast omedvetet, så att resultatet stämmer med hypotesen",
+    "Kravkaraktäristika: ledtrådar i situationen som avslöjar syftet och får deltagarna att bete sig därefter",
+    "Exempel från forskning, till exempel Rosenthals studier av råttor eller lärares förväntningar, eller Ornes studier av hur långt deltagare går för att vara till lags",
+    "Minst ett sätt att minska problemet, till exempel dubbelblint upplägg, standardiserade instruktioner eller att dölja syftet"
+   ],
+   "modell": "Försöksledareffekter innebär att forskarens förväntningar påverkar deltagarnas beteende utan att forskaren är medveten om det. I en studie av Rosenthal och Fode trodde försöksledarna att deras råttor var avlade för att vara duktiga respektive dåliga på labyrinter. De \"duktiga\" råttorna lärde sig snabbare, trots att råttorna hade fördelats slumpmässigt. Kravkaraktäristika är ledtrådar i situationen som visar vad experimentet handlar om. Deltagare vill ofta vara till hjälp och beter sig så som de tror att forskaren vill. Orne visade att deltagare kunde hålla på i timmar med en meningslös uppgift för att forskaren hade bett om det. Problemen gör att resultatet kan bero på något annat än den oberoende variabeln. Man kan minska dem med ett dubbelblint upplägg, där varken deltagaren eller försöksledaren vet vilken grupp deltagaren tillhör, och med standardiserade instruktioner.",
+   "details": "Skilj på vem som står för påverkan.\n\n– Försöksledareffekter: kommer från forskaren. Kanske ler hen lite mer mot den grupp som förväntas lyckas.\n– Kravkaraktäristika: kommer från hur deltagaren tolkar situationen. Om en enkät handlar om fördomar förstår många vad som mäts och svarar försiktigare.\n\nEffekten finns även utanför laboratoriet. I en studie av Rosenthal och Jacobson fick lärare veta att vissa elever väntades utvecklas snabbt. Eleverna hade valts slumpmässigt, men förbättrade ändå sina resultat mer än andra. Det kallas en självuppfyllande profetia. Senare forskning har diskuterat hur stor effekten egentligen är, så var försiktig med att dra för långtgående slutsatser.\n\nI ett läkemedelstest används dubbelblindning tillsammans med placebo. I psykologin kan det vara svårare. En terapeut vet ju vilken terapi hen ger. Då kan man i stället låta någon annan, som inte känner till gruppen, bedöma resultatet."
+  },
+  {
+   "id": "s3-08",
+   "q": "Förklara intern och extern (ekologisk) validitet och varför det kan vara svårt att få båda i samma studie. Ta också upp problemet med representativitet.",
+   "punkter": [
+    "Intern validitet: man kan lita på att det är den oberoende variabeln som orsakar förändringen",
+    "Extern eller ekologisk validitet: resultaten kan generaliseras till andra situationer eller till vardagen",
+    "Dilemmat: ju mer kontroll i laboratoriet, desto mer konstlad blir situationen",
+    "Representativitet: deltagarna är ofta en smal grupp, till exempel västerländska psykologistudenter, vilket gör det svårt att generalisera till människor i allmänhet"
+   ],
+   "modell": "Intern validitet handlar om att kunna lita på att det är den oberoende variabeln, och inget annat, som har påverkat resultatet. Den stärks av kontroll, till exempel i ett laboratorium. Extern eller ekologisk validitet handlar om ifall resultatet gäller även utanför studien, i vardagen. Dilemmat är att mer kontroll gör situationen mer konstlad. Den som till exempel lär sig ordlistor i ett tyst rum gör något annat än den som försöker minnas en inköpslista i en stökig butik. Dessutom är deltagarna ofta en smal grupp, som psykologistudenter i västvärlden. Ändå har resultaten ofta beskrivits som om de gällde alla människor. Det är ett exempel på etnocentrism, och på samma sätt har män ofta fått utgöra normen. Ett sätt att hantera dilemmat är att kombinera laboratoriestudier med fältstudier och mer varierade urval.",
+   "details": "Tänk dig två studier av om stress försämrar minnet.\n\nStudie A: Deltagarna sitter i ett laboratorium. Hälften får hålla handen i isvatten medan de lär sig ord. Allt annat är lika. Den interna validiteten är hög, men hur ofta pluggar du med handen i isvatten?\n\nStudie B: Forskaren jämför studenters minne under en lugn vecka och under tentaveckan. Det liknar verkligheten, men mycket annat skiljer också: sömn, kaffe och hur mycket studenterna har pluggat. Den interna validiteten är lägre.\n\nOm båda studierna pekar åt samma håll blir slutsatsen starkare. Därför är det klokt att kombinera metoder.\n\nFråga dig också vilka deltagarna är. Om alla är 20-åriga psykologistudenter vet vi inte säkert att resultatet gäller 70-åringar eller människor i en helt annan kultur. Det är frågan om representativitet, och den hör nära ihop med den externa validiteten."
+  }
+ ]
+}
