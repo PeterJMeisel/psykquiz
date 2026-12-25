@@ -13,6 +13,13 @@
       "title": "Teoretiska perspektiv inom psykologin",
       "file": "kapitel02.json",
       "count": 33
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Psykologi som vetenskap",
+      "file": "kapitel03.json",
+      "count": 26
     }
   ]
 }

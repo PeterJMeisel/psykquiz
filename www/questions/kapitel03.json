@@ -1,0 +1,345 @@
+{
+  "chapter": 3,
+  "title": "Psykologi som vetenskap",
+  "source": "Gross: Psychology – The Science of Mind and Behaviour, 7:e uppl., kapitel 3",
+  "questions": [
+    {
+      "id": "k3-01",
+      "q": "Hur påverkade den filosofiska dualismen (Descartes skiljelinje mellan sinne och materia) vetenskapens utveckling?",
+      "options": [
+        "Den gjorde det möjligt att beskriva världen objektivt, utan hänsyn till den mänskliga iakttagaren",
+        "Den visade att sinnet kan studeras med samma metoder som materien",
+        "Den ledde till att vetenskapen förkastade alla experiment",
+        "Den gjorde det omedvetna till vetenskapens viktigaste studieobjekt"
+      ],
+      "answer": 0,
+      "explanation": "Om materien är helt skild från människan kan den beskrivas utan hänvisning till den som iakttar. Objektivitet blev vetenskapens ideal.",
+      "details": "Den franske 1600-talsfilosofen Descartes var den förste som formellt skilde mellan sinne och materia (filosofisk dualism). Det fick stor betydelse både för psykologin och för vetenskapen i stort.\n\nDualismen gjorde att forskare kunde behandla materien som livlös och helt skild från människan. Världen kunde då beskrivas objektivt, utan hänvisning till den som iakttar. Objektivitet blev vetenskapens ideal.\n\nDescartes menade samtidigt att sinnet, som inte är materiellt, bara kan undersökas genom introspektion. Sinnet hamnade alltså utanför naturvetenskapens metoder, vilket är raka motsatsen till alternativ B.\n\nExempel: En fysiker som mäter hur snabbt en sten faller antar att resultatet blir detsamma oavsett vem som mäter. Stenen påverkas inte av vad forskaren tycker. Det är dualismens ideal om objektivitet i praktiken."
+    },
+    {
+      "id": "k3-02",
+      "q": "Vad kallas idén att naturvetenskapens objektiva metoder ska användas även för att studera mänskligt beteende och samhället?",
+      "options": [
+        "Mekanism",
+        "Empirism",
+        "Positivism",
+        "Nativism"
+      ],
+      "answer": 2,
+      "explanation": "Comte förde ut objektivitetsidealet till studiet av människor och samhällsinstitutioner i mitten av 1800-talet och kallade det positivism.",
+      "details": "Objektivitet, som dualismen gjort möjlig, blev vetenskapens ideal. I mitten av 1800-talet utvidgade Comte detta ideal till studiet av mänskligt beteende och sociala institutioner, och kallade det positivism.\n\nPositivismen är grunden för den traditionella synen på vetenskap: forskaren är en neutral iakttagare, och sanningen om världen kan fastställas med kontrollerade metoder. Kapitlet visar senare att behaviorismen förkroppsligade positivismen, och att scientismen inom dagens huvudfåra av psykologin bygger på samma antaganden.\n\nDe andra begreppen:\n• Mekanism: världen fungerar som en stor maskin enligt mekaniska lagar.\n• Empirism: all sann kunskap kommer från sinneserfarenhet.\n• Nativism: kunskap är i stor utsträckning medfödd.\n\nExempel: En positivistisk forskare som vill förstå lycka låter tusen personer skatta sin lycka på en skala från 1 till 10 och söker statistiska samband med inkomst, som om lycka vore lika mätbar som temperatur."
+    },
+    {
+      "id": "k3-03",
+      "q": "Vad innebär mekanism, som Descartes förespråkade?",
+      "options": [
+        "Att kunskap är medfödd och inte kräver erfarenhet",
+        "Att den materiella världen fungerar som en stor maskin enligt mekaniska lagar, en syn som så småningom även tillämpades på människan",
+        "Att sinnet och kroppen är samma sak",
+        "Att vetenskapen ska studera människor i deras naturliga miljö"
+      ],
+      "answer": 1,
+      "explanation": "Mekanism ser världen som en maskin byggd av delar som styrs av mekaniska lagar. Descartes tillämpade synen på levande organismer och till slut på människan.",
+      "details": "Descartes förespråkade mekanism: synen att den materiella världen består av föremål som är sammansatta som en enorm maskin och styrs av mekaniska lagar. Han utvidgade synen till levande organismer och så småningom även till människan, åtminstone kroppen. Descartes var också en av de första förespråkarna för reduktionism, att förklara helheter utifrån deras delar.\n\nMekanismen dyker upp igen i slutet av kapitlet. Heather (1976) menar att när experimentell psykologi gör människan till ett \"objekt\" eller en försöks\"person\" (subject) är steget kort till att se människor som maskiner. Det syns i den populära beskrivningen av psykologi som studiet av \"vad som får människor att ticka\", som ett urverk.\n\nExempel: Att beskriva hjärtat som en pump och nerverna som elektriska ledningar är ett mekanistiskt synsätt. Det fungerar bra för kroppen, men blir mer problematiskt om man också beskriver kärlek eller sorg som \"felkopplingar\" i maskinen."
+    },
+    {
+      "id": "k3-04",
+      "q": "Vad skiljer empirism från nativism (rationalism)?",
+      "options": [
+        "Empirismen menar att all sann kunskap kommer från sinneserfarenhet, medan nativismen menar att kunskap i stor utsträckning är medfödd",
+        "Empirismen menar att kunskap är medfödd, medan nativismen menar att den kommer från erfarenhet",
+        "Empirismen förkastar experiment, medan nativismen bygger på dem",
+        "Empirismen studerar djur, medan nativismen studerar människor"
+      ],
+      "answer": 0,
+      "explanation": "Empiristerna (Locke, Hume, Berkeley) menade att sinnena är den enda källan till sann kunskap. Nativismen menar att mycket är medfött.",
+      "details": "Empirism syftar på idéerna hos de brittiska 1600- och 1700-talsfilosoferna Locke, Hume och Berkeley. De menade att den enda källan till sann kunskap om världen är sinneserfarenhet, alltså det som når oss genom sinnena eller kan härledas ur sambanden mellan sådana sinnesfakta.\n\nEmpirism ställs ofta mot nativism (rationalism), enligt vilken kunskap om världen till stor del är medfödd.\n\nOrdet empirisk (\"genom sinnena\") används ofta som synonym till vetenskaplig. Det antyder att det som skiljer forskare från icke-forskare är att de gör experiment och observationer för att samla data eller \"fakta\" om världen. Empirismen var en av de viktigaste influenserna på fysikens och kemins utveckling, och motsättningen mellan empirism och nativism ligger i grunden för arv–miljö-debatten.\n\nExempel: Hur lär sig barn språk? En empiristisk förklaring är att de härmar och belönas när de använder ord rätt. En nativistisk förklaring, som Chomskys, är att barn föds med en medfödd förmåga att lära sig grammatik, eftersom de snabbt bildar meningar de aldrig har hört."
+    },
+    {
+      "id": "k3-05",
+      "q": "Hur gick introspektionen till i Wundts laboratorium (introspektionismen)?",
+      "options": [
+        "Vem som helst kunde delta och beskriva sina spontana tankar fritt",
+        "Deltagarna fick tolka sina drömmar tillsammans med försöksledaren",
+        "Noggrant tränade psykologistudenter analyserade sin medvetna upplevelse i grundelement, förnimmelser och känslor, under kontrollerade förhållanden",
+        "Deltagarnas beteende observerades utan att de fick säga något"
+      ],
+      "answer": 2,
+      "explanation": "Introspektionen var en sträng och disciplinerad teknik. Deltagarna var alltid avancerade psykologistudenter som tränats noga.",
+      "details": "Box 3.1 beskriver Wundts metod:\n• Medvetna mentala tillstånd kunde studeras vetenskapligt genom att systematiskt variera de faktorer som kommer före en händelse (antecedenta variabler), och analyseras med noggrant kontrollerad introspektion.\n• Introspektionen var en sträng teknik för att analysera medveten upplevelse i dess mest grundläggande element: förnimmelser och känslor. Deltagarna var alltid avancerade psykologistudenter som tränats noga.\n• Förnimmelser är medvetandets råa sinnesinnehåll, utan mening eller tolkning. Alla tankar, idéer och perceptioner antogs vara kombinationer av förnimmelser.\n• Utifrån ett experiment där han lyssnade på en metronom i olika takt drog Wundt slutsatsen att känslor kan analyseras längs tre dimensioner: behag–obehag, spänning–avslappning och aktivitet–passivitet.\n• Wundt trodde att introspektionen kunde skära igenom vardagens inlärda kategorier och blotta upplevelsens byggstenar.\n\nMetoden kallas introspektionism, och försöket att dela upp medvetandet i element kallas strukturalism.\n\nExempel: En tränad deltagare hör en metronom slå snabbare och snabbare och rapporterar inte \"det låter stressigt\", utan beskriver förnimmelsen för sig och känslan längs dimensionerna: något ökad spänning, något mer aktivitet, neutral på behag–obehag."
+    },
+    {
+      "id": "k3-06",
+      "q": "Vilken inriktning inspirerade James synsätt (psykologin som vetenskapen om själslivet) till, och vad betonade den?",
+      "options": [
+        "Strukturalismen, som betonade medvetandets grundelement",
+        "Behaviorismen, som betonade observerbart beteende",
+        "Psykoanalysen, som betonade det omedvetna",
+        "Funktionalismen, som betonade beteendets syfte och nytta för att anpassa sig till omgivningen"
+      ],
+      "answer": 3,
+      "explanation": "Funktionalismen frågar vad beteende och medvetande är till för. Det väckte intresse för individuella skillnader och gjorde amerikaner mottagliga för Darwins idéer.",
+      "details": "William James undervisade i anatomi och fysiologi vid Harvard och började 1875 kalla sin kurs \"The Relations Between Physiology and Psychology\". Hans syn på psykologin sammanfattas i The Principles of Psychology (1890), som tar upp bland annat instinkt, vanor, medvetandeströmmen, självet, uppmärksamhet, minne, perception, fri vilja och känslor. Där finns den kända definitionen av psykologin som \"vetenskapen om själslivet\". James var också den förste amerikan som uppmärksammade Freuds arbete (1894).\n\nJames formulerade snarare ett synsätt än en teori, och det inspirerade funktionalismen, som betonar beteendets syfte och nytta. Funktionalismen väckte i sin tur intresse för individuella skillnader, eftersom de avgör hur väl eller dåligt individer anpassar sig till sin omgivning. Det gjorde amerikanerna särskilt mottagliga för Darwins idéer om individuell variation, naturligt urval och \"de bäst anpassades överlevnad\".\n\nExempel: En strukturalist frågar vilka förnimmelser rädsla består av. En funktionalist frågar vad rädsla är bra för, till exempel att den får oss att fly från faror, och varför vissa människor blir räddare än andra."
+    },
+    {
+      "id": "k3-07",
+      "q": "Vilket av följande är INTE ett av de tre viktiga dragen i Watsons behavioristiska manifest (1913)?",
+      "options": [
+        "Psykologin ska vara rent objektiv och utesluta subjektiva data om medveten upplevelse",
+        "Psykologins mål ska vara att förutsäga och kontrollera beteende",
+        "Det finns ingen grundläggande (kvalitativ) skillnad mellan människors och djurs beteende",
+        "Psykologin ska förklara beteende utifrån omedvetna drifter från barndomen"
+      ],
+      "answer": 3,
+      "explanation": "Manifestets tre drag är objektivitet, förutsägelse och kontroll samt att skillnaden mellan människa och djur bara är kvantitativ. Omedvetna drifter är psykoanalys.",
+      "details": "Watsons artikel \"Psychology as the behaviourist views it\" (1913) kallas ofta det behavioristiska manifestet, en stadga för en verkligt vetenskaplig psykologi. Enligt Box 3.2 har den tre viktiga drag:\n\n1. Psykologin ska vara rent objektiv och utesluta alla subjektiva data och tolkningar utifrån medveten upplevelse. Psykologin blir \"vetenskapen om beteende\" i stället för \"vetenskapen om själslivet\".\n2. Målet är att förutsäga och kontrollera beteende, i stället för att beskriva och förklara medvetna tillstånd. Skinner tog senare över detta mål.\n3. Det finns ingen kvalitativ skillnad mellan människors och djurs beteende. Om människan har utvecklats ur enklare arter, som Darwin visat, är mänskligt beteende bara en mer komplex form av andra arters beteende, en skillnad i grad. Därför blev råttor, katter, hundar och duvor psykologins viktigaste datakälla.\n\nBehaviorismen förkroppsligade också positivismen, med kravet på vetenskaplig stringens och objektivitet.\n\nExempel: En behaviorist som vill förstå hur människor lär sig nya vanor studerar hur snabbt råttor lär sig hitta i en labyrint, och antar att principerna är desamma för människor, bara mer komplexa."
+    },
+    {
+      "id": "k3-08",
+      "q": "Hur kopplade Watson behaviorismen till Lockes empiristiska idé om sinnet som ett oskrivet blad (tabula rasa)?",
+      "options": [
+        "Han förkastade idén helt och menade att allt beteende är medfött",
+        "Han bytte ut sinnet mot beteendet: det är beteendet som formas av miljön",
+        "Han menade att det oskrivna bladet fylls genom introspektion",
+        "Han kopplade idén till omedvetna minnen från barndomen"
+      ],
+      "answer": 1,
+      "explanation": "Locke såg sinnet vid födseln som ett oskrivet blad som erfarenheten skriver på. Watson förkastade sinnet och satte beteendet i dess ställe.",
+      "details": "Locke beskrev sinnet vid födseln som en tabula rasa, ett oskrivet blad som erfarenheten skriver på. Lockes extrema betoning på miljön passade behaviorismens fokus på inlärning, särskilt genom klassisk (pavlovsk) betingning. I sitt tal till American Psychological Association 1915 berättade Watson om sin \"upptäckt\" av Pavlovs arbete med betingade reflexer hos hundar, och föreslog att den betingade reflexen kunde bli grunden för hela den mänskliga psykologin.\n\nEftersom Watson förkastade sinnet som vetenskapligt studieobjekt bytte han helt enkelt ut sinnet mot beteendet: nu var det beteendet som formades av miljön.\n\nEnligt Miller (1962) gav empirismen psykologin både en metod (observation och mätning) och en teori, med analys i element (som stimulus–respons-enheter) och associationism (som förklarar hur enkla element kombineras till mer komplexa).\n\nExempel: Watson påstod att han kunde göra vilket friskt spädbarn som helst till läkare, advokat eller tjuv, bara han fick bestämma miljön barnet växte upp i. Det är tanken om det oskrivna bladet, tillämpad på beteende."
+    },
+    {
+      "id": "k3-09",
+      "q": "Vad hade händelserna under den kognitiva revolutionen 1956 gemensamt?",
+      "options": [
+        "De visade att behaviorismens betingningsprinciper kunde förklara språk",
+        "De förde in ett informationsbearbetande synsätt där mänsklig kognition jämförs med en dator, så att det åter blev godtagbart att studera sinnet",
+        "De återinförde Wundts introspektion som psykologins huvudmetod",
+        "De gjorde psykoanalysen till psykologins dominerande perspektiv"
+      ],
+      "answer": 1,
+      "explanation": "Chomskys språkteori, Millers \"magiska talet sju\" och Dartmouthkonferensen om artificiell intelligens pekade alla mot informationsbearbetning och datorliknelsen.",
+      "details": "Behaviorismen dominerade akademisk psykologi i USA och Storbritannien i omkring 40 år. Missnöjet kulminerade i flera händelser 1956 som tillsammans kallas den kognitiva revolutionen (Box 3.3):\n• På ett möte vid MIT presenterade Chomsky sin teori om språk, Miller presenterade artikeln om \"det magiska talet sju\" i korttidsminnet, och Newell och Simon presenterade en maskin för logiskt resonerande, som senare blev General Problem Solver.\n• Bruner m.fl. publicerade det första systematiska kognitiva försöket att undersöka begreppsbildning hos vuxna.\n• På Dartmouthkonferensen diskuterade tio forskare, bland andra McCarthy (som myntade termen artificiell intelligens), Minsky, Simon, Newell, Chomsky och Miller, om datorprogram kunde \"tänka\" intelligent.\n\nDet nya synsättet kallades informationsbearbetning, med datorliknelsen i centrum. Det blev åter godtagbart att studera sinnet, men på ett helt annat sätt än Wundt och James.\n\nExempel: Millers \"magiska talet sju\" innebär att korttidsminnet rymmer ungefär sju (plus minus två) enheter. Det är därför det är lättare att minnas ett sjusiffrigt nummer än ett tolvsiffrigt, en kapacitetsgräns som liknar en dators begränsade arbetsminne."
+    },
+    {
+      "id": "k3-10",
+      "q": "Vad innebär scientism enligt kapitlet?",
+      "options": [
+        "Att psykologin bör överge vetenskapliga metoder helt",
+        "Att vetenskapen alltid är socialt och kulturellt konstruerad",
+        "Att alla aspekter av mänskligt beteende kan och bör studeras med naturvetenskapens metoder, helst lösryckta ur sitt sammanhang och värderingsfritt",
+        "Att endast kvalitativa intervjuer ger sann kunskap om människor"
+      ],
+      "answer": 2,
+      "explanation": "Scientism lånar naturvetenskapens metoder och språk för att hitta orsaksmekanismer bakom psykologiska fenomen, och ser laboratorieexperimentet som det säkraste sättet.",
+      "details": "Trots den kognitiva revolutionen har vissa centrala antaganden inom psykologin förblivit desamma. De kallas huvudfåran (mainstream psychology). Harré (1989) kallar den \"det gamla paradigmet\", hemsökt av vissa \"oprövade förutsättningar\". En av dem är scientism, som Van Langenhove (1995) definierar som att låna metoder och ordförråd från naturvetenskaperna för att hitta orsaksmekanismer bakom psykologiska fenomen.\n\nScientismen hävdar att alla aspekter av mänskligt beteende kan och bör studeras med naturvetenskapens metoder, som påstås vara det enda sättet att nå \"objektiv sanning\". Det görs genom att studera fenomen lösryckta från sitt sammanhang (context-stripping, för att se dem i \"ren\" form) och värderingsfritt, utan forskarens egna förutfattade meningar. Det säkraste sättet är laboratorieexperimentet, som ger störst kontroll över variablerna. Dessa antaganden utgör tillsammans positivismen.\n\nFöljden är att psykologin ser människor som passiva, mekaniska informationsbearbetare vars beteende kan delas upp i variabler, och att människor i experiment behandlas som utbytbara försöks\"subjekt\" utan plats för individuella iakttagelser.\n\nExempel: Context-stripping: för att studera hjälpbeteende låter forskaren deltagare i ett labb se en skådespelare tappa pennor, och räknar hur många som hjälper till. Situationen saknar allt som påverkar hjälpbeteende i verkligheten, som vem personen är, var man är och om man har bråttom."
+    },
+    {
+      "id": "k3-11",
+      "q": "Vilket av följande hör INTE till de fyra kännetecken på en vetenskap som kapitlet räknar upp (Box 3.4)?",
+      "options": [
+        "Ett definierbart studieobjekt",
+        "Teoribygge och hypotesprövning",
+        "Empiriska metoder för att samla data",
+        "Att alla forskare inom området är eniga om vad som är sant"
+      ],
+      "answer": 3,
+      "explanation": "Kännetecknen är ett definierbart studieobjekt, teoribygge, hypotesprövning och empiriska metoder. Enighet är inget av dem, även om Kuhn betonar konsensus.",
+      "details": "De flesta psykologer och vetenskapsfilosofer är enligt kapitlet överens om att en vetenskap måste ha:\n• Ett definierbart studieobjekt. För psykologin har det ändrats från medvetet mänskligt tänkande, till människors och djurs beteende, till kognitiva processer, under ämnets första 80 år.\n• Teoribygge: försök att förklara observerade fenomen, som Watsons försök att förklara nästan allt beteende med klassisk betingning och Skinners med operant betingning.\n• Hypotesprövning: specifika förutsägelser om beteende under vissa villkor.\n• Empiriska metoder för att samla data som är relevanta för hypotesen: experiment (laboratorium, fält, naturliga), observation, test, enkäter och fallstudier.\n\nKapitlet påpekar att listan är okontroversiell men inte säger hur den vetenskapliga processen går till, till exempel var teorin kommer ifrån och hur teori, hypoteser och data hänger ihop. Det kallas den vetenskapliga metoden.\n\nExempel: Teori: rädsla lärs in genom klassisk betingning. Hypotes: om ett barn ser en råtta samtidigt som det hör ett skrämmande ljud, kommer barnet att bli rädd för råttan. Empirisk metod: Watsons försök med \"lille Albert\", där just detta testades."
+    },
+    {
+      "id": "k3-12",
+      "q": "Vad menas med att data snarare borde kallas \"capta\"?",
+      "options": [
+        "Att data alltid samlas in med kameror",
+        "Att observation alltid är selektiv och styrd av vad forskaren letar efter, så data är något som tas snarare än något som ges",
+        "Att data bara får samlas in av utbildade forskare",
+        "Att data är ett latinskt ord som inte bör användas"
+      ],
+      "answer": 1,
+      "explanation": "Data betyder \"det som ges\", capta \"det som tas\". Det finns ingen fördomsfri observation: vi måste veta något om vad vi letar efter för att känna igen det.",
+      "details": "Tabell 3.1 ställer vanliga föreställningar om vetenskap mot alternativa synsätt (baserat på Medawar och Popper):\n\n• Föreställning: vetenskapen börjar med enkel, fördomsfri observation, där forskaren \"provtar\" världen utan förväntningar.\n  Alternativ: det finns ingen fördomsfri observation. Observation är alltid selektiv, tolkande och styrd. Vi måste ha en idé om vad vi letar efter, annars vet vi inte när vi har hittat det. Goldberg (2000) citerar en filosofiprofessor som menade att det vi kallar data (\"det som ges\") borde kallas capta (\"det som tas\").\n• Föreställning: data blir till fakta. Alternativ: data måste tolkas i ljuset av en teori. Fakta = data + teori (Deese, 1972).\n• Föreställning: det som skiljer vetenskap från icke-vetenskap är experimenten. Alternativ: data räcker inte, teori är lika viktig, eftersom data saknar mening utan den.\n• Föreställning: vetenskapen kan visa hur världen verkligen är. Alternativ: forskning speglar forskarens och forskarsamhällets fördomar och värderingar. Vetenskap är inte värderingsfri.\n• Föreställning: kunskap ackumuleras stadigt. Alternativ: långa perioder av normalvetenskap avbryts av vetenskapliga revolutioner (Kuhn).\n\nExempel: Två forskare tittar på samma videoinspelning av barn som leker. Den ena letar efter aggressivt beteende och räknar knuffar. Den andra letar efter samarbete och räknar delade leksaker. De \"tar\" olika data ur samma situation."
+    },
+    {
+      "id": "k3-13",
+      "q": "Vad menar Deese (1972) med formeln \"fakta = data + teori\"?",
+      "options": [
+        "Att fakta finns objektivt och upptäcks genom ren observation",
+        "Att teorier är viktigare än data och att data kan ignoreras",
+        "Att data, som mätningar och siffror, måste tolkas i ljuset av en teori för att bli fakta",
+        "Att fakta bara kan fastställas genom statistisk analys"
+      ],
+      "answer": 2,
+      "explanation": "Mätvärden och siffror är inte fakta i sig. De blir fakta först när de tolkas med hjälp av en teori.",
+      "details": "Enligt det traditionella synsättet formas allmänna faktapåståenden gradvis ur sinnesdata, som en bild av världen byggd av många \"prov\". Det alternativa synsättet i Tabell 3.1 är att data inte är fakta. Belägg innebär oftast mätningar, siffror och registreringar, och dessa måste tolkas i ljuset av en teori. Fakta finns inte objektivt och kan inte upptäckas genom ren observation. Deese (1972) sammanfattar: fakta = data + teori.\n\nPå samma sätt räcker inte datainsamling för att göra något till vetenskap. Teori är lika avgörande, eftersom data saknar mening utan den.\n\nExempel: En termometer visar att ett barn har 38,5 graders temperatur. Siffran är data. Att barnet \"har feber på grund av en infektion\" är ett faktum först när siffran tolkas med hjälp av en teori om normal kroppstemperatur och hur kroppen reagerar på infektioner."
+    },
+    {
+      "id": "k3-14",
+      "q": "Hur skiljer sig Poppers version av den vetenskapliga processen från den klassiska induktiva metoden?",
+      "options": [
+        "Popper börjar med ett problem, ofta en motbevisad teori, och härleder prövbara hypoteser som man försöker motbevisa (hypotetisk-deduktiv metod)",
+        "Popper börjar med fördomsfri observation och generaliserar sedan till lagar",
+        "Popper menar att hypoteser ska bevisas, inte prövas",
+        "Popper förkastar experiment och vill bara använda observation"
+      ],
+      "answer": 0,
+      "explanation": "Den induktiva metoden går från observation till generalisering och verifiering. Popper börjar med ett problem, föreslår en teori och försöker motbevisa den.",
+      "details": "Tabell 3.2 jämför de två synsätten:\n\nInduktiv metod (klassisk):\n1. Observation och metod\n2. Induktiv generalisering\n3. Hypotes\n4. Försök att verifiera hypotesen\n5. Bevis eller motbevis\n6. Kunskap\n\nPoppers version:\n1. Problem, oftast att en befintlig teori eller förutsägelse har motbevisats\n2. Föreslagen lösning eller ny teori\n3. Härledning av prövbara påståenden (hypoteser) ur den nya teorin. Det är den hypotetisk-deduktiva metoden.\n4. Prövningar eller försök att motbevisa, med observation och experiment\n5. Att välja mellan konkurrerande teorier\n\nPopper reviderade processen eftersom det inte finns någon fördomsfri observation att börja med. Kapitlet betonar att båda metoderna i praktiken ingår i den vetenskapliga processen och kompletterar varandra.\n\nExempel: Induktivt: du ser tusen vita svanar och drar slutsatsen att alla svanar är vita. Popper: hur många vita svanar du än ser kan påståendet aldrig bevisas, men en enda svart svan motbevisar det. Därför ska forskaren aktivt leta efter den svarta svanen."
+    },
+    {
+      "id": "k3-15",
+      "q": "Vad menar Kuhn, med sitt paradigmbegrepp, när han säger att psykologin är förparadigmatisk?",
+      "options": [
+        "Att psykologin redan har genomgått flera paradigmskiften",
+        "Att psykologin saknar ett gemensamt, övergripande perspektiv som de flesta forskare delar, och därför fortfarande är en förvetenskap",
+        "Att psykologin bara studerar beteende som förekommer före språket",
+        "Att psykologin har ett tydligt paradigm i form av kognitiv psykologi"
+      ],
+      "answer": 1,
+      "explanation": "Enligt Kuhn är ett område en vetenskap först när de flesta forskare delar ett paradigm. Psykologin har flera konkurrerande perspektiv och saknar därför ett.",
+      "details": "Vetenskapsfilosofen Kuhn menar att ett område bara kan räknas som vetenskap om en majoritet av forskarna delar ett gemensamt, övergripande perspektiv, ett paradigm. Psykologin saknar ett sådant och är därför förparadigmatisk, fortfarande i ett stadium av förvetenskap (prescience).\n\nEnligt Tabell 3.3 är frågan omdebatterad. Tre synsätt:\n• Psykologin är förvetenskaplig, som Kuhn, Joynson (1980) och Boden (1980) menar.\n• Psykologin har redan genomgått minst två revolutioner och befinner sig i normalvetenskap, med kognitiv psykologi som nuvarande paradigm.\n• Psykologin har flera paradigm samtidigt. Smith m.fl. (1998) räknar psykoanalys, behaviorism, sociobiologi, informationsbearbetning och det kognitiva utvecklingsperspektivet som paradigm.\n\nKapitlet pekar också på att olika perspektiv kan ses både som självständiga discipliner och som olika sidor av samma disciplin.\n\nExempel: En kemist i Sverige och en i Japan delar samma grundsyn på atomer och molekyler och kan direkt förstå varandras forskning. En psykoanalytiker och en kognitiv psykolog kan studera samma fenomen, till exempel glömska, och ändå utgå från helt olika antaganden om vad människan är."
+    },
+    {
+      "id": "k3-16",
+      "q": "Hur beskriver Kuhn övergången från normalvetenskap till revolution?",
+      "options": [
+        "När motstridiga belägg blir så överväldigande att det gamla paradigmet överges och ersätts av ett nytt (paradigmskifte)",
+        "När forskarna gradvis lägger till ny kunskap till det befintliga paradigmet",
+        "När en ny forskningsmetod uppfinns",
+        "När en vetenskap delas upp i flera mindre discipliner"
+      ],
+      "answer": 0,
+      "explanation": "Under normalvetenskapen fylls detaljerna i. När belägg mot paradigmet blir för många sker ett paradigmskifte, och sedan blir det normalvetenskap igen.",
+      "details": "Kuhns stadier i en vetenskaps utveckling (Tabell 3.3):\n• Förvetenskap: inget paradigm har vuxit fram, och det finns flera skolor eller teoretiska inriktningar.\n• Normalvetenskap: ett paradigm har vuxit fram som styr vilken forskning som görs och ger en ram för att tolka resultat. Teorins detaljer fylls i, och oenigheter kan oftast lösas inom paradigmets gränser.\n• Revolution: de motstridiga beläggen blir så överväldigande att det gamla paradigmet måste överges och ersättas av ett nytt (paradigmskifte), som när Newtons fysik ersattes av Einsteins relativitetsteori. Sedan återgår vetenskapen till normalvetenskap.\n\nPalermo (1971) och LeFrancois (1983) menar att psykologin redan har haft paradigmskiften: strukturalismen (Wundts introspektionism) ersattes av behaviorismen, som i sin tur ersattes av kognitiv psykologi. Glassman (1995) invänder att psykologin aldrig har omorganiserats helt, så som fysiken har.\n\nExempel: Under behaviorismens normalvetenskap förklarades språkinlärning med förstärkning. När Chomsky visade att barn säger saker de aldrig hört, som \"jag springde\", blev de motstridiga beläggen så många att många psykologer bytte till ett kognitivt synsätt."
+    },
+    {
+      "id": "k3-17",
+      "q": "Varför menar Valentine (1982) att behaviorismen kommer närmast ett paradigm av alla psykologiska perspektiv?",
+      "options": [
+        "Eftersom den har fler anhängare än något annat perspektiv idag",
+        "Eftersom den har en tydlig definition av studieobjektet, grundläggande antaganden och en metod med det kontrollerade experimentet i centrum",
+        "Eftersom den har bevisat att alla dess teorier är sanna",
+        "Eftersom den förenar alla andra perspektiv i en teori"
+      ],
+      "answer": 1,
+      "explanation": "Behaviorismen erbjuder ett tydligt studieobjekt (beteende), grundantaganden (inlärning och stimulus–respons) och en metod (det kontrollerade experimentet).",
+      "details": "Enligt Valentine (1982) kommer behaviorismen så nära ett paradigm som något kan inom psykologin, eftersom den erbjuder:\n(a) en tydlig definition av studieobjektet: beteende, i motsats till \"sinnet\",\n(b) grundläggande antaganden: inlärningens centrala roll, särskilt betingning, och analysen av beteende i stimulus–respons-enheter som möjliggör förutsägelse och kontroll,\n(c) en metod med det kontrollerade experimentet i centrum.\n\nLambie (1991) varnar dock för att likställa paradigm med perspektiv. Olika teorier kan finnas inom samma perspektiv, som klassisk och operant betingning inom inlärningsteorin, eller Freuds och Eriksons teorier inom det psykodynamiska perspektivet. Det som skiljer ett paradigm från ett perspektiv är dess socialpsykologiska dimension: ett paradigm är antaganden och övertygelser som delas av de flesta i ett forskarsamhälle.\n\nExempel: En behavioristisk forskare på 1950-talet visste exakt vad som skulle studeras (beteende), hur det skulle förklaras (betingning) och hur det skulle undersökas (experiment med kontrollerade variabler, ofta på råttor). Det är just den sortens gemensamma ram som är ett paradigm."
+    },
+    {
+      "id": "k3-18",
+      "q": "Varför är det enligt Richards ännu svårare för psykologer än för andra forskare att vara objektiva, med tanke på vetenskapens sociala natur?",
+      "options": [
+        "Eftersom psykologer har sämre utbildning i statistik",
+        "Eftersom psykologin saknar experimentella metoder",
+        "Eftersom psykologer är en del av sitt eget studieobjekt: att forska i psykologi är mänsklig aktivitet som studerar mänsklig aktivitet",
+        "Eftersom psykologer bara studerar djur och inte kan dra slutsatser om människor"
+      ],
+      "answer": 2,
+      "explanation": "Andra vetenskaper har ett yttre studieobjekt som stenar eller DNA. När psykologer studerar tänkande använder de själva samma tänkande.",
+      "details": "Att forska är en del av mänskligt beteende. När psykologer studerar vad människor gör ägnar de sig åt samma beteenden som de försöker förstå, som att tänka, uppfatta, lösa problem och förklara. Psykologer är alltså en del av sitt eget studieobjekt.\n\nRichards (1996) skriver att det i andra vetenskaper alltid finns ett yttre studieobjekt, stenar, elektroner, DNA, kemikalier, som i stort sett inte förändras. Så är det inte för psykologin: att forska i psykologi är den mänskliga aktiviteten att studera mänsklig aktivitet. Och de nya teorier och föreställningar psykologin producerar om sig själv blir också en del av vår psykologi.\n\nEtt annat skäl till att fullständig objektivitet kan vara omöjlig är vetenskapens sociala natur. Rose (1997): hur forskare uppfattar världen formas av ämnets historia, samhällets förväntningar och hur forskningen finansieras.\n\nExempel: När psykologer började tala om \"stress\" och \"utbrändhet\" tog allmänheten över begreppen. I dag beskriver många sig själva som stressade och förändrar sitt beteende utifrån det, så forskningen har förändrat själva fenomenet den studerar. En sten påverkas inte av vad geologerna skriver om den."
+    },
+    {
+      "id": "k3-19",
+      "q": "Vad visar Plancks påstående att en ny vetenskaplig teori segrar \"för att motståndarna till slut dör\" om vetenskapen?",
+      "options": [
+        "Att vetenskapen är helt rationell och bara styrs av belägg",
+        "Att vetenskapen är en social verksamhet där \"sanningen\" också beror på enighet och acceptans inom forskarsamhället",
+        "Att äldre forskare alltid har fel",
+        "Att teorier aldrig förändras"
+      ],
+      "answer": 1,
+      "explanation": "Enligt Kuhn har \"sanning\" mycket att göra med hur populär och accepterad en ram är i forskarsamhället. Paradigmskiften visar att sanningen kan ändras.",
+      "details": "Enligt Richardson (1991) är vetenskapen, oavsett dess logiska sidor, en mycket social verksamhet. Forskning måste beskrivas så att andra kan upprepa den. Därför standardiseras procedurer, instrument och mått, så att forskare var som helst i världen kan kontrollera resultaten, och det kräver universellt överenskomna konventioner.\n\nKuhns paradigmbegrepp betonar också enighet (konsensus) bland forskarna. \"Sanning\" handlar då mer om hur populär och accepterad en ram är i forskarsamhället än om dess \"sanningsvärde\". Att revolutioner sker visar att \"sanningen\" kan ändras. Planck, som var med och formade den einsteinska revolutionen, skrev att en ny teori inte segrar genom att övertyga motståndarna, utan för att de till slut dör och en ny generation växer upp med den.\n\nMen en teoris popularitet måste åtminstone delvis bero på hur väl den förklarar och förutsäger fenomenen. Både sociala och rent vetenskapliga kriterier spelar alltså roll. Kuhns idéer gav upphov till vetenskapssociologin, och sedan omkring 2003 finns också vetenskapspsykologin (Feist, 2013).\n\nExempel: När handtvätt för läkare föreslogs på 1840-talet för att minska barnsängsfeber avfärdades idén av många läkare, trots goda belägg. Den blev allmänt accepterad först decennier senare, när en ny generation läkare hade vuxit upp med bakterieteorin."
+    },
+    {
+      "id": "k3-20",
+      "q": "Vad visade Rosenthals studier av råttor som sades vara \"labyrintsmarta\" respektive \"labyrintdumma\" om försöksledareffekter?",
+      "options": [
+        "Att försöksledarna medvetet förfalskade sina data",
+        "Att vissa råttor faktiskt var genetiskt smartare",
+        "Att försöksledarnas förväntningar på något sätt förändrade situationen så att de \"smarta\" råttorna faktiskt lärde sig snabbare",
+        "Att råttor inte påverkas av försöksledaren"
+      ],
+      "answer": 2,
+      "explanation": "Råttorna var slumpmässigt fördelade från samma population. Ändå lärde sig de \"smarta\" råttorna snabbare, eftersom försöksledarnas förväntningar påverkade situationen.",
+      "details": "Att se experiment som objektiva bygger på två antaganden: att forskaren bara påverkar resultatet genom sina val av hypotes, design och så vidare, och att deltagarnas prestation bara påverkas av de variabler forskaren manipulerar. Kapitlet ifrågasätter båda.\n\nEnligt Rosenthal (1966) hänger det ihop hur en försöksledare är med vad hen gör och med hur deltagarna uppfattar och reagerar på hen. Det kallas försöksledareffekt (experimenter bias). Box 3.5:\n• Försöksledareffekter har visats i experiment om reaktionstid, djurinlärning, personlighetsbedömning, personuppfattning och förmåga (Valentine, 1992).\n• Om en grupp försöksledare har en hypotes och en annan grupp den motsatta får båda grupperna resultat som stöder sin hypotes. Det beror inte på att data hanteras fel, utan på att förväntningarna skapar en förändrad miljö där deltagarna faktiskt beter sig annorlunda.\n• När försöksledare fick höra att deras råttor avlats fram för att vara labyrintsmarta fick de bättre inlärning än de som trodde att råttorna var labyrintdumma (Rosenthal och Fode, 1963). I själva verket kom alla råttor från samma population och var slumpmässigt fördelade.\n\nExempel: En försöksledare som tror att hens råttor är smarta kanske hanterar dem varsammare, pratar lugnare och är mer tålmodig. Råttorna blir då mindre stressade och lär sig faktiskt snabbare, utan att någon har fuskat."
+    },
+    {
+      "id": "k3-21",
+      "q": "Vad är en självuppfyllande profetia, med Rosenthal och Jacobsons (1968) skolstudie som exempel?",
+      "options": [
+        "Att elever som tror att de är smarta presterar sämre",
+        "Att lärarnas förväntningar på att vissa slumpvis utvalda elever skulle utvecklas ledde till att de eleverna faktiskt ökade mer i IQ",
+        "Att elever som får höga betyg i början alltid behåller dem",
+        "Att IQ-test förutsäger elevers framtida prestationer exakt"
+      ],
+      "answer": 1,
+      "explanation": "Lärarna fick höra att vissa elever var \"lovande\". Eleverna var slumpvis utvalda, men lärarnas förväntningar gjorde att just de ökade mer i uppmätt IQ.",
+      "details": "I en naturlig klassrumssituation fick lärare höra att vissa barn skulle visa akademiskt \"löfte\" under nästa läsår. Dessa barn visade sedan signifikant större ökning i uppmätt intelligens (IQ) än de barn för vilka inga sådana förutsägelser gjorts, även om även den gruppen förbättrades betydligt. I själva verket var barnen slumpmässigt fördelade mellan grupperna.\n\nLärarnas förväntningar orsakade alltså de förutsagda förbättringarna. Det kallas en självuppfyllande profetia (self-fulfilling prophecy): en förväntning som i sig gör att den slår in. Studien visar att försöksledareffekter inte bara förekommer i laboratoriet utan också i vardagen.\n\nExempel: En lärare som tror att en elev är begåvad ger kanske eleven mer tid att svara, fler uppmuntrande blickar och svårare uppgifter. Eleven lär sig då faktiskt mer, och lärarens förväntning \"bekräftas\", trots att den från början saknade grund."
+    },
+    {
+      "id": "k3-22",
+      "q": "Vad menar Orne (1962) med experimentets krav- eller ledtrådsegenskaper (demand characteristics)?",
+      "options": [
+        "De krav som etikprövningen ställer på ett experiment",
+        "Summan av de ledtrådar som avslöjar hypotesen för deltagarna och påverkar hur de beter sig",
+        "Försöksledarens krav på att deltagarna ska vara psykologistudenter",
+        "De statistiska krav som ett experiment måste uppfylla"
+      ],
+      "answer": 1,
+      "explanation": "Deltagare försöker lista ut experimentets syfte och anpassar sitt beteende. Ledtrådarna som förmedlar hypotesen kallas demand characteristics.",
+      "details": "I stället för att se deltagaren som en passiv \"försöksperson\" som saker görs med betonar Orne (1962) vad deltagaren själv gör. Deltagarnas prestation kan ses som en sorts problemlösning: de försöker lista ut experimentets verkliga syfte och svarar sedan på ett sätt som stöder hypotesen (eller motarbetar den, om de är ovilliga deltagare). Deltagare är alltså också psykologer.\n\nLedtrådarna som förmedlar hypotesen till deltagarna påverkar därför deras beteende starkt. Summan av dessa ledtrådar kallas experimentets demand characteristics. Enligt Orne omfattar de ryktena och skvallret på campus om forskningen, informationen i början av experimentet, försöksledaren som person, laboratoriets miljö och all uttalad och outtalad kommunikation under experimentet.\n\nTendensen att leta efter ledtrådarna hänger ihop med tendensen att spela rollen som en \"bra\" (eller \"dålig\") deltagare.\n\nExempel: Deltagare får dricka ett \"energigivande\" läskeblask och sedan göra ett uthållighetstest. De gissar att forskaren vill visa att drycken fungerar, och anstränger sig därför lite extra. Resultatet beror då på deltagarnas gissning, inte på drycken."
+    },
+    {
+      "id": "k3-23",
+      "q": "Ornes exempel om armhävningar visar hur experiment fungerar som sociala situationer. Vad är poängen?",
+      "options": [
+        "Att människor ofta vägrar att delta i experiment",
+        "Att människor gör nästan vad som helst för en försöksledare, eftersom de inte vill \"förstöra experimentet\"",
+        "Att fysiska uppgifter är olämpliga i psykologiska experiment",
+        "Att människor bara samarbetar om de får betalt"
+      ],
+      "answer": 1,
+      "explanation": "Ber en vän dig göra fem armhävningar frågar du \"varför?\". Ber en försöksledare dig frågar du \"var?\". Människor vill behaga försöksledaren.",
+      "details": "Key Study 3.1 (Orne, 1962):\n• Om människor ombeds göra fem armhävningar som en tjänst frågar de \"Varför?\", men om en försöksledare ber dem frågar de \"Var?\".\n• I ett experiment fick deltagare addera sidor med slumpmässiga siffror och sedan riva sönder dem i minst 32 bitar. Efter fem och en halv timme höll de fortfarande på, och försöksledaren fick be dem sluta.\n\nDet visar människors starka vilja att behaga försöksledaren och inte förstöra experimentet. Därför ser Orne experimentet som en social situation där deltagare och försöksledare spelar olika men kompletterande roller, och var och en måste veta ungefär vad den andre förväntar sig.\n\nDessa förväntningar är en del av kulturellt delade föreställningar om vad vetenskap och psykologi innebär, och utan dem skulle experimentet inte kunna \"hända\" (Moghaddam m.fl., 1993). Inte bara experimentet utan vetenskapen själv är alltså kulturberoende, ytterligare ett skäl till att den inte kan göra anspråk på fullständig objektivitet.\n\nExempel: I en studie om smaktest äter deltagare tre torra kex utan att klaga, för att \"det är ju forskning\". Hemma hade de slängt kexen. Beteendet i labbet säger då mer om rollen som deltagare än om vad de tycker om kexen."
+    },
+    {
+      "id": "k3-24",
+      "q": "Vad är problemet med representativitet i den traditionella experimentella psykologin?",
+      "options": [
+        "Att forskarna använder för stora urval",
+        "Att resultat från små urval av främst västerländska psykologistudenter generaliseras till \"människor i allmänhet\", med etnocentrisk och androcentrisk slagsida",
+        "Att forskarna bara studerar äldre personer",
+        "Att urvalen alltid består av lika många män och kvinnor"
+      ],
+      "answer": 1,
+      "explanation": "Det nomotetiska synsättet generaliserar från begränsade urval. Den typiska deltagaren är en västerländsk psykologistudent, men resultaten tillämpas på alla människor.",
+      "details": "Den traditionella experimentella psykologin har ett nomotetiskt synsätt: man generaliserar från begränsade urval av deltagare till \"människor i allmänhet\" för att hitta allmänna lagar för beteende.\n\nI amerikansk psykologi är den typiska deltagaren en psykologistudent som måste delta i ett visst antal studier för att få kurspoäng. Det har knappt förändrats sedan Aschs konformitetsexperiment på 1950-talet.\n\nBrittisk och amerikansk psykologi har underförstått likställt \"människa\" med \"medlem av västerländsk kultur\". Trots att de flesta deltagare kommer från västerländska samhällen har resultaten tillämpats på alla människor, som om kultur inte spelade någon roll. Sinha (1997) kallar det \"kulturbundet och kulturblint\". Denna eurocentriska slagsida (en form av etnocentrism) matchas av en androcentrisk slagsida (en form av sexism), där mäns beteenden och upplevelser blir normen som kvinnor bedöms mot. Så länge slagsidan är omedveten, och förstärks av psykologins anspråk på objektivitet, uppfattas resultaten som en objektiv beskrivning av hur människor är.\n\nExempel: En studie med 40 amerikanska psykologistudenter visar att människor föredrar att fatta beslut ensamma framför i grupp. Om resultatet presenteras som allmänmänskligt bortser man från att många kulturer värderar gemensamma beslut högre än individuella."
+    },
+    {
+      "id": "k3-25",
+      "q": "Varför kritiseras laboratorieexperiment för att vara konstlade (artificiella)?",
+      "options": [
+        "Eftersom de alltid genomförs med datorer",
+        "Eftersom situationen nästan helt styrs av försöksledaren och deltagarna behandlas som \"objekt\", så beteendet kanske inte motsvarar beteendet utanför labbet",
+        "Eftersom de inte kan upprepas av andra forskare",
+        "Eftersom de alltid använder djur i stället för människor"
+      ],
+      "answer": 1,
+      "explanation": "Experimentet struktureras helt av försöksledaren. Vi kan inte vara säkra på att människor beter sig likadant utanför labbet.",
+      "details": "Kritiken mot traditionella empiriska metoder, särskilt laboratorieexperimentet, gäller deras konstgjordhet, inklusive de ofta ovanliga eller bisarra uppgifter människor får göra i vetenskapens namn. Vi kan inte vara säkra på att beteendet i laboratoriet visar hur människor beter sig utanför det (Heather, 1976).\n\nDet som gör experimentet så onaturligt är att det nästan helt struktureras av en av \"deltagarna\": försöksledaren. Det handlar om maktskillnader mellan försöksledare och försökspersoner, vilket är lika mycket en etisk som en praktisk fråga.\n\nTraditionellt har deltagare kallats \"subjects\" (försökspersoner), vilket antyder något mindre än en person, ett avhumaniserat och avpersonifierat \"objekt\". Enligt Heather är steget kort från att reducera människan till ett objekt till att se människor som maskiner, en mekanistisk människosyn.\n\nFör att kunna kontrollera variablerna måste psykologerna föra in beteendet i en särskilt skapad miljö, laboratoriet. Men då blir även beteendet konstlat, och det är inte längre det beteende man ville förstå.\n\nExempel: För att studera flirtande får deltagare i ett labb titta på foton på främlingar och betygsätta hur gärna de skulle vilja träffa dem. I verkligheten flirtar man med levande människor, i ett sammanhang, och med risk för att bli avvisad, vilket saknas helt i labbet."
+    },
+    {
+      "id": "k3-26",
+      "q": "Vilket dilemma finns mellan inre och yttre validitet i experiment?",
+      "options": [
+        "Ju större kontroll över experimentsituationen (hög inre validitet), desto mer skiljer den sig från verkligheten (lägre yttre validitet)",
+        "Ju fler deltagare, desto lägre blir den inre validiteten",
+        "Inre och yttre validitet ökar alltid tillsammans",
+        "Yttre validitet handlar bara om mätinstrumentens noggrannhet"
+      ],
+      "answer": 0,
+      "explanation": "Full kontroll skulle ge hög inre validitet, men ju mer kontrollerad situationen är, desto mer konstlad blir den och desto svårare blir det att generalisera.",
+      "details": "Begrepp:\n• Oberoende variabel (OV): det forskaren manipulerar.\n• Beroende variabel (BV): det som mäts.\n• Störande variabler (extraneous variables): andra variabler än OV som kan påverka BV.\n• Inre validitet: att det verkligen är OV som orsakar förändringen i BV.\n• Yttre (ekologisk) validitet: att resultaten kan generaliseras till vardagliga situationer.\n\nBox 3.6 visar svårigheterna med experimentell kontroll:\n• Situationsvariabler är relativt lätta att kontrollera, men deltagarvariabler som ålder, kön och kultur är svårare, och det är inte alltid uppenbart vilka variabler som är relevanta. Det beror ytterst på försöksledarens omdöme och intuition (Deese, 1972), så kontroll och objektivitet blir en gradfråga.\n• Människors variation gör dem mycket svårare att studera än till exempel kemikalier.\n• Man kan inte anta att OV är identisk för alla deltagare. Att försöka definiera OV och BV så kan ses som reduktionism.\n• Även om full kontroll vore möjlig kvarstår dilemmat: ju större kontroll, desto mer konstlad blir situationen och desto lägre blir den yttre validiteten.\n\nExempel: En forskare vill studera hur trötthet påverkar bilkörning. I en körsimulator kan alla andra faktorer kontrolleras, som väder, trafik och vägtyp (hög inre validitet). Men att köra i en simulator är inte samma sak som att köra hem på natten i verkligheten (lägre yttre validitet)."
+    }
+  ]
+}

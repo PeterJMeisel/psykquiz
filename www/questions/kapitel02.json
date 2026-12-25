@@ -60,13 +60,13 @@
       "q": "Det biologiska perspektivet kallas reduktionistiskt. Vad innebär det?",
       "options": [
         "Att beteende förklaras utifrån fysiologiska strukturer och processer, som i sin tur förklaras med ännu mindre delar",
-        "Att perspektivet minskar antalet antaganden till ett minimum, enligt sparsamhetsprincipen",
+        "Att perspektivet väljer den förklaring som kräver minst antaganden (Ockhams rakkniv)",
         "Att perspektivet bara studerar en liten del av befolkningen",
         "Att beteende förklaras som en produkt av kultur och historia"
       ],
       "answer": 0,
       "explanation": "Reduktionism innebär att psykologi förklaras med biologi, som i sin tur kan förklaras med kemi och fysik.",
-      "details": "Det biologiska perspektivet försöker förklara psykologiska processer och beteende hos människor och djur utifrån fysiska och fysiologiska strukturer, som samspelet mellan nervceller och hormoner. Dessa förklaras i sin tur med ännu mindre processer, som signalöverföringen i synapserna. Ytterst hävdar reduktionismen att all psykologi kan förklaras med biologi, som kan förstås med kemi och fysik.\n\nKritik: vissa psykologer menar att man då tappar helheten, personens upplevelser och samspelet med andra.\n\nFörsvar: reduktionism har varit framgångsrik i forskning. Den största insikten om Parkinsons sjukdom kom från att reducera den till biologisk nivå, där man vet att sjukdomen beror på att vissa nervceller i ett visst hjärnområde slutar fungera och dör. Men den nedstämdhet som ofta följer med sjukdomen är svårare att förklara så, vilket leder till den filosofiska frågan om förhållandet mellan hjärna och medvetande (kropp–själ-problemet).\n\nSparsamhetsprincipen (Occams rakkniv) hör till behaviorismen, och kultur och historia är socialkonstruktionismens förklaringar.\n\nExempel: Att förklara depression enbart som brist på signalsubstansen serotonin är reduktionistiskt. Det bortser från att förlust av ett jobb, ensamhet eller sättet personen tolkar sin situation på också spelar roll."
+      "details": "Det biologiska perspektivet försöker förklara psykologiska processer och beteende hos människor och djur utifrån fysiska och fysiologiska strukturer, som samspelet mellan nervceller och hormoner. Dessa förklaras i sin tur med ännu mindre processer, som signalöverföringen i synapserna. Ytterst hävdar reduktionismen att all psykologi kan förklaras med biologi, som kan förstås med kemi och fysik.\n\nKritik: vissa psykologer menar att man då tappar helheten, personens upplevelser och samspelet med andra.\n\nFörsvar: reduktionism har varit framgångsrik i forskning. Den största insikten om Parkinsons sjukdom kom från att reducera den till biologisk nivå, där man vet att sjukdomen beror på att vissa nervceller i ett visst hjärnområde slutar fungera och dör. Men den nedstämdhet som ofta följer med sjukdomen är svårare att förklara så, vilket leder till den filosofiska frågan om förhållandet mellan hjärna och medvetande (kropp–själ-problemet).\n\nOckhams rakkniv (att välja förklaringen med minst antaganden) hör till behaviorismen, och kultur och historia är socialkonstruktionismens förklaringar.\n\nExempel: Att förklara depression enbart som brist på signalsubstansen serotonin är reduktionistiskt. Det bortser från att förlust av ett jobb, ensamhet eller sättet personen tolkar sin situation på också spelar roll."
     },
     {
       "id": "k2-06",
@@ -96,16 +96,16 @@
     },
     {
       "id": "k2-08",
-      "q": "Vilken princip används inom behaviorismen för att hävda att en förklaring med färre antaganden är bättre?",
+      "q": "Vilken princip använder behaviorismen för att hävda att den förklaring som kräver minst antaganden är den mest rimliga?",
       "options": [
-        "Sparsamhetsprincipen (Occams rakkniv)",
+        "Ockhams rakkniv (law of parsimony)",
         "Operationalisering",
         "Fenomenologi",
         "Determinism"
       ],
       "answer": 0,
-      "explanation": "Enligt sparsamhetsprincipen är en teori bättre ju färre antaganden den gör. Watson menade att introspektionen använde för många vaga begrepp.",
-      "details": "Box 2.2 sammanfattar behaviorismens grundantaganden:\n• Miljön är avgörande för beteende, nästan helt utan hänsyn till medfödda faktorer. Fokus ligger alltså på inlärning, främst klassisk och operant betingning.\n• Både klassisk och operant betingning är associativ inlärning.\n• Sparsamhetsprincipen (law of parsimony, Occams rakkniv): ju färre antaganden en teori gör, desto bättre. Watson ansåg att introspektionismen använde för många vaga begrepp som var svåra eller omöjliga att definiera och mäta.\n• Operationella definitioner: begrepp definieras i termer av observerbara, mätbara händelser.\n• Målet för en vetenskap om beteende är att förutsäga och kontrollera beteende.\n\nOperationalisering är också en behavioristisk princip, men den handlar om hur begrepp definieras, inte om antalet antaganden. Fenomenologi hör till det humanistiska perspektivet.\n\nExempel: En hund springer till dörren när husse kommer hem. En sparsam förklaring är att hunden har lärt sig att ljudet av nycklar följs av mat och uppmärksamhet. En mindre sparsam förklaring är att hunden \"saknat husse och längtat\", vilket kräver antaganden om inre tillstånd som inte går att observera."
+      "explanation": "Ockhams rakkniv säger att av flera förklaringar är den med minst antaganden att föredra. Watson menade att introspektionen använde för många vaga begrepp.",
+      "details": "Box 2.2 sammanfattar behaviorismens grundantaganden:\n• Miljön är avgörande för beteende, nästan helt utan hänsyn till medfödda faktorer. Fokus ligger alltså på inlärning, främst klassisk och operant betingning.\n• Både klassisk och operant betingning är associativ inlärning.\n• Ockhams rakkniv (på engelska law of parsimony, ibland översatt till sparsamhetsprincipen): av flera förklaringar som förklarar lika mycket är den med minst antaganden att föredra. Principen har fått namn efter den medeltida filosofen William av Ockham, och \"rakkniven\" syftar på att man skär bort onödiga antaganden. Watson ansåg att introspektionismen använde för många vaga begrepp som var svåra eller omöjliga att definiera och mäta.\n• Operationella definitioner: begrepp definieras i termer av observerbara, mätbara händelser.\n• Målet för en vetenskap om beteende är att förutsäga och kontrollera beteende.\n\nOperationalisering är också en behavioristisk princip, men den handlar om hur begrepp definieras, inte om antalet antaganden. Fenomenologi hör till det humanistiska perspektivet.\n\nExempel: En hund springer till dörren när husse kommer hem. Förklaringen med minst antaganden är att hunden har lärt sig att ljudet av nycklar följs av mat och uppmärksamhet. En förklaring med fler antaganden är att hunden \"saknat husse och längtat\", vilket kräver antaganden om inre tillstånd som inte går att observera."
     },
     {
       "id": "k2-09",
@@ -176,14 +176,14 @@
       "id": "k2-14",
       "q": "Vad menas med att Freuds teori har stor hermeneutisk styrka?",
       "options": [
-        "Att den ger metoder och begrepp för att tolka och \"packa upp\" underliggande meningar i beteende och upplevelser",
+        "Att den ger metoder och begrepp för att tolka och förstå underliggande meningar i beteende och upplevelser",
         "Att den har bekräftats i ett stort antal kontrollerade experiment",
         "Att den går att mäta med stor precision med psykometriska test",
         "Att den förklarar beteende med så få antaganden som möjligt"
       ],
       "answer": 0,
       "explanation": "Hermeneutik handlar om tolkning. Freud ger verktyg för att förstå meningen i beteende, även om meningarna inte kan mätas exakt.",
-      "details": "Freuds teori ger metoder och begrepp som gör det möjligt att tolka och \"packa upp\" underliggande meningar, både medvetna och omedvetna. Det kallas hermeneutisk styrka. Kritiken från Popper och Eysenck visar att dessa meningar inte kan mätas exakt, men Freud erbjuder ett sätt att förstå som, även om det är svårare att pröva, kanske fångar mänsklig erfarenhet och handling bättre (Stevens, 1995).\n\nKapitlet betonar också Freuds stora inflytande: begrepp som bortträngning och omedvetet har blivit en del av psykologins vardagsspråk, och hans teorier finns inom motivation, sömn och drömmar, glömska, anknytning, moral- och könsutveckling, aggression och psykisk ohälsa. Kline (1998) sammanfattar: efter 100 år kan Freuds teori varken accepteras okritiskt eller förkastas helt.\n\nExempel: En person drömmer upprepade gånger att hen missar ett tåg. En psykodynamisk tolkning kan vara att drömmen uttrycker en rädsla för att missa chanser i livet. Tolkningen kan inte mätas, men den kan hjälpa personen att förstå något om sig själv."
+      "details": "Freuds teori ger metoder och begrepp som gör det möjligt att tolka och förstå underliggande meningar, både medvetna och omedvetna. Det kallas hermeneutisk styrka. Kritiken från Popper och Eysenck visar att dessa meningar inte kan mätas exakt, men Freud erbjuder ett sätt att förstå som, även om det är svårare att pröva, kanske fångar mänsklig erfarenhet och handling bättre (Stevens, 1995).\n\nKapitlet betonar också Freuds stora inflytande: begrepp som bortträngning och omedvetet har blivit en del av psykologins vardagsspråk, och hans teorier finns inom motivation, sömn och drömmar, glömska, anknytning, moral- och könsutveckling, aggression och psykisk ohälsa. Kline (1998) sammanfattar: efter 100 år kan Freuds teori varken accepteras okritiskt eller förkastas helt.\n\nExempel: En person drömmer upprepade gånger att hen missar ett tåg. En psykodynamisk tolkning kan vara att drömmen uttrycker en rädsla för att missa chanser i livet. Tolkningen kan inte mätas, men den kan hjälpa personen att förstå något om sig själv."
     },
     {
       "id": "k2-15",
@@ -372,13 +372,13 @@
       "q": "Vad skiljer evolutionspsykologin från sociobiologin som den växte fram ur?",
       "options": [
         "Evolutionspsykologin förnekar att gener påverkar beteende",
-        "Evolutionspsykologin förklarar beteende utifrån beräkningar i sinnet och omfattar därför även kognitiva fenomen som minne, resonerande och perception",
+        "Evolutionspsykologin förklarar beteende utifrån de psykologiska mekanismer i sinnet som ligger bakom det, och studerar därför även minne, resonerande och perception",
         "Evolutionspsykologin studerar bara djur, medan sociobiologin studerar människor",
         "Evolutionspsykologin bygger på operant betingning i stället för naturligt urval"
       ],
       "answer": 1,
       "explanation": "Sociobiologin fokuserade på gener och beteende. Evolutionspsykologin satte sinnet i centrum och tog därmed plats mitt i psykologin.",
-      "details": "Sociobiologin, \"det systematiska studiet av den biologiska grunden för allt socialt beteende\" (Wilson, 1975), växte fram ur evolutionsbiologin på 1960-talet. Den förklarade allt socialt beteende hos djur och människor med evolution och betonade evolutionära ursprung, ofta med en underförstådd stel genetisk styrning.\n\nEvolutionspsykologin (Buss, 1995), ibland kallad neo- eller moderndarwinism, är en vidareutveckling. Skillnaden är att evolutionspsykologer försöker förklara mänskligt beteende utifrån de underliggande beräkningarna i sinnet. Utöver sociobiologins ämnen, som partnerval och konflikter mellan föräldrar och barn, studerar evolutionspsykologin därför också fenomen från kognitiv psykologi, som minne, resonerande och perception. Det placerade den mitt i psykologin (Workman och Reader, 2008).\n\nEvolutionspsykologer menar att sociobiologin ofta förbisåg sinnets roll som mellanled mellan gener och beteende.\n\nExempel: En sociobiolog kan konstatera att människor oftare hjälper släktingar än främlingar, eftersom släktingar delar ens gener. En evolutionspsykolog frågar dessutom vilken mental mekanism som gör att vi känner igen släktingar och känner mer omsorg om dem."
+      "details": "Sociobiologin, \"det systematiska studiet av den biologiska grunden för allt socialt beteende\" (Wilson, 1975), växte fram ur evolutionsbiologin på 1960-talet. Den förklarade allt socialt beteende hos djur och människor med evolution och betonade evolutionära ursprung, ofta med en underförstådd stel genetisk styrning.\n\nEvolutionspsykologin (Buss, 1995), ibland kallad neo- eller moderndarwinism, är en vidareutveckling. Skillnaden är att evolutionspsykologer försöker förklara mänskligt beteende utifrån de psykologiska mekanismer i sinnet som bearbetar information och styr beteendet (boken säger \"underlying computations\", alltså den informationsbearbetning som sker i sinnet). Utöver sociobiologins ämnen, som partnerval och konflikter mellan föräldrar och barn, studerar evolutionspsykologin därför också fenomen från kognitiv psykologi, som minne, resonerande och perception. Det placerade den mitt i psykologin (Workman och Reader, 2008).\n\nEvolutionspsykologer menar att sociobiologin ofta förbisåg sinnets roll som mellanled mellan gener och beteende.\n\nExempel: En sociobiolog kan konstatera att människor oftare hjälper släktingar än främlingar, eftersom släktingar delar ens gener. En evolutionspsykolog frågar dessutom vilken mental mekanism som gör att vi känner igen släktingar och känner mer omsorg om dem."
     },
     {
       "id": "k2-30",
