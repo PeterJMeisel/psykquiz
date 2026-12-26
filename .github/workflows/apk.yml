@@ -58,7 +58,7 @@ jobs:
             printf '%s' "$NYCKEL" | base64 -d > "$RUNNER_TEMP/nyckel.pk8"
             echo "fast=ja" >> "$GITHUB_OUTPUT"
           else
-            openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -outform DER -out "$RUNNER_TEMP/nyckel.pk8"
+            openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 | openssl pkcs8 -topk8 -nocrypt -outform DER -out "$RUNNER_TEMP/nyckel.pk8"
             echo "::warning::PLUGGVAN_SIGNERINGSNYCKEL saknas. APK:n får en tillfällig nyckel och publiceras inte."
           fi
           pip install --quiet --target "$RUNNER_TEMP/py" cryptography==45.0.7
