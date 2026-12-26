@@ -1,14 +1,14 @@
 // ---------------------------------------------------------------------------
 // AI i Pluggvän: rättning av seminariesvar, "Fråga AI" under Mer info och tal till text.
-// Sidan är publik och innehåller därför inga nycklar. Allt går via Kalipras server
-// (/api/psykquiz/), som kräver en AI-kod. Koden skrivs in en gång och sparas bara i
-// telefonen (saved.aiKod). Skriv aldrig in koden i det här repot.
-// Taltolkningen är samma lösning som i Kalipra: 16 kHz-ljud över en WebSocket, och ljud
-// skickas bara när man pratar.
+// Sidan kan läsas av alla som har adressen och innehåller därför inga nycklar. Allt går via
+// Pluggväns egen server (server/), som kräver en AI-kod. Koden skrivs in en gång och sparas
+// bara i telefonen (saved.aiKod). Skriv aldrig in koden i det här repot.
+// Taltolkningen: 16 kHz-ljud över en WebSocket, och ljud skickas bara när man pratar.
 // Filen använder saved, persist och esc från index.html.
 // ---------------------------------------------------------------------------
 const AI = (() => {
-  const BASE = 'https://kalipra.se/api/psykquiz/';
+  // Den gamla adressen på GitHub Pages har ingen egen server och använder Kalipras tills flytten är klar.
+  const BASE = location.hostname.endsWith('.github.io') ? 'https://kalipra.se/api/psykquiz/' : new URL('/api/', location.href).href;
   let status = null;                       // { ok, tal, maxSeconds } när koden har godkänts
 
   const TEXT = {
@@ -143,7 +143,7 @@ const AI = (() => {
     }
 
     function live(stream) {
-      const ws = new WebSocket(BASE.replace('https:', 'wss:') + 'tal', ['psykquiz', 'kod.' + saved.aiKod]);
+      const ws = new WebSocket(BASE.replace(/^http/, 'ws') + 'tal', ['psykquiz', 'kod.' + saved.aiKod]);
       ws.binaryType = 'arraybuffer';
       const ctx = new AudioContext(); ctx.resume().catch(() => {});
       const source = ctx.createMediaStreamSource(stream), proc = ctx.createScriptProcessor(4096, 1, 1);

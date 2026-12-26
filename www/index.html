@@ -111,7 +111,7 @@
 <body>
 <main id="app"><p class="empty">Laddar…</p></main>
 
-<script src="ai.js?v=2"></script>
+<script src="ai.js?v=3"></script>
 <script>
 // ---------------------------------------------------------------------------
 // Pluggvän. Frågorna ligger i questions/ som JSON-filer.
@@ -353,8 +353,8 @@ let sem = null;                              // pågående omgång: { id: kapite
 const MARK = { ja: ['✓', 'Finns med'], delvis: ['~', 'Delvis'], nej: ['✕', 'Saknas eller fel'] };
 const num = n => String(n).replace('.', ',');
 const semPoints = r => r.punkter.reduce((s, p) => s + (p.status === 'ja' ? 1 : p.status === 'delvis' ? 0.5 : 0), 0);
-// Poäng 0–100: andelen av bedömningspunkterna som finns med, där "delvis" räknas som en halv.
-const semScore = r => Math.round(semPoints(r) / r.punkter.length * 100);
+// Poäng 0–100 sätts av AI:n. Äldre rättningar saknar poang och får andelen punkter som finns med, där "delvis" räknas som en halv.
+const semScore = r => r.poang ?? Math.round(semPoints(r) / r.punkter.length * 100);
 const semGrade = p => p > 90 ? 'Mycket väl godkänt' : p > 70 ? 'Väl godkänt' : p > 50 ? 'Godkänt' : 'Underkänt';
 const semBadge = p => `<p class="score">${p}<small> av 100</small></p><p class="grade ${p > 50 ? 'ok' : 'bad'}">${semGrade(p)}</p>`;
 const semSaved = q => saved.sem[q.id] ??= {};
@@ -428,7 +428,7 @@ function semResult(old = false) {
     ${old ? `<p class="hint">Rättat ${esc(s.at.slice(0, 10))}</p>` : ''}
     <p class="question">${esc(q.q)}</p>
     <div class="card"><div class="center">${semBadge(semScore(r))}
-      <p class="hint">${num(semPoints(r))} av ${r.punkter.length} punkter finns med. Delvis räknas som en halv.</p></div>
+      <p class="hint">${num(semPoints(r))} av ${r.punkter.length} punkter finns med. ${r.poang == null ? 'Delvis räknas som en halv.' : 'Poängen väger också in hur rätt och väl förklarat svaret är.'}</p></div>
       <div class="pre">${esc(r.omdome)}</div></div>
     <div class="card"><h2>Punkt för punkt</h2>${r.punkter.map((p, j) => `<div class="point">
       <span class="mark ${p.status}" aria-hidden="true">${MARK[p.status][0]}</span>
