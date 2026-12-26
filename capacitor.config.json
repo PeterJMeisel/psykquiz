@@ -3,7 +3,7 @@
   "appName": "Pluggvän",
   "webDir": "www",
   "server": {
-    "url": "https://pluggvan.josef-meisel.workers.dev/",
+    "url": "https://app.pluggvan.se/",
     "errorPath": "index.html"
   }
 }
