@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pluggvän – plugga psykologi i mobilen</title>
+<meta name="description" content="Quiz och seminariefrågor i psykologi, på svenska. Pluggvän tar upp det du har svårt för oftare. Ladda ner appen för Android.">
+<meta name="theme-color" content="#232a5c">
+<link rel="canonical" href="https://pluggvan.se/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://pluggvan.se/">
+<meta property="og:title" content="Pluggvän – plugga psykologi i mobilen">
+<meta property="og:description" content="Quiz och seminariefrågor i psykologi, på svenska.">
+<meta property="og:image" content="https://pluggvan.se/landning/delning.png">
+<link rel="icon" href="/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="/landning/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Appens färger: mörkblått, rosa och ljusblått. All text har minst 4,5:1 i kontrast. */
+  @font-face { font-family: Fredoka; src: url(/landning/fredoka.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
+  @font-face { font-family: Atkinson; src: url(/landning/atkinson.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+  :root { --navy: #232a5c; --deep: #1a2049; --pink: #ff8fa3; --blue: #5cc8ff; --mist: #e6f5ff; --white: #fff;
+    --soft: #cfd6f5; --ok: #1d6b2c; --ok-bg: #e4f7e8; --bad: #b3202b; --bad-bg: #ffeef0; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--navy); color: var(--navy); font: 1.125rem/1.55 Atkinson, system-ui, sans-serif; }
+  h1, h2, h3, .name, .button { font-family: Fredoka, system-ui, sans-serif; }
+  h1, h2 { text-wrap: balance; line-height: 1.08; letter-spacing: -0.01em; font-weight: 600; margin: 0; }
+  h2 { font-size: clamp(1.8rem, 1.3rem + 2vw, 2.7rem); }
+  p { margin: 0; text-wrap: pretty; }
+  a { color: inherit; text-underline-offset: 0.2em; }
+  .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+  :focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; border-radius: 6px; }
+  .dark :focus-visible { outline-color: var(--white); }
+  .dark .demo :focus-visible { outline-color: var(--navy); }
+  .dark { background: var(--navy); color: var(--white); }
+
+  .top { padding: 1.25rem 0; }
+  .name { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; font-size: 1.5rem; }
+  .name img { width: 2.6rem; height: auto; }
+
+  .hero { display: grid; gap: 5.5rem; padding: 1.5rem 0 4.5rem; }
+  h1 { font-size: clamp(2.5rem, 1.6rem + 3.9vw, 4.4rem); }
+  .lead { margin-top: 1.25rem; font-size: 1.25rem; max-width: 34ch; color: var(--soft); }
+  .get { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 2rem; }
+  .button { display: inline-flex; align-items: center; justify-content: center; gap: 0.7rem; min-height: 3.75rem; padding: 0.75rem 1.75rem;
+    border-radius: 1.1rem; background: var(--blue); color: var(--navy); font-size: 1.3rem; font-weight: 600; text-decoration: none;
+    box-shadow: 0 5px 0 #2f8fc4; transition: transform .12s, box-shadow .12s; }
+  .button:hover { background: #7fd5ff; }
+  .button:active { transform: translateY(4px); box-shadow: 0 1px 0 #2f8fc4; }
+  .button svg { width: 1.5rem; height: 1.5rem; flex: none; }
+  .facts { margin-top: 1.25rem; color: var(--soft); font-size: 1rem; }
+
+  /* Provfrågan: en riktig fråga ur appen, med hjärnan som kikar upp bakom kortet */
+  .demo { position: relative; align-self: center; width: 100%; max-width: 30rem; margin-inline: auto; }
+  .demo > img { position: absolute; width: 9rem; height: auto; left: 50%; top: -6rem; margin-left: -4.5rem; transition: transform .35s cubic-bezier(.3,1.6,.5,1); }
+  .demo.right > img { transform: translateY(-1rem) rotate(-6deg); }
+  .demo.wrong > img { transform: translateY(1.2rem) rotate(5deg); }
+  .paper { position: relative; background: var(--white); color: var(--navy); border-radius: 1.6rem; padding: 1.5rem; }
+  .paper .q { font-weight: 700; font-size: 1.2rem; line-height: 1.35; margin: 0 0 1rem; }
+  .opt { display: flex; gap: 0.8rem; align-items: flex-start; width: 100%; text-align: left; font: inherit; font-size: 1.05rem; line-height: 1.35; color: inherit;
+    background: var(--white); border: 2px solid #6c74a8; border-radius: 0.95rem; padding: 0.75rem 0.85rem; margin-bottom: 0.6rem; cursor: pointer; }
+  .opt:not(:disabled):hover { background: var(--mist); border-color: var(--navy); }
+  .opt b { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; font-size: 0.9rem; background: var(--mist); }
+  .opt:disabled { color: inherit; opacity: 1; cursor: default; }
+  .opt.ja { border-color: var(--ok); background: var(--ok-bg); } .opt.ja b { background: var(--ok); color: #fff; }
+  .opt.nej { border-color: var(--bad); background: var(--bad-bg); } .opt.nej b { background: var(--bad); color: #fff; }
+  .answer strong { font-family: Fredoka, system-ui, sans-serif; font-size: 1.25rem; }
+  .answer p { font-size: 1.05rem; margin-top: 0.15rem; }
+  .again { font: inherit; font-weight: 700; color: var(--navy); background: none; border: 0; padding: 0.75rem 0; min-height: 2.75rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+
+  .light { background: var(--mist); }
+  .levels { display: grid; gap: 2.5rem; padding: 4.5rem 0; }
+  .levels p { margin-top: 1rem; max-width: 46ch; }
+  figure { margin: 0; align-self: end; }
+  .bars { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.6rem; align-items: end; height: 15rem; border-bottom: 3px solid var(--navy); }
+  .bars i { display: block; background: var(--navy); border-radius: 0.6rem 0.6rem 0 0; min-height: 5px; }
+  .bars i:first-child { background: #d9466a; }
+  .ends { display: flex; justify-content: space-between; gap: 2rem; margin-top: 0.6rem; font-weight: 700; line-height: 1.3; }
+  .ends span:last-child { text-align: right; }
+
+  .white { background: var(--white); }
+  .kinds { display: grid; gap: 2.5rem; padding: 4.5rem 0; }
+  .kinds h3 { font-size: 1.5rem; font-weight: 600; margin: 0 0 0.4rem; }
+  .kinds p { max-width: 48ch; }
+  .code { grid-column: 1 / -1; background: #ffe3e8; border-radius: 1.4rem; padding: 1.5rem; }
+  .code p { max-width: 68ch; }
+
+  .install { display: grid; gap: 2.5rem; padding: 4.5rem 0; }
+  ol { list-style: none; counter-reset: steg; margin: 1.75rem 0 0; padding: 0; display: grid; gap: 1.4rem; }
+  li { counter-increment: steg; display: grid; grid-template-columns: 2.75rem 1fr; gap: 1rem; max-width: 60ch; }
+  li::before { content: counter(steg); width: 2.75rem; height: 2.75rem; border-radius: 50%; display: grid; place-items: center; background: var(--pink); color: var(--navy); font: 600 1.35rem Fredoka, system-ui, sans-serif; }
+  li strong { display: block; font-size: 1.2rem; }
+  li span { color: var(--soft); }
+  .qr { display: none; }
+  .other { margin-top: 2rem; max-width: 60ch; }
+  footer { background: var(--deep); color: var(--soft); padding: 2.5rem 0 3rem; font-size: 1rem; }
+  footer p { max-width: 75ch; } footer p + p { margin-top: 0.8rem; }
+
+  @media (min-width: 860px) {
+    .hero { grid-template-columns: 1.1fr 1fr; gap: 4rem; padding: 5rem 0 6rem; align-items: center; }
+    .levels, .kinds { grid-template-columns: 1fr 1fr; gap: 3rem 5rem; padding: 6rem 0; }
+    .kinds h2 { grid-column: 1 / -1; }
+    .install { grid-template-columns: 1fr auto; gap: 5rem; padding: 6rem 0; }
+    .qr { display: block; align-self: center; width: 14rem; text-align: center; }
+    .qr img { width: 100%; border-radius: 1.2rem; display: block; margin-bottom: 0.8rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="dark">
+  <div class="wrap top"><span class="name"><img src="/landning/hjarna.svg" alt="" width="92" height="80">Pluggvän</span></div>
+</header>
+<main>
+<section class="dark">
+  <div class="wrap hero">
+    <div>
+      <h1>Psykologi­plugget som minns vad du har svårt för</h1>
+      <p class="lead">Quiz och seminariefrågor på svenska, med en förklaring till varje svar.</p>
+      <div class="get">
+        <a class="button" href="/pluggvan.apk" download="Pluggvan.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+          Ladda ner för Android</a>
+        <a href="#installera">Så installerar du</a>
+      </div>
+      <p class="facts">Gratis, ungefär 4 MB. Kräver Android 6 eller senare.</p>
+    </div>
+    <div class="demo" id="demo">
+      <img src="/landning/hjarna.svg" alt="" width="92" height="80">
+      <div class="paper"><div id="card"><p class="q">Testa en fråga ur appen</p><p>Slå på JavaScript för att svara här, eller ladda ner appen.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap levels">
+    <div>
+      <h2>Det du kan kommer mer sällan</h2>
+      <p>Varje rätt svar flyttar upp frågan en nivå, och varje fel flyttar ner den två. För varje nivå halveras chansen att frågan dyker upp igen.</p>
+      <p>Du väljer själv hur många frågor du vill ha innan du börjar.</p>
+    </div>
+    <figure>
+      <div class="bars" role="img" aria-label="Stapeldiagram: chansen att en fråga dyker upp halveras för varje nivå, från nivå 0 till nivå 5."><i style="height:100%"></i><i style="height:50%"></i><i style="height:25%"></i><i style="height:12.5%"></i><i style="height:6.25%"></i><i style="height:3.125%"></i></div>
+      <figcaption class="ends"><span>Ny eller svår fråga<br>kommer ofta</span><span>Fråga som sitter<br>kommer sällan</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="white">
+  <div class="wrap kinds">
+    <h2>Två sätt att öva</h2>
+    <div><h3>Quizfrågor</h3><p>90 frågor med fyra svarsalternativ. Du får en kort förklaring direkt, och under Mer info finns en längre med exempel.</p></div>
+    <div><h3>Seminariefrågor</h3><p>24 öppna frågor där du svarar med egna ord, som på en tenta. AI:n rättar svaret, ger 0–100 poäng och säger vad du kan förbättra.</p></div>
+    <div class="code"><h3>AI-delarna kräver en kod</h3><p>För att få svar rättade, ställa egna frågor till AI:n och tala in svar behöver du en AI-kod från den som driver Pluggvän. Alla quizfrågor och förklaringar fungerar utan kod.</p></div>
+  </div>
+</section>
+
+<section class="dark" id="installera">
+  <div class="wrap install">
+    <div>
+      <h2>Så installerar du</h2>
+      <ol>
+        <li><div><strong>Ladda ner filen på telefonen</strong><span>Tryck på knappen här nedanför. Om webbläsaren varnar för filtypen väljer du att ladda ner ändå.</span></div></li>
+        <li><div><strong>Öppna filen och tillåt installationen</strong><span>Appen finns inte på Google Play, så Android ber dig tillåta appar från webbläsaren. Du kan stänga av tillåtelsen igen efteråt.</span></div></li>
+        <li><div><strong>Starta Pluggvän</strong><span>Nya frågor hämtas av sig själva när du har nät.</span></div></li>
+      </ol>
+      <div class="get"><a class="button" href="/pluggvan.apk" download="Pluggvan.apk">Ladda ner för Android</a></div>
+      <p class="other">Har du iPhone eller dator? <a href="https://app.pluggvan.se/">Använd Pluggvän i webbläsaren</a>.</p>
+    </div>
+    <div class="qr"><img src="/landning/qr.svg" alt="QR-kod till pluggvan.se" width="224" height="224"><p>Skanna med telefonen för att öppna sidan där.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Frågorna täcker kapitel 1–3 i Richard Gross, Psychology: The Science of Mind and Behaviour, 7:e upplagan. Pluggvän är fristående från författaren och förlaget.</p>
+    <p>Din statistik sparas bara i telefonen. Använder du AI-delarna skickas text till Anthropic och tal till Deepgram för att besvaras. Pluggväns egen server sparar varken frågor, svar eller ljud.</p>
+  </div>
+</footer>
+<script>
+// Tre riktiga frågor ur www/questions/. Första alternativet är rätt; ordningen blandas.
+const QS = [
+  { q: 'Vilket påstående beskriver bäst en hypotes?',
+    o: ['Ett prövbart påstående om sambandet mellan två eller fler variabler', 'En förklaring av hur fakta hänger ihop, som fungerar som en lins', 'En metafor som jämför något komplext med något enklare', 'Ett begrepp som härleds från observerbart beteende'],
+    e: 'En hypotes är ett prövbart påstående om sambandet mellan variabler, oftast härlett ur en modell eller teori.' },
+  { q: 'Varför är det särskilt värdefullt att jämföra enäggstvillingar som vuxit upp tillsammans med enäggstvillingar som vuxit upp åtskilda?',
+    o: ['Det gör det möjligt att skilja genetiska faktorer från miljöfaktorer', 'Det visar vilka hjärnområden som skiljer sig mellan tvillingar', 'Det bevisar att egenskapen är helt genetiskt bestämd', 'Det gör att man kan studera hur förstärkning påverkar syskon olika'],
+    e: 'Enäggstvillingar har samma gener. Om de liknar varandra även när de vuxit upp i olika miljöer talar det för genernas betydelse.' },
+  { q: 'Ordspråk som ”lika barn leka bäst” och ”motsatser dras till varandra” verkar säga emot varandra. Hur kan formell psykologi hjälpa?',
+    o: ['Genom att identifiera under vilka villkor respektive påstående gäller', 'Genom att visa att det ena ordspråket stöds av forskning och det andra är falskt', 'Genom att bevisa att folkvisdom inte innehåller ett uns av sanning', 'Genom att ersätta ordspråk med noggrant kontrollerade introspektiva rapporter'],
+    e: 'Det finns belägg för båda ordspråken. De verkar motsägelsefulla bara om man antar att bara det ena kan vara sant.' },
+];
+const demo = document.getElementById('demo'), card = document.getElementById('card');
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+let nr = 0;
+function show(focus) {
+  const f = QS[nr % QS.length];
+  const order = f.o.map((t, i) => [Math.random(), t, i === 0]).sort((a, b) => a[0] - b[0]);
+  demo.className = 'demo';
+  const q = el('p', 'q', f.q); q.tabIndex = -1;
+  const answer = el('div', 'answer'); answer.setAttribute('role', 'status');
+  const btns = order.map(([, t, right], i) => {
+    const b = el('button', 'opt'); b.type = 'button';
+    b.append(el('b', '', 'ABCD'[i]), el('span', '', t));
+    b.onclick = () => {
+      btns.forEach((x, j) => { x.disabled = true; if (order[j][2]) x.classList.add('ja'); });
+      if (!right) b.classList.add('nej');
+      demo.classList.add(right ? 'right' : 'wrong');
+      answer.append(el('strong', '', right ? 'Rätt!' : 'Inte riktigt'), el('p', '', f.e));
+      const next = el('button', 'again', 'Testa en fråga till'); next.type = 'button';
+      next.onclick = () => { nr++; show(true); };
+      answer.after(next);
+    };
+    return b;
+  });
+  card.replaceChildren(q, ...btns, answer);
+  if (focus) q.focus({ preventScroll: true });
+}
+show(false);
+</script>
+</body>
+</html>

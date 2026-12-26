@@ -1,4 +1,5 @@
-// Ingången för Cloudflare. Sidorna i www/ visas direkt; bara /api/ kommer hit (se wrangler.jsonc).
+// Ingången för Cloudflare. Filerna i www/ visas direkt; bara / och /api/ kommer hit (se wrangler.jsonc),
+// och adresser som saknar fil. pluggvan.se visar landningssidan (www/landning/), övriga adresser visar appen.
 import { DurableObject } from 'cloudflare:workers';
 import { handleApi } from './api.js';
 
@@ -32,10 +33,24 @@ export class Raknare extends DurableObject {
   }
 }
 
+const START = 'pluggvan.se';
+const TILL_START = ['www.pluggvan.se', 'pluggvan.com', 'www.pluggvan.com'];
+
+// Landningssidan ska kunna hittas i sökmotorer, till skillnad från appen (se www/_headers).
+async function landning(request, env) {
+  const svar = await env.ASSETS.fetch(new Request(new URL('/landning/', request.url), request));
+  const headers = new Headers(svar.headers);
+  headers.delete('X-Robots-Tag');
+  return new Response(svar.body, { status: svar.status, headers });
+}
+
 export default {
   fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (TILL_START.includes(url.hostname)) return Response.redirect(`https://${START}${url.pathname}${url.search}`, 301);
+    if (url.pathname === '/') return url.hostname === START ? landning(request, env) : env.ASSETS.fetch(request);
     // Okända adresser (t.ex. favicon.ico) hamnar också här och ska inte räknas som felaktiga AI-koder
-    if (!new URL(request.url).pathname.startsWith('/api/')) return new Response('Sidan finns inte', { status: 404 });
+    if (!url.pathname.startsWith('/api/')) return new Response('Sidan finns inte', { status: 404 });
     return handleApi(request, env, env.RAKNARE.get(env.RAKNARE.idFromName('alla')), p => ctx.waitUntil(p));
   },
 };
