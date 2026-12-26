@@ -1,0 +1,101 @@
+{
+ "title": "Teoretiska perspektiv inom psykologin",
+ "questions": [
+  {
+   "id": "s2-01",
+   "q": "Jämför metodologisk och radikal behaviorism. Hur ser de på tankar och känslor?",
+   "punkter": [
+    "Metodologisk behaviorism (Watson): psykologin ska bara studera det som kan observeras och mätas av flera",
+    "Inre tillstånd bortses från i den metodologiska behaviorismen eftersom de är privata och inte går att observera",
+    "Radikal behaviorism (Skinner): inre händelser förnekas inte, men de är inte orsaker och behövs inte för att förklara beteende",
+    "Gemensamt: miljön och inlärningen är avgörande, och målet är att förutsäga och kontrollera beteende"
+   ],
+   "modell": "Metodologisk behaviorism, som förknippas med Watson, säger att psykologin ska hålla sig till det som flera personer kan observera och mäta. Tankar och känslor är privata och lämnas därför utanför. Det är i första hand en regel om metod. Radikal behaviorism, som Skinner stod för, går längre i fråga om förklaringar. Inre händelser finns, men de orsakar inte beteendet. De är snarare något som också behöver förklaras utifrån miljön, till exempel personens förstärkningshistoria. Båda delar synen att beteende formas av miljön genom inlärning och att psykologins mål är att förutsäga och kontrollera beteende.",
+   "details": "Ta en elev som undviker att räcka upp handen.\n\nEn metodologisk behaviorist säger: vi kan inte mäta elevens rädsla direkt, så vi räknar hur ofta handen räcks upp och undersöker vad som påverkar det.\n\nEn radikal behaviorist säger: eleven känner säkert obehag, men att säga \"eleven räcker inte upp handen för att hen är rädd\" förklarar inget. Vi måste fråga vad som har hänt tidigare. Kanske blev eleven utskrattad efter ett fel svar. Då förklarar den händelsen både obehaget och beteendet.\n\nDen metodologiska behaviorismen har haft stort inflytande på hela psykologin. Även forskare som inte är behaviorister försöker definiera det de studerar så att det går att mäta och upprepa.\n\nTillämpningar av behaviorismen är till exempel beteendeterapi, beteendemodifiering och biofeedback."
+  },
+  {
+   "id": "s2-02",
+   "q": "Förklara klassisk och operant betingning och skillnaden mellan dem. Ge ett vardagligt exempel på varje.",
+   "punkter": [
+    "Klassisk betingning: ett neutralt stimulus kopplas ihop med ett annat stimulus och börjar självt utlösa en respons",
+    "Operant betingning: beteendet påverkas av sina konsekvenser, som förstärkning eller bestraffning",
+    "Skillnaden: i klassisk betingning utlöses responsen automatiskt av ett stimulus, i operant betingning är beteendet något individen gör och som följs av en konsekvens",
+    "Ett korrekt vardagligt exempel på varje"
+   ],
+   "modell": "I klassisk betingning paras ett neutralt stimulus ihop med ett stimulus som redan utlöser en respons. Efter ett tag utlöser det tidigare neutrala stimulit responsen på egen hand. Pavlovs hundar började salivera åt en signal som hade förknippats med mat. I operant betingning formas beteendet av vad som händer efteråt. Beteenden som följs av förstärkning blir vanligare och beteenden som bestraffas blir ovanligare. Skillnaden är att responsen i klassisk betingning utlöses automatiskt av något som kommer före, medan operant beteende är något individen utför och som påverkas av det som kommer efter. Exempel: att bli illamående av lukten av en maträtt man blivit sjuk av (klassisk), och att fortsätta plugga med en metod som gav bra resultat på förra tentan (operant).",
+   "details": "Ett sätt att skilja dem åt är att fråga vad som är viktigast: det som händer före eller det som händer efter beteendet.\n\nFöre (klassisk betingning): Ljudet av tandläkarborren gör dig spänd innan något har hänt. Ljudet har tidigare hängt ihop med obehag och utlöser nu spänningen av sig självt.\n\nEfter (operant betingning): Du drar ett skämt och alla skrattar. Du skämtar oftare i den gruppen. Skrattet fungerar som förstärkning.\n\nKom ihåg att negativ förstärkning inte är bestraffning. Negativ förstärkning betyder att något obehagligt försvinner och att beteendet därför ökar. Du tar en värktablett, huvudvärken går över, och nästa gång tar du en tablett igen. Bestraffning minskar beteendet.\n\nBehaviorismen kallas ibland \"S–R-psykologi\" (stimulus–respons). Det passar bara för klassisk betingning, eftersom operant beteende inte utlöses automatiskt av ett visst stimulus."
+  },
+  {
+   "id": "s2-03",
+   "q": "Vad menas med att det biologiska perspektivet är reduktionistiskt? Diskutera för- och nackdelar med den typen av förklaringar.",
+   "punkter": [
+    "Reduktionism: psykologiska fenomen förklaras med mindre beståndsdelar, som gener, nervceller och signalsubstanser",
+    "Fördel: förklaringarna kan prövas noggrant och har lett till kunskap och behandlingar",
+    "Nackdel: sammanhanget, upplevelsen och meningen kan gå förlorad",
+    "Exempel eller problem, till exempel att bilder från hjärnavbildning (fMRI) övertolkas eller att beroende beskrivs enbart som en hjärnsjukdom"
+   ],
+   "modell": "Det biologiska perspektivet är reduktionistiskt eftersom det förklarar beteende med fysiologiska strukturer och processer, som i sin tur förklaras med ännu mindre delar som nervceller och gener. Fördelen är att förklaringarna blir precisa och prövbara, och de har bidragit till exempelvis läkemedelsbehandling. Nackdelen är att man kan missa sammanhanget. Beroende handlar till exempel inte bara om vad som händer i hjärnan, utan också om livssituation, vanor och relationer. Dessutom kan hjärnbilder övertolkas. fMRI mäter förändringar i blodets syrehalt över sekunder och inte nervcellernas aktivitet direkt, så man kan inte peka på en färgad fläck och säga att det är kärlekens plats. Biologiska förklaringar är därför viktiga men sällan tillräckliga ensamma.",
+   "details": "Tänk på en person som gråter på en begravning. En fysiologisk förklaring beskriver tårkörtlar, nervsignaler och hormoner. Allt kan stämma, men förklaringen säger inget om sorgen eller om vem som har dött. Vi behöver båda nivåerna.\n\nAtt överdriva hjärnforskningens förklaringar brukar kallas neurocentrism: man talar som om hjärnan, och inte personen, vore den som väljer, älskar eller blir beroende.\n\nBeroende är ett bra diskussionsexempel. Att se beroende som en sjukdom i hjärnan kan minska skuld och skam och leda till medicinsk hjälp. Samtidigt kan synsättet få människor att tro att de inte kan påverka sin situation, och det kan dölja betydelsen av till exempel arbetslöshet eller umgänge.\n\nReduktionism är alltså inte fel i sig. Den blir ett problem när den lägsta nivån påstås vara den enda riktiga förklaringen."
+  },
+  {
+   "id": "s2-04",
+   "q": "Hur kan tvillingstudier och adoptionsstudier användas för att undersöka arv och miljö? Förklara logiken och minst en svaghet.",
+   "punkter": [
+    "Enäggstvillingar delar i stort sett alla sina gener, så skillnader mellan dem tyder på miljöpåverkan",
+    "Enäggstvillingar som vuxit upp åtskilda jämförs med dem som vuxit upp tillsammans, för att skilja genernas betydelse från miljöns",
+    "Adoptionsstudier: barnets likhet med de biologiska föräldrarna jämförs med likheten med adoptivföräldrarna",
+    "Minst en rimlig svaghet, till exempel att åtskilda tvillingar ofta har haft liknande miljöer eller att arv och miljö samverkar"
+   ],
+   "modell": "Beteendegenetiken försöker ta reda på hur stor del av variationen i en egenskap som hänger ihop med gener, delad miljö och icke-delad miljö. Enäggstvillingar har i stort sett samma gener. Om tvillingar som vuxit upp åtskilda ändå är mycket lika talar det för genernas betydelse, och om de som vuxit upp tillsammans är mer lika än de åtskilda talar det för miljöns. I adoptionsstudier jämför man om barnet liknar sina biologiska föräldrar, som det delar gener med, eller sina adoptivföräldrar, som det delar miljö med. En svaghet är att åtskilda tvillingar ofta har placerats i liknande miljöer. Då kan likheten bero på miljön trots att den ser genetisk ut. En annan är att arv och miljö samverkar och därför är svåra att skilja åt helt.",
+   "details": "Så här kan man tänka steg för steg:\n\n– Tvillingpar A har samma gener och samma hem. De liknar varandra mycket. Vi vet inte om det beror på gener eller hem.\n– Tvillingpar B har samma gener men olika hem. Om de liknar varandra nästan lika mycket som par A pekar det mot gener. Om de är mycket mindre lika pekar det mot hemmet.\n\nÄrftlighet missförstås ofta. Om en egenskap har en ärftlighet på 50 procent betyder det inte att hälften av din egenskap kommer från gener. Det betyder att ungefär hälften av skillnaderna mellan människor i den undersökta gruppen hänger ihop med genetiska skillnader. Siffran gäller gruppen och kan bli en annan i en annan miljö.\n\nDelad miljö är sådant som syskon har gemensamt, till exempel familjens ekonomi. Icke-delad miljö är sådant som skiljer dem åt, till exempel olika vänner eller olika lärare."
+  },
+  {
+   "id": "s2-05",
+   "q": "Redogör för huvuddragen i det psykodynamiska perspektivet, och diskutera varför Freuds teori både har kritiserats som ovetenskaplig och ändå fått stor betydelse.",
+   "punkter": [
+    "Huvuddrag: omedvetna krafter och konflikter driver beteendet, och bortträngning är centralt",
+    "Huvuddrag: tidiga upplevelser i barndomen har stor betydelse för den vuxna personligheten",
+    "Kritik: teorin är svår att falsifiera, eftersom både ett utfall och dess motsats kan förklaras, till exempel med reaktionsbildning",
+    "Betydelse: teorin har hermeneutisk styrka eller stort inflytande, till exempel på synen på det omedvetna och på psykoterapin"
+   ],
+   "modell": "Det psykodynamiska perspektivet bygger på Freuds psykoanalytiska teori. Beteendet drivs av aktiva krafter inom personligheten, och många av dem är omedvetna. Hotfulla minnen och önskningar trängs bort men fortsätter att påverka oss, och upplevelser i barndomen får stor betydelse för hur vi blir som vuxna. Kritiken är att teorin är svår att falsifiera. Om någon är fientlig mot en person tyder det på fientlighet, men om någon är överdrivet vänlig kan det tolkas som reaktionsbildning, alltså att fientligheten döljs bakom sin motsats. Då finns inget utfall som kan visa att teorin är fel. Samtidigt har teorin hermeneutisk styrka: den ger begrepp för att tolka mening i drömmar, felsägningar och symtom. Den har påverkat synen på det omedvetna och nästan all psykoterapi, även terapeuter som själva blev kritiska.",
+   "details": "Falsifierbarhet kan förklaras med en jämförelse. Påståendet \"alla svanar är vita\" kan visas vara fel om du hittar en svart svan. Påståendet \"allt du gör beror på omedvetna önskningar, även när du säger emot\" kan aldrig visas vara fel, eftersom varje invändning räknas som stöd.\n\nKritiken gäller dock teorin som helhet. Vissa delar går att formulera så att de kan prövas, till exempel om obehagligt material är svårare att minnas än neutralt. Då kan resultatet också tala emot idén.\n\nMed hermeneutisk styrka menas att teorin hjälper oss att tolka och förstå snarare än att förutsäga. En terapeut kan till exempel fråga vad det betyder för klienten att alltid komma för sent, i stället för att bara konstatera att det händer.\n\nEfterföljare ändrade viktiga delar. Eriksons psykosociala teori betonar sociala relationer och en utveckling som pågår hela livet, och objektrelationsteorin betonar de tidiga relationerna."
+  },
+  {
+   "id": "s2-06",
+   "q": "Varför kallades det humanistiska perspektivet för en \"tredje kraft\" inom psykologin? Förklara vad som skiljer det från behaviorismen och psykoanalysen, och ta upp någon kritik.",
+   "punkter": [
+    "Tredje kraft, enligt Maslow: ett alternativ till de två dominerande perspektiven, behaviorismen och psykoanalysen",
+    "Betonar fri vilja, individens egna val och strävan att växa (självförverkligande)",
+    "Fenomenologiskt synsätt: utgår från individens egen subjektiva upplevelse",
+    "Kritik: begrepp som självförverkligande är svåra att pröva empiriskt, eller teorin beskriver mer än den förklarar"
+   ],
+   "modell": "Maslow kallade det humanistiska perspektivet en tredje kraft eftersom det var ett alternativ till behaviorismen och psykoanalysen, som dominerade. De två tidigare perspektiven är deterministiska: enligt behaviorismen styrs vi av miljön och enligt psykoanalysen av omedvetna krafter. Det humanistiska perspektivet betonar i stället fri vilja, egna val och människans strävan att växa och förverkliga sig själv. Det är också fenomenologiskt, vilket betyder att man utgår från hur personen själv upplever sin situation. I Rogers personcentrerade terapi ses klienten som expert på sig själv. En kritik är att begrepp som självförverkligande är svåra att mäta och pröva, och att teorin beskriver personligheten snarare än förklarar den.",
+   "details": "Tänk dig en student som har slutat gå på föreläsningarna.\n\n– Behaviorismen: Vad har föreläsningarna gett för konsekvenser? Kanske har närvaron aldrig lönat sig.\n– Psykoanalysen: Finns en omedveten konflikt, till exempel rädsla för att misslyckas inför en krävande förälder?\n– Det humanistiska perspektivet: Hur upplever studenten själv situationen? Passar utbildningen den person som studenten vill bli?\n\nI Maslows behovstrappa behöver mer grundläggande behov, som mat, trygghet och tillhörighet, i huvudsak vara tillgodosedda innan självförverkligandet blir det som driver oss.\n\nRogers bidrog både med en terapiform och med forskning om hur väl terapin fungerar. Arbetet öppnade också psykoterapin för yrkesgrupper utan läkarutbildning. Det nyanserar bilden av att perspektivet helt saknar vetenskaplig förankring."
+  },
+  {
+   "id": "s2-07",
+   "q": "Förklara datorliknelsen inom det kognitiva perspektivet. Vilka likheter och skillnader finns mellan datorer och människor?",
+   "punkter": [
+    "Datorliknelsen: människan ses som en informationsbearbetare som tar emot, kodar, lagrar och tar fram information",
+    "Likhet, till exempel att det finns begränsad kapacitet eller att hårddisken eller databasen motsvarar långtidsminnet",
+    "Skillnad, till exempel att människor påverkas av känslor, motivation och sammanhang eller att minnet är rekonstruktivt",
+    "Varför liknelsen används: kognitiva processer kan inte observeras direkt, så man behöver modeller"
+   ],
+   "modell": "Datorliknelsen innebär att människans tänkande jämförs med hur en dator bearbetar information. Något kommer in, det kodas, lagras och bearbetas, och till sist kommer ett svar ut. Liknelsen används eftersom tänkandet inte kan ses direkt. Hjärnans utseende avslöjar inte hur den fungerar på samma sätt som hjärtats gör. En likhet är att datorns permanenta lagring kan jämföras med långtidsminnet, och att båda har begränsad kapacitet för vad som kan bearbetas samtidigt. En skillnad är att människor påverkas av känslor, trötthet, mål och sociala sammanhang. En annan är att vårt minne förändras när vi använder det, medan en fil i datorn är likadan varje gång den öppnas. Liknelsen är alltså användbar men inte bokstavligt sann.",
+   "details": "Jämför vad som händer när du och en dator \"minns\" en fest.\n\nDatorn öppnar en bildfil. Varje bildpunkt är densamma som när filen sparades.\n\nDu minns vem som var där, men fyller i luckor med hur fester brukar vara. Är du glad i dag kan du minnas festen som roligare. Har en vän berättat sin version kan delar av den ha blivit en del av ditt eget minne.\n\nBegrepp från datorvärlden som har använts om människor är till exempel kodning, kanalkapacitet och seriell eller parallell bearbetning. Seriell bearbetning betyder att en sak görs i taget. Parallell betyder att flera saker görs samtidigt, som när du går och pratar på samma gång.\n\nEn viktig tillämpning av det kognitiva perspektivet är kognitiv beteendeterapi. I Ellis rationella emotiva beteendeterapi (REBT) är tanken att det inte är händelsen i sig som stör oss, utan hur vi tolkar den."
+  },
+  {
+   "id": "s2-08",
+   "q": "Jämför socialkonstruktionismen och evolutionspsykologin. Hur förklarar de mänskligt beteende, och vilken kritik kan riktas mot evolutionspsykologin?",
+   "punkter": [
+    "Socialkonstruktionismen: kunskap och kategorier skapas i sociala sammanhang, genom språk, kultur och historia",
+    "Evolutionspsykologin: sinnet består av mekanismer eller moduler som formats av naturligt urval, för att de löste problem för våra förfäder",
+    "Skillnaden: det som är föränderligt och beroende av kultur ställs mot det som är gemensamt för alla människor",
+    "Kritik mot evolutionspsykologin, till exempel att förklaringar görs i efterhand, att vi vet lite om förfädernas miljö eller att allt och därmed ingenting förklaras"
+   ],
+   "modell": "Socialkonstruktionismen menar att det vi tar för givet, till exempel vad som är en känsla, en sjukdom eller manligt och kvinnligt, skapas i samspel mellan människor och varierar mellan kulturer och tider. Språket speglar inte bara världen utan bidrar till att forma den. Evolutionspsykologin söker i stället det som är gemensamt för alla människor. Sinnet antas bestå av mekanismer som har formats av naturligt urval, eftersom de hjälpte våra förfäder att överleva och få barn. Den ena betonar alltså kultur och förändring, den andra en gemensam mänsklig natur. Kritiken mot evolutionspsykologin är att vi vet lite om miljön som våra förfäder levde i, och att förklaringar lätt blir berättelser i efterhand. Om samma teori förklarar både att en förälder skyddar sitt barn och att en förälder skadar det, förklarar den i praktiken ingenting.",
+   "details": "Ta frågan varför många tycker om sötsaker.\n\nEvolutionspsykologin: söt smak visade våra förfäder var energin fanns, och de som sökte upp den klarade sig bättre. I dag, med godis i varje butik, blir samma dragning ett problem.\n\nSocialkonstruktionismen: varför äter vi godis på lördagar, bjuder på tårta på födelsedagar och talar om att \"unna sig\"? Den meningen har vi skapat tillsammans, och den ser olika ut i olika kulturer.\n\nFörklaringarna behöver inte utesluta varandra. De svarar delvis på olika frågor.\n\nTvå begrepp är bra att kunna. En proximal förklaring gäller orsaker här och nu, till exempel att personen är hungrig. En ultimat förklaring gäller varför beteendet en gång var fördelaktigt under evolutionen.\n\nHur prövar man en evolutionär hypotes? Ett sätt är att jämföra många kulturer. Finns samma mönster överallt stärker det idén om ett gemensamt ursprung, även om det inte bevisar den."
+  }
+ ]
+}
