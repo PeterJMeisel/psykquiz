@@ -1,4 +1,6 @@
-# PsykQuiz – så får du in appen i telefonen
+# Pluggvän – så får du in appen i telefonen
+
+Appen hette tidigare PsykQuiz. Repot, webbadressen och `appId` har kvar det gamla namnet.
 
 Appen är en webbsida (mappen `www/`) som visas i en Android-app. Sidan ligger på GitHub Pages,
 så när du ändrar något i `www/` och pushar till GitHub syns ändringen i appen nästa gång den öppnas.
@@ -11,7 +13,7 @@ Utan nät visar appen den version som byggdes in i APK-filen.
 
 ## Installera på telefonen
 
-1. Repot → Actions → **Bygg APK** → senaste lyckade körningen → längst ner under **Artifacts**: ladda ner **PsykQuiz-apk** (en zip).
+1. Repot → Actions → **Bygg APK** → senaste lyckade körningen → längst ner under **Artifacts**: ladda ner **Pluggvan-apk** (en zip).
 2. Packa upp zip-filen. Inuti ligger `app-debug.apk`.
 3. Flytta filen till telefonen (mejl, Google Drive, USB) och öppna den.
 4. Telefonen frågar om du vill tillåta installation från den källan: tillåt.
@@ -21,8 +23,8 @@ Utan nät visar appen den version som byggdes in i APK-filen.
 - **Frågor eller utseende:** ändra filer i `www/` och pusha. Klart, ingen ny APK behövs.
 - **Nytt kapitel:** lägg filen i `www/questions/` (t.ex. `kapitel02.json`) och lägg till en rad i
   `www/questions/index.json`.
-- **Ny APK** behövs bara om du ändrar `capacitor.config.json` (t.ex. appnamn eller adress).
-  Den installeras ovanpå den gamla.
+- **Ny APK** behövs bara om du ändrar `capacitor.config.json` (t.ex. appnamn eller adress)
+  eller ikonen (`resources/android/`). Se "Om signeringen" innan du installerar den.
 
 ## Format för ett kapitel
 
@@ -53,7 +55,7 @@ också att kopiera. Ärendena används sedan för att rätta frågorna i `www/qu
 
 Varje APK-bygge signeras med en ny nyckel. Om du någon gång bygger en ny APK måste du därför
 avinstallera den gamla appen först, och då försvinner din sparade statistik. Det behövs bara om du
-ändrar `capacitor.config.json`.
+ändrar `capacitor.config.json` eller ikonen. Kopiera därför säkerhetskopian under Inställningar först.
 
 ## Regler för frågorna (från feedback)
 

@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// AI i PsykQuiz: rättning av seminariesvar, "Fråga AI" under Mer info och tal till text.
+// AI i Pluggvän: rättning av seminariesvar, "Fråga AI" under Mer info och tal till text.
 // Sidan är publik och innehåller därför inga nycklar. Allt går via Kalipras server
 // (/api/psykquiz/), som kräver en AI-kod. Koden skrivs in en gång och sparas bara i
 // telefonen (saved.aiKod). Skriv aldrig in koden i det här repot.
@@ -113,7 +113,7 @@ const AI = (() => {
 
   function micError(name) {
     if (name === 'NotAllowedError' || name === 'SecurityError')
-      return 'PsykQuiz får inte använda mikrofonen. Tillåt mikrofonen för appen i telefonens inställningar. Du kan också använda mikrofonen på tangentbordet.';
+      return 'Pluggvän får inte använda mikrofonen. Tillåt mikrofonen för appen i telefonens inställningar. Du kan också använda mikrofonen på tangentbordet.';
     if (name === 'NotFoundError') return 'Ingen mikrofon hittades.';
     if (name === 'NotReadableError' || name === 'AbortError') return 'Mikrofonen används av en annan app. Stäng den och försök igen.';
     return 'Det gick inte att starta mikrofonen. Du kan använda mikrofonen på tangentbordet i stället.';

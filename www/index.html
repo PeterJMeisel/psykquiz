@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f2a44">
-<title>PsykQuiz</title>
+<meta name="theme-color" content="#232a5c">
+<title>Pluggvän</title>
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
 <style>
   :root {
     --bg: #f5f3ee; --card: #ffffff; --ink: #1f2a44; --muted: #6b7280;
-    --accent: #3b5bdb; --ok: #2f9e44; --ok-bg: #ebfbee; --bad: #e03131; --bad-bg: #fff5f5;
+    --accent: #232a5c; --on-accent: #ffffff; --ok: #2f9e44; --ok-bg: #ebfbee; --bad: #e03131; --bad-bg: #fff5f5;
     --line: #e5e2da; --radius: 14px;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #14171f; --card: #1d212b; --ink: #e8e6e1; --muted: #9aa0ab;
-      --accent: #748ffc; --ok: #51cf66; --ok-bg: #1b2e21; --bad: #ff6b6b; --bad-bg: #321c1f; --line: #2c313d; }
+      --accent: #5cc8ff; --on-accent: #14182e; --ok: #51cf66; --ok-bg: #1b2e21; --bad: #ff6b6b; --bad-bg: #321c1f; --line: #2c313d; }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); color: var(--ink);
@@ -21,6 +22,9 @@
   main { max-width: 640px; margin: 0 auto;
     padding: calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 28px); }
   h1 { font-size: 1.6rem; margin: 6px 0 2px; letter-spacing: -0.01em; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .brand img { width: 52px; height: 52px; }
+  .brand h1 { margin: 0; }
   h2 { font-size: 1.15rem; margin: 0 0 12px; }
   .sub { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
@@ -30,7 +34,7 @@
     align-items: center; gap: 12px; }
   .chapter .meta { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
   .chapter .best { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .primary { width: 100%; background: var(--accent); color: #fff; border: 0; border-radius: var(--radius);
+  .primary { width: 100%; background: var(--accent); color: var(--on-accent); border: 0; border-radius: var(--radius);
     padding: 14px; font-weight: 600; margin-top: 8px; }
   .secondary { width: 100%; background: transparent; border: 1px solid var(--line);
     border-radius: var(--radius); padding: 13px; margin-top: 8px; }
@@ -60,7 +64,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
   .chip { border: 1.5px solid var(--line); background: var(--card); border-radius: 99px; padding: 8px 16px;
     font-variant-numeric: tabular-nums; }
-  .chip.on { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
+  .chip.on { border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-weight: 600; }
   .label { font-weight: 600; font-size: 0.95rem; margin: 18px 0 2px; }
   .hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 8px; }
   .row { display: flex; gap: 8px; } .row > button { flex: 1; }
@@ -87,7 +91,7 @@
   .ainote { margin: 8px 0 0; font-size: 0.95rem; } .codeform { margin: 8px 0 0; }
   .err { color: var(--bad); font-size: 0.9rem; margin: 6px 0 0; } .err:empty { display: none; }
   .bubble { white-space: pre-line; overflow-wrap: anywhere; border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; font-size: 0.97rem; }
-  .bubble.me { background: var(--accent); color: #fff; margin-left: 15%; }
+  .bubble.me { background: var(--accent); color: var(--on-accent); margin-left: 15%; }
   .bubble.ai { background: var(--bg); margin-right: 5%; }
   .spin { display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; border-radius: 50%;
     border: 2px solid var(--line); border-top-color: var(--accent); animation: spin 1s linear infinite; }
@@ -104,10 +108,10 @@
 <body>
 <main id="app"><p class="empty">Laddar…</p></main>
 
-<script src="ai.js?v=1"></script>
+<script src="ai.js?v=2"></script>
 <script>
 // ---------------------------------------------------------------------------
-// PsykQuiz. Frågorna ligger i questions/ som JSON-filer.
+// Pluggvän. Frågorna ligger i questions/ som JSON-filer.
 // questions/index.json listar kapitlen. Lägg till ett kapitel genom att
 // lägga en ny fil i mappen och en rad i index.json – appen behöver inte byggas om.
 // Varje fråga har ett fast id (t.ex. "k1-07") som statistik och feedback knyts till.
@@ -186,7 +190,7 @@ async function home() {
   }).join('');
   const fbN = saved.feedback.filter(f => !f.sent).length;
 
-  app.innerHTML = `<h1>PsykQuiz</h1>
+  app.innerHTML = `<div class="brand"><img src="ikon.svg" alt=""><h1>Pluggvän</h1></div>
     <p class="sub">Gross: Psychology – The Science of Mind and Behaviour</p>
     ${rows || '<p class="card empty">Inga kapitel inlagda ännu.</p>'}
     <button class="secondary" id="fb">Min feedback${saved.feedback.length ? ` (${saved.feedback.length}${fbN ? `, ${fbN} ej skickade` : ''})` : ''}</button>
@@ -495,7 +499,7 @@ function fbText(f) {
 
 function sendToGitHub(list) {
   const title = list.length === 1 ? `Feedback ${list[0].qid}` : `Feedback på ${list.length} frågor`;
-  let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från PsykQuiz_';
+  let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från Pluggvän_';
   if (body.length > 6000) body = body.slice(0, 6000) + '\n\n[avkortad]';
   const url = `https://github.com/${REPO}/issues/new?labels=feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   list.forEach(f => f.sent = true); persist();
