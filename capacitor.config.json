@@ -3,7 +3,7 @@
   "appName": "Pluggvän",
   "webDir": "www",
   "server": {
-    "url": "https://peterjmeisel.github.io/psykquiz/",
+    "url": "https://pluggvan.josef-meisel.workers.dev/",
     "errorPath": "index.html"
   }
 }

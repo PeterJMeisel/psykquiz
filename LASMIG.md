@@ -2,14 +2,14 @@
 
 Appen hette tidigare PsykQuiz. Repot, webbadressen och `appId` har kvar det gamla namnet.
 
-Appen är en webbsida (mappen `www/`) som visas i en Android-app. Sidan ligger på GitHub Pages,
+Appen är en webbsida (mappen `www/`) som visas i en Android-app. Sidan ligger på Cloudflare,
 så när du ändrar något i `www/` och pushar till GitHub syns ändringen i appen nästa gång den öppnas.
 Utan nät visar appen den version som byggdes in i APK-filen.
 
 ## Var allt ligger
 
 - Repo: https://github.com/PeterJMeisel/psykquiz
-- Appens webbsida: https://peterjmeisel.github.io/psykquiz/
+- Appens webbsida: https://pluggvan.josef-meisel.workers.dev/ (tidigare https://peterjmeisel.github.io/psykquiz/)
 
 ## Cloudflare (server och ny adress)
 
@@ -23,8 +23,8 @@ för AI-rättning, Fråga AI och Tala in. Den delar inget med Kalipra utom konto
 - **Tak per dygn:** 500 000 tokens och 40 minuter tal (`MAX_TOKENS_DAY`, `MAX_SECONDS_DAY`).
 - **Testa:** `npm test`, eller `npm run dev` för att köra hela appen lokalt.
 
-Tills flytten är klar visar APK:n fortfarande GitHub Pages, och där går AI:n via Kalipra. Gör inte repot privat innan
-en APK med den nya adressen är installerad, eftersom GitHub Pages då slutar fungera.
+Appar som installerades före flytten visar fortfarande GitHub Pages, och där går AI:n via Kalipra. Gör inte repot
+privat innan den nya APK:n är installerad, eftersom GitHub Pages då slutar fungera.
 
 ## Installera på telefonen
 
