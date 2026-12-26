@@ -9,7 +9,7 @@ Utan nät visar appen den version som byggdes in i APK-filen.
 ## Var allt ligger
 
 - Repo: https://github.com/PeterJMeisel/psykquiz
-- Appens webbsida: https://pluggvan.josef-meisel.workers.dev/ (tidigare https://peterjmeisel.github.io/psykquiz/)
+- Appens webbsida: https://app.pluggvan.se/ (tidigare https://peterjmeisel.github.io/psykquiz/)
 
 ## Cloudflare (server och ny adress)
 
