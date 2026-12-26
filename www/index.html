@@ -9,7 +9,7 @@
 <style>
   :root {
     --bg: #f5f3ee; --card: #ffffff; --ink: #1f2a44; --muted: #6b7280;
-    --accent: #232a5c; --on-accent: #ffffff; --ok: #2f9e44; --ok-bg: #ebfbee; --bad: #e03131; --bad-bg: #fff5f5;
+    --accent: #232a5c; --on-accent: #ffffff; --ok: #237a34; --ok-bg: #ebfbee; --bad: #c92a2a; --bad-bg: #fff5f5;
     --line: #e5e2da; --radius: 14px;
   }
   @media (prefers-color-scheme: dark) {
@@ -58,6 +58,9 @@
   .verdict { font-weight: 700; margin-bottom: 4px; }
   .verdict.ok { color: var(--ok); } .verdict.bad { color: var(--bad); }
   .score { font-size: 3rem; font-weight: 700; text-align: center; margin: 10px 0 0; font-variant-numeric: tabular-nums; }
+  .score small { font-size: 1.1rem; font-weight: 600; color: var(--muted); }
+  .grade { font-weight: 700; font-size: 1.15rem; margin: 0 0 6px; }
+  .grade.ok { color: var(--ok); } .grade.bad { color: var(--bad); }
   .center { text-align: center; }
   .empty { color: var(--muted); text-align: center; padding: 28px 12px; }
   .note { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 20px; }
@@ -237,7 +240,7 @@ async function chapterMenu(id) {
       <div><strong>${mastered}</strong> av ${qs.length} ${isSem ? 'seminariefrågor' : 'quizfrågor'} sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte ${isSem ? 'besvarat' : 'fått'} än` : ''}</div>
       <div class="mastery"><div style="width:${mastered / qs.length * 100}%"></div></div>
       <p class="hint" style="margin-top:8px">${isSem
-        ? 'Frågor där du får minst 75 % av punkterna kommer mer sällan. Frågor där du får under hälften kommer oftare.'
+        ? 'Frågor där du får väl godkänt eller bättre kommer mer sällan. Frågor där du blir underkänd kommer oftare.'
         : 'Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.'}</p>
       ${seen ? `<button class="link" id="reset">Nollställ statistiken för ${isSem ? 'seminariefrågorna' : 'quizfrågorna'}</button>` : ''}
     </div>`;
@@ -350,15 +353,17 @@ let sem = null;                              // pågående omgång: { id: kapite
 const MARK = { ja: ['✓', 'Finns med'], delvis: ['~', 'Delvis'], nej: ['✕', 'Saknas eller fel'] };
 const num = n => String(n).replace('.', ',');
 const semPoints = r => r.punkter.reduce((s, p) => s + (p.status === 'ja' ? 1 : p.status === 'delvis' ? 0.5 : 0), 0);
-const semScore = r => `${num(semPoints(r))} av ${r.punkter.length} punkter`;
-const semShare = r => semPoints(r) / r.punkter.length;
+// Poäng 0–100: andelen av bedömningspunkterna som finns med, där "delvis" räknas som en halv.
+const semScore = r => Math.round(semPoints(r) / r.punkter.length * 100);
+const semGrade = p => p > 90 ? 'Mycket väl godkänt' : p > 70 ? 'Väl godkänt' : p > 50 ? 'Godkänt' : 'Underkänt';
+const semBadge = p => `<p class="score">${p}<small> av 100</small></p><p class="grade ${p > 50 ? 'ok' : 'bad'}">${semGrade(p)}</p>`;
 const semSaved = q => saved.sem[q.id] ??= {};
 
-// Samma nivåer (box) som quizfrågorna. Minst 75 % av punkterna höjer nivån, under hälften sänker den
-// och däremellan står den kvar. "last" styr vilka frågor som erbjuds under Öva på svar.
-function recordSem(qid, share) {
-  if (share >= 0.75) return record(qid, true);
-  if (share < 0.5) return record(qid, false);
+// Samma nivåer (box) som quizfrågorna. Väl godkänt eller bättre höjer nivån, underkänt sänker den
+// och vid godkänt står den kvar. "last" styr vilka frågor som erbjuds under Öva på svar.
+function recordSem(qid, score) {
+  if (score > 70) return record(qid, true);
+  if (score <= 50) return record(qid, false);
   stat(qid).last = false; persist();
 }
 
@@ -407,7 +412,7 @@ function semQuestion() {
       const result = await AI.call('ratta', { fraga: q.q, punkter: q.punkter, modell: q.modell, svar });
       Object.assign(s, { svar, result, at: new Date().toISOString(), draft: '' }); persist();
       // Bara första rättningen i omgången räknas, så att ett förbättrat svar inte höjer nivån en gång till
-      if (!(q.id in run.scores)) { run.scores[q.id] = semShare(result); recordSem(q.id, run.scores[q.id]); }
+      if (!(q.id in run.scores)) { run.scores[q.id] = semScore(result); recordSem(q.id, run.scores[q.id]); }
       if (area.isConnected) semResult(); else toast('Ditt seminariesvar är rättat');
     } catch (e) {
       if (e.message === 'kod') AI.codeForm(msg, grade); else AI.note(msg, AI.message(e.message));
@@ -422,7 +427,9 @@ function semResult(old = false) {
   app.innerHTML = `${semTop(!old)}
     ${old ? `<p class="hint">Rättat ${esc(s.at.slice(0, 10))}</p>` : ''}
     <p class="question">${esc(q.q)}</p>
-    <div class="card"><h2>${semScore(r)}</h2><div class="pre">${esc(r.omdome)}</div></div>
+    <div class="card"><div class="center">${semBadge(semScore(r))}
+      <p class="hint">${num(semPoints(r))} av ${r.punkter.length} punkter finns med. Delvis räknas som en halv.</p></div>
+      <div class="pre">${esc(r.omdome)}</div></div>
     <div class="card"><h2>Punkt för punkt</h2>${r.punkter.map((p, j) => `<div class="point">
       <span class="mark ${p.status}" aria-hidden="true">${MARK[p.status][0]}</span>
       <div><strong>${esc(q.punkter[j] ?? '')}</strong><div class="status">${MARK[p.status][1]}</div><p>${esc(p.kommentar)}</p></div></div>`).join('')}</div>
@@ -443,13 +450,13 @@ function semResult(old = false) {
 
 function semDone() {
   const { id, data, order, scores, byId } = sem;
-  const done = order.filter(q => q in scores), again = done.filter(q => scores[q] < 0.75);
-  const pct = done.length ? Math.round(done.reduce((s, q) => s + scores[q], 0) / done.length * 100) : 0;
+  const done = order.filter(q => q in scores), again = done.filter(q => scores[q] <= 70);
+  const mean = done.length ? Math.round(done.reduce((s, q) => s + scores[q], 0) / done.length) : 0;
   app.innerHTML = `<div class="card center">${done.length
-      ? `<p class="score">${pct} %</p><p>av punkterna på ${done.length} ${done.length === 1 ? 'besvarad fråga' : 'besvarade frågor'}</p>`
+      ? `${semBadge(mean)}<p class="hint">${done.length === 1 ? 'En besvarad fråga' : `Snitt på ${done.length} besvarade frågor`}</p>`
       : '<p>Du hoppade över alla frågor den här gången.</p>'}</div>
     <div class="card">${order.map(q => `<div class="point"><div><strong>${esc(byId[q].q)}</strong>
-      <div class="status">${q in scores ? Math.round(scores[q] * 100) + ' % av punkterna' : 'Överhoppad'}</div></div></div>`).join('')}</div>
+      <div class="status">${q in scores ? `${scores[q]} av 100 · ${semGrade(scores[q])}` : 'Överhoppad'}</div></div></div>`).join('')}</div>
     ${again.length ? `<button class="primary" id="retry">Öva på svar som behöver förbättras (${again.length})</button>` : ''}
     <button class="secondary" id="again">Ny omgång med ${order.length} ${order.length === 1 ? 'fråga' : 'frågor'}</button>
     <button class="secondary" id="menu">Till kapitlet</button>`;

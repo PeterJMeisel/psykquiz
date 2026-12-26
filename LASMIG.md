@@ -45,8 +45,9 @@ Byt därför inte id när du rättar en fråga, och återanvänd inte ett id fö
 Varje fråga har en nivå 0–5 i telefonen. Rätt svar höjer nivån ett steg, fel svar sänker den två.
 Chansen att frågan väljs halveras för varje nivå, så en fråga man kan bra kommer upp mer sällan.
 
-Seminariefrågorna viktas på samma sätt. Minst 75 % av punkterna i AI:ns rättning höjer nivån, under hälften
-sänker den, och däremellan står den kvar. Bara den första rättningen i varje omgång räknas.
+Seminariesvar får 0–100 poäng: andelen av bedömningspunkterna som finns med enligt AI:ns rättning, där "delvis"
+räknas som en halv. Över 50 är godkänt, över 70 väl godkänt och över 90 mycket väl godkänt. Frågorna viktas på
+samma sätt som quizfrågorna: väl godkänt eller bättre höjer nivån, underkänt sänker den och godkänt ändrar inget. Bara den första rättningen i varje omgång räknas.
 
 ## Feedback
 
