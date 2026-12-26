@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f2a44">
-<title>PsykQuiz</title>
+<meta name="theme-color" content="#232a5c">
+<title>Pluggvän</title>
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
 <style>
   :root {
     --bg: #f5f3ee; --card: #ffffff; --ink: #1f2a44; --muted: #6b7280;
-    --accent: #3b5bdb; --ok: #2f9e44; --ok-bg: #ebfbee; --bad: #e03131; --bad-bg: #fff5f5;
+    --accent: #232a5c; --on-accent: #ffffff; --ok: #237a34; --ok-bg: #ebfbee; --bad: #c92a2a; --bad-bg: #fff5f5;
     --line: #e5e2da; --radius: 14px;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #14171f; --card: #1d212b; --ink: #e8e6e1; --muted: #9aa0ab;
-      --accent: #748ffc; --ok: #51cf66; --ok-bg: #1b2e21; --bad: #ff6b6b; --bad-bg: #321c1f; --line: #2c313d; }
+      --accent: #5cc8ff; --on-accent: #14182e; --ok: #51cf66; --ok-bg: #1b2e21; --bad: #ff6b6b; --bad-bg: #321c1f; --line: #2c313d; }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); color: var(--ink);
@@ -21,6 +22,9 @@
   main { max-width: 640px; margin: 0 auto;
     padding: calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 28px); }
   h1 { font-size: 1.6rem; margin: 6px 0 2px; letter-spacing: -0.01em; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .brand img { width: 52px; height: 52px; }
+  .brand h1 { margin: 0; }
   h2 { font-size: 1.15rem; margin: 0 0 12px; }
   .sub { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
@@ -30,7 +34,7 @@
     align-items: center; gap: 12px; }
   .chapter .meta { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
   .chapter .best { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .primary { width: 100%; background: var(--accent); color: #fff; border: 0; border-radius: var(--radius);
+  .primary { width: 100%; background: var(--accent); color: var(--on-accent); border: 0; border-radius: var(--radius);
     padding: 14px; font-weight: 600; margin-top: 8px; }
   .secondary { width: 100%; background: transparent; border: 1px solid var(--line);
     border-radius: var(--radius); padding: 13px; margin-top: 8px; }
@@ -54,13 +58,16 @@
   .verdict { font-weight: 700; margin-bottom: 4px; }
   .verdict.ok { color: var(--ok); } .verdict.bad { color: var(--bad); }
   .score { font-size: 3rem; font-weight: 700; text-align: center; margin: 10px 0 0; font-variant-numeric: tabular-nums; }
+  .score small { font-size: 1.1rem; font-weight: 600; color: var(--muted); }
+  .grade { font-weight: 700; font-size: 1.15rem; margin: 0 0 6px; }
+  .grade.ok { color: var(--ok); } .grade.bad { color: var(--bad); }
   .center { text-align: center; }
   .empty { color: var(--muted); text-align: center; padding: 28px 12px; }
   .note { color: var(--muted); font-size: 0.8rem; text-align: center; margin-top: 20px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
   .chip { border: 1.5px solid var(--line); background: var(--card); border-radius: 99px; padding: 8px 16px;
     font-variant-numeric: tabular-nums; }
-  .chip.on { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
+  .chip.on { border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-weight: 600; }
   .label { font-weight: 600; font-size: 0.95rem; margin: 18px 0 2px; }
   .hint { color: var(--muted); font-size: 0.85rem; margin: 0 0 8px; }
   .row { display: flex; gap: 8px; } .row > button { flex: 1; }
@@ -76,23 +83,50 @@
     background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 99px; font-size: 0.9rem; z-index: 9; }
   .mastery { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0 2px; }
   .mastery > div { height: 100%; background: var(--ok); }
+  input { width: 100%; font: inherit; color: var(--ink); background: var(--card);
+    border: 1.5px solid var(--line); border-radius: 12px; padding: 12px; }
+  textarea:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button:disabled { opacity: .55; cursor: default; } .opt:disabled { opacity: 1; }
+  .answer { min-height: 200px; } .chatin { min-height: 80px; }
+  .micbtn { display: flex; align-items: center; justify-content: center; gap: 8px; font-variant-numeric: tabular-nums; }
+  .micbtn.rec { border-color: var(--bad); color: var(--bad); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bad); }
+  .ainote { margin: 8px 0 0; font-size: 0.95rem; } .codeform { margin: 8px 0 0; }
+  .err { color: var(--bad); font-size: 0.9rem; margin: 6px 0 0; } .err:empty { display: none; }
+  .bubble { white-space: pre-line; overflow-wrap: anywhere; border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; font-size: 0.97rem; }
+  .bubble.me { background: var(--accent); color: var(--on-accent); margin-left: 15%; }
+  .bubble.ai { background: var(--bg); margin-right: 5%; }
+  .spin { display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; border-radius: 50%;
+    border: 2px solid var(--line); border-top-color: var(--accent); animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .point { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .point:first-of-type { border-top: 0; } .point p { margin: 2px 0 0; font-size: 0.95rem; }
+  .mark { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 0.85rem; font-weight: 700; color: #fff; }
+  .mark.ja { background: var(--ok); } .mark.nej { background: var(--bad); } .mark.delvis { background: #b7791f; }
+  .status { font-size: 0.85rem; color: var(--muted); }
+  .pre { white-space: pre-line; overflow-wrap: anywhere; }
+  summary { cursor: pointer; font-weight: 600; } details .pre { margin: 10px 0 0; }
 </style>
 </head>
 <body>
 <main id="app"><p class="empty">Laddar…</p></main>
 
+<script src="ai.js?v=3"></script>
 <script>
 // ---------------------------------------------------------------------------
-// PsykQuiz. Frågorna ligger i questions/ som JSON-filer.
+// Pluggvän. Frågorna ligger i questions/ som JSON-filer.
 // questions/index.json listar kapitlen. Lägg till ett kapitel genom att
 // lägga en ny fil i mappen och en rad i index.json – appen behöver inte byggas om.
 // Varje fråga har ett fast id (t.ex. "k1-07") som statistik och feedback knyts till.
+// Seminariefrågor ligger i seminariumNN.json ("seminar" i index.json): q = frågan, punkter = det
+// svaret bedöms mot, modell = modellsvar, details = Mer info. AI-delen finns i ai.js.
 // ---------------------------------------------------------------------------
 const STORE_KEY = 'psykquiz.v2';
 const REPO = 'PeterJMeisel/psykquiz';
 const app = document.getElementById('app');
 const LETTERS = 'ABCD';
 const COUNTS = [5, 10, 15, 20, 0];          // 0 = alla
+const SEM_COUNTS = [1, 3, 5, 0];              // antal seminariefrågor
 const MAX_BOX = 5;                           // nivå 0–5, se weight()
 
 const store = {
@@ -100,7 +134,7 @@ const store = {
   save(d) { try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch {} }
 };
 let saved = store.load();
-saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10;
+saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10; saved.sem ??= {}; saved.kind ??= 'quiz'; saved.semCount ??= 3;
 // Behåll bästa resultat från den första versionen av appen.
 try { const old = JSON.parse(localStorage.getItem('psykquiz.v1')); if (old?.best) for (const k in old.best) saved.best[k] ??= old.best[k]; } catch {}
 const persist = () => store.save(saved);
@@ -160,50 +194,65 @@ async function home() {
   }).join('');
   const fbN = saved.feedback.filter(f => !f.sent).length;
 
-  app.innerHTML = `<h1>PsykQuiz</h1>
+  app.innerHTML = `<div class="brand"><img src="ikon.svg" alt=""><h1>Pluggvän</h1></div>
     <p class="sub">Gross: Psychology – The Science of Mind and Behaviour</p>
     ${rows || '<p class="card empty">Inga kapitel inlagda ännu.</p>'}
     <button class="secondary" id="fb">Min feedback${saved.feedback.length ? ` (${saved.feedback.length}${fbN ? `, ${fbN} ej skickade` : ''})` : ''}</button>
+    <button class="secondary" id="set">Inställningar</button>
     <p class="note">Frågorna uppdateras automatiskt när du har nät.</p>`;
   app.querySelectorAll('.chapter').forEach(b => b.onclick = () => chapterMenu(b.dataset.id));
   $('fb').onclick = feedbackList;
+  $('set').onclick = settings;
 }
 
 async function chapterMenu(id) {
   const meta = index.chapters.find(c => c.id === id);
+  const isSem = !!meta.seminar && saved.kind === 'sem';
   let data;
-  try { data = await getJSON('questions/' + meta.file); }
-  catch { alertBox('Kunde inte hämta kapitlet.'); return; }
+  try { data = await getJSON('questions/' + (isSem ? meta.seminar : meta.file)); }
+  catch {
+    if (isSem) { saved.kind = 'quiz'; await chapterMenu(id); alertBox('Kunde inte hämta seminariefrågorna.'); }
+    else alertBox('Kunde inte hämta kapitlet.');
+    return;
+  }
   const qs = data.questions;
   const ids = qs.map(q => q.id);
-  const wrongIds = ids.filter(q => saved.stats[q] && !saved.stats[q].last);
+  const againIds = ids.filter(q => saved.stats[q] && !saved.stats[q].last);
   const mastered = ids.filter(q => (saved.stats[q]?.box ?? 0) >= 3).length;
   const seen = ids.filter(q => saved.stats[q]).length;
-
-  const renderChips = () => COUNTS.filter(n => n === 0 || n < qs.length).map(n =>
-    `<button class="chip ${saved.count === n ? 'on' : ''}" data-n="${n}">${n === 0 ? `Alla (${qs.length})` : n}</button>`).join('');
+  const countKey = isSem ? 'semCount' : 'count';
+  const chip = (on, attr, text) => `<button class="chip ${on ? 'on' : ''}" aria-pressed="${on}" ${attr}>${text}</button>`;
+  const renderCounts = () => (isSem ? SEM_COUNTS : COUNTS).filter(n => n === 0 || n < qs.length)
+    .map(n => chip(saved[countKey] === n, `data-n="${n}"`, n === 0 ? `Alla (${qs.length})` : n)).join('');
 
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
-    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(data.title || meta.title)} · ${qs.length} frågor</p>
+    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(meta.title)}</p>
     <div class="card">
+      ${meta.seminar ? `<div class="label" style="margin-top:0">Typ av frågor</div>
+      <div class="chips" id="kinds">${chip(!isSem, 'data-kind="quiz"', 'Quizfrågor')}${chip(isSem, 'data-kind="sem"', 'Seminariefrågor')}</div>
+      ${isSem ? '<p class="hint">Svara med egna ord, i text eller tal, som på en tenta eller ett seminarium. AI:n rättar svaret.</p>' : ''}` : ''}
       <div class="label" style="margin-top:0">Antal frågor</div>
-      <div class="chips" id="chips">${renderChips()}</div>
-      <button class="primary" id="all">Starta quiz</button>
-      ${wrongIds.length ? `<button class="secondary" id="wrong">Repetera senaste felsvar (${wrongIds.length})</button>` : ''}
+      <div class="chips" id="chips">${renderCounts()}</div>
+      <button class="primary" id="all">Starta</button>
+      ${againIds.length ? `<button class="secondary" id="wrong">${isSem ? 'Öva på svar som behöver förbättras' : 'Repetera senaste felsvar'} (${againIds.length})</button>` : ''}
     </div>
     <div class="card">
-      <div><strong>${mastered}</strong> av ${qs.length} frågor sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte fått än` : ''}</div>
+      <div><strong>${mastered}</strong> av ${qs.length} ${isSem ? 'seminariefrågor' : 'quizfrågor'} sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte ${isSem ? 'besvarat' : 'fått'} än` : ''}</div>
       <div class="mastery"><div style="width:${mastered / qs.length * 100}%"></div></div>
-      <p class="hint" style="margin-top:8px">Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.</p>
-      ${seen ? '<button class="link" id="reset">Nollställ statistiken för kapitlet</button>' : ''}
+      <p class="hint" style="margin-top:8px">${isSem
+        ? 'Frågor där du får väl godkänt eller bättre kommer mer sällan. Frågor där du blir underkänd kommer oftare.'
+        : 'Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.'}</p>
+      ${seen ? `<button class="link" id="reset">Nollställ statistiken för ${isSem ? 'seminariefrågorna' : 'quizfrågorna'}</button>` : ''}
     </div>`;
   $('back').onclick = home;
-  const bindChips = () => app.querySelectorAll('.chip').forEach(b => b.onclick = () => {
-    saved.count = +b.dataset.n; persist(); $('chips').innerHTML = renderChips(); bindChips();
+  app.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { saved.kind = b.dataset.kind; persist(); chapterMenu(id); });
+  const bindCounts = () => app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => {
+    saved[countKey] = +b.dataset.n; persist(); $('chips').innerHTML = renderCounts(); bindCounts();
   });
-  bindChips();
-  $('all').onclick = () => start(id, data, ids, saved.count);
-  if ($('wrong')) $('wrong').onclick = () => start(id, data, wrongIds, 0);
+  bindCounts();
+  const go = isSem ? startSem : start;
+  $('all').onclick = () => go(id, data, ids, saved[countKey]);
+  if ($('wrong')) $('wrong').onclick = () => go(id, data, againIds, 0);
   if ($('reset')) $('reset').onclick = () => {
     if (!confirm('Nollställa statistiken för kapitel ' + meta.number + '?')) return;
     ids.forEach(q => delete saved.stats[q]); persist(); chapterMenu(id);
@@ -274,11 +323,13 @@ function moreInfo() {
     <h2>${esc(q.q)}</h2>
     <div class="answerbox"><strong>Rätt svar:</strong> ${esc(q.options[q.answer])}</div>
     <div class="card details">${esc(q.details)}</div>
+    <div id="chat"></div>
     <button class="secondary" id="give">Ge feedback på frågan</button>
     <button class="primary" id="back2">Tillbaka till frågan</button>`;
   window.scrollTo(0, 0);
   $('back').onclick = $('back2').onclick = () => { renderQuestion(); window.scrollTo(0, 0); };
   $('give').onclick = () => feedbackForm(q, moreInfo);
+  AI.chat($('chat'), q.id, `Fråga: ${q.q}\nRätt svar: ${q.options[q.answer]}\nKort förklaring: ${q.explanation}\n\n${q.details}`);
 }
 
 function results() {
@@ -296,10 +347,178 @@ function results() {
   $('menu').onclick = () => chapterMenu(quiz.id);
 }
 
+// --- Seminariefrågor ---------------------------------------------------------
+// saved.sem[id] = { draft: text som inte är rättad, svar, result: AI:ns rättning, at: datum }
+let sem = null;                              // pågående omgång: { id: kapitel, data, byId, order, pos, scores }
+const MARK = { ja: ['✓', 'Finns med'], delvis: ['~', 'Delvis'], nej: ['✕', 'Saknas eller fel'] };
+const num = n => String(n).replace('.', ',');
+const semPoints = r => r.punkter.reduce((s, p) => s + (p.status === 'ja' ? 1 : p.status === 'delvis' ? 0.5 : 0), 0);
+// Poäng 0–100 sätts av AI:n. Äldre rättningar saknar poang och får andelen punkter som finns med, där "delvis" räknas som en halv.
+const semScore = r => r.poang ?? Math.round(semPoints(r) / r.punkter.length * 100);
+const semGrade = p => p > 90 ? 'Mycket väl godkänt' : p > 70 ? 'Väl godkänt' : p > 50 ? 'Godkänt' : 'Underkänt';
+const semBadge = p => `<p class="score">${p}<small> av 100</small></p><p class="grade ${p > 50 ? 'ok' : 'bad'}">${semGrade(p)}</p>`;
+const semSaved = q => saved.sem[q.id] ??= {};
+
+// Samma nivåer (box) som quizfrågorna. Väl godkänt eller bättre höjer nivån, underkänt sänker den
+// och vid godkänt står den kvar. "last" styr vilka frågor som erbjuds under Öva på svar.
+function recordSem(qid, score) {
+  if (score > 70) return record(qid, true);
+  if (score <= 50) return record(qid, false);
+  stat(qid).last = false; persist();
+}
+
+function startSem(id, data, ids, n) {
+  const count = n && n < ids.length ? n : ids.length;
+  sem = { id, data, byId: Object.fromEntries(data.questions.map(q => [q.id, q])),
+          order: shuffle(weightedPick(ids, count)), pos: 0, scores: {} };
+  semQuestion();
+}
+const semCurrent = () => sem.byId[sem.order[sem.pos]];
+const semLast = () => sem.pos === sem.order.length - 1;
+function semNext() { if (semLast()) semDone(); else { sem.pos++; semQuestion(); } }
+const semTop = done => `<div class="topbar"><button class="link" id="quit">‹ Avsluta</button>
+      <span class="count">${sem.pos + 1} / ${sem.order.length}</span></div>
+    <div class="progress"><div style="width:${(sem.pos + (done ? 1 : 0)) / sem.order.length * 100}%"></div></div>`;
+
+function semQuestion() {
+  const q = semCurrent(), s = semSaved(q), run = sem;
+  app.innerHTML = `${semTop(false)}
+    <p class="question">${esc(q.q)}</p>
+    ${s.result ? '<button class="link" id="prev">Visa senaste rättningen</button>' : ''}
+    <textarea class="answer" id="ans" aria-label="Ditt svar" maxlength="12000" placeholder="Skriv eller tala in ditt svar"></textarea>
+    <button class="secondary micbtn" id="mic"></button>
+    <div id="msg"></div>
+    <button class="primary" id="grade">Rätta mitt svar</button>
+    <div class="row"><button class="secondary" id="more">Visa svaret</button>
+      <button class="secondary" id="skip">${semLast() ? 'Hoppa över och avsluta' : 'Hoppa över'}</button></div>
+    <p class="hint" style="margin-top:12px">Svaret sparas i telefonen medan du skriver. När du trycker på Rätta skickas det till AI:n.</p>`;
+  window.scrollTo(0, 0);
+  const area = $('ans'), btn = $('grade'), msg = $('msg'), micBtn = $('mic');
+  area.value = s.draft || '';
+  area.oninput = () => { s.draft = area.value; persist(); };
+  $('quit').onclick = () => chapterMenu(sem.id);
+  $('skip').onclick = semNext;
+  $('more').onclick = () => semInfo(semQuestion);
+  if ($('prev')) $('prev').onclick = () => semResult(true);
+  AI.mic(micBtn, area, msg, busy => { btn.disabled = busy; });
+
+  const grade = async () => {
+    const svar = area.value.trim();
+    if (!svar) { toast('Skriv eller tala in ett svar först'); area.focus(); return; }
+    btn.disabled = micBtn.disabled = area.readOnly = true;
+    try {
+      if (!await AI.ready(msg, grade)) return;
+      msg.innerHTML = '<p class="card ainote" role="status"><span class="spin"></span>AI:n läser ditt svar. Det kan ta en halv minut.</p>';
+      const result = await AI.call('ratta', { fraga: q.q, punkter: q.punkter, modell: q.modell, svar });
+      Object.assign(s, { svar, result, at: new Date().toISOString(), draft: '' }); persist();
+      // Bara första rättningen i omgången räknas, så att ett förbättrat svar inte höjer nivån en gång till
+      if (!(q.id in run.scores)) { run.scores[q.id] = semScore(result); recordSem(q.id, run.scores[q.id]); }
+      if (area.isConnected) semResult(); else toast('Ditt seminariesvar är rättat');
+    } catch (e) {
+      if (e.message === 'kod') AI.codeForm(msg, grade); else AI.note(msg, AI.message(e.message));
+    } finally { btn.disabled = micBtn.disabled = area.readOnly = false; }
+  };
+  btn.onclick = grade;
+}
+
+// old: en tidigare rättning som visas innan frågan har besvarats i den här omgången
+function semResult(old = false) {
+  const q = semCurrent(), s = semSaved(q), r = s.result;
+  app.innerHTML = `${semTop(!old)}
+    ${old ? `<p class="hint">Rättat ${esc(s.at.slice(0, 10))}</p>` : ''}
+    <p class="question">${esc(q.q)}</p>
+    <div class="card"><div class="center">${semBadge(semScore(r))}
+      <p class="hint">${num(semPoints(r))} av ${r.punkter.length} punkter finns med. ${r.poang == null ? 'Delvis räknas som en halv.' : 'Poängen väger också in hur rätt och väl förklarat svaret är.'}</p></div>
+      <div class="pre">${esc(r.omdome)}</div></div>
+    <div class="card"><h2>Punkt för punkt</h2>${r.punkter.map((p, j) => `<div class="point">
+      <span class="mark ${p.status}" aria-hidden="true">${MARK[p.status][0]}</span>
+      <div><strong>${esc(q.punkter[j] ?? '')}</strong><div class="status">${MARK[p.status][1]}</div><p>${esc(p.kommentar)}</p></div></div>`).join('')}</div>
+    ${r.fel.length ? `<div class="card"><h2>Att rätta till</h2>${r.fel.map(f => `<p class="pre">${esc(f)}</p>`).join('')}</div>` : ''}
+    ${r.tips ? `<div class="explain"><div class="verdict">Tips till nästa gång</div><span class="pre">${esc(r.tips)}</span></div>` : ''}
+    <details class="card" style="margin-top:12px"><summary>Ditt svar</summary><p class="pre">${esc(s.svar)}</p></details>
+    <div class="row"><button class="secondary" id="more">Mer info</button><button class="secondary" id="improve">Förbättra svaret</button></div>
+    <button class="secondary" id="give">Ge feedback</button>
+    <button class="primary" id="next">${old ? 'Tillbaka till frågan' : semLast() ? 'Se resultat' : 'Nästa fråga'}</button>
+    <p class="hint" style="margin-top:12px">AI:n kan bedöma fel. Se rättningen som hjälp och jämför med boken.</p>`;
+  window.scrollTo(0, 0);
+  $('quit').onclick = () => chapterMenu(sem.id);
+  $('more').onclick = () => semInfo(() => semResult(old));
+  $('improve').onclick = () => { s.draft ||= s.svar; persist(); semQuestion(); };
+  $('give').onclick = () => feedbackForm(q, () => semResult(old), sem.id);
+  $('next').onclick = old ? semQuestion : semNext;
+}
+
+function semDone() {
+  const { id, data, order, scores, byId } = sem;
+  const done = order.filter(q => q in scores), again = done.filter(q => scores[q] <= 70);
+  const mean = done.length ? Math.round(done.reduce((s, q) => s + scores[q], 0) / done.length) : 0;
+  app.innerHTML = `<div class="card center">${done.length
+      ? `${semBadge(mean)}<p class="hint">${done.length === 1 ? 'En besvarad fråga' : `Snitt på ${done.length} besvarade frågor`}</p>`
+      : '<p>Du hoppade över alla frågor den här gången.</p>'}</div>
+    <div class="card">${order.map(q => `<div class="point"><div><strong>${esc(byId[q].q)}</strong>
+      <div class="status">${q in scores ? `${scores[q]} av 100 · ${semGrade(scores[q])}` : 'Överhoppad'}</div></div></div>`).join('')}</div>
+    ${again.length ? `<button class="primary" id="retry">Öva på svar som behöver förbättras (${again.length})</button>` : ''}
+    <button class="secondary" id="again">Ny omgång med ${order.length} ${order.length === 1 ? 'fråga' : 'frågor'}</button>
+    <button class="secondary" id="menu">Till kapitlet</button>`;
+  window.scrollTo(0, 0);
+  if ($('retry')) $('retry').onclick = () => startSem(id, data, again, 0);
+  $('again').onclick = () => startSem(id, data, data.questions.map(q => q.id), order.length);
+  $('menu').onclick = () => chapterMenu(id);
+}
+
+function semInfo(back) {
+  const q = semCurrent(), s = semSaved(q);
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
+    <h2>${esc(q.q)}</h2>
+    <div class="card"><h2>Exempel på ett bra svar</h2><div class="pre">${esc(q.modell)}</div></div>
+    <div class="card"><h2>Mer info</h2><div class="pre">${esc(q.details)}</div></div>
+    <div id="chat"></div>
+    <button class="secondary" id="give">Ge feedback på frågan</button>
+    <button class="primary" id="back2">Tillbaka</button>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = $('back2').onclick = back;
+  $('give').onclick = () => feedbackForm(q, () => semInfo(back), sem.id);
+  AI.chat($('chat'), q.id, `Fråga: ${q.q}\n\nExempel på ett bra svar: ${q.modell}\n\nMer info: ${q.details}`
+    + (s.result ? `\n\nStudentens senaste svar: ${s.svar.slice(0, 5000)}\n\nRättningen: ${s.result.omdome}\n${s.result.punkter.map((p, j) => `${q.punkter[j]}: ${p.status}. ${p.kommentar}`).join('\n')}` : ''));
+}
+
+// --- Inställningar -----------------------------------------------------------
+// AI-koden och en säkerhetskopia av statistiken (behövs när appen avinstalleras).
+function settings() {
+  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
+    <h1>Inställningar</h1>
+    <div class="card"><h2>AI-kod</h2>
+      <p>${saved.aiKod ? 'En AI-kod är sparad i telefonen.' : 'Ingen AI-kod är sparad. Den behövs för rättning, Fråga AI och Tala in.'}</p>
+      <button class="secondary" id="code">${saved.aiKod ? 'Byt AI-kod' : 'Skriv in AI-kod'}</button><div id="codebox"></div></div>
+    <div class="card"><h2>Säkerhetskopia</h2>
+      <p class="hint">Statistik, seminariesvar och feedback finns bara i telefonen och försvinner om appen avinstalleras. Kopiera dem och klistra in texten i till exempel ett mejl till dig själv. AI-koden följer inte med.</p>
+      <button class="secondary" id="export">Kopiera säkerhetskopia</button>
+      <div class="label"><label for="imp">Återställ</label></div>
+      <textarea id="imp" class="chatin" placeholder="Klistra in säkerhetskopian här"></textarea>
+      <button class="secondary" id="import">Återställ från säkerhetskopian</button></div>`;
+  window.scrollTo(0, 0);
+  $('back').onclick = home;
+  $('code').onclick = () => AI.codeForm($('codebox'), () => { toast('AI-koden är sparad'); settings(); });
+  $('export').onclick = () => { const { cache, aiKod, ...rest } = saved; copyText(JSON.stringify({ psykquiz: 2, ...rest })); };
+  $('import').onclick = () => {
+    let d; try { d = JSON.parse($('imp').value.trim()); } catch {}
+    if (d?.psykquiz !== 2 || typeof d.stats !== 'object' || !Array.isArray(d.feedback)) { toast('Texten är inte en hel säkerhetskopia'); return; }
+    if (!confirm('Ersätta statistiken i telefonen med säkerhetskopian?')) return;
+    for (const k of ['best', 'stats', 'feedback', 'count', 'sem']) if (d[k] != null) saved[k] = d[k];
+    persist(); toast('Återställt'); home();
+  };
+}
+
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); }
+  catch { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+  toast('Kopierat');
+}
+
 // --- Feedback --------------------------------------------------------------
 // Feedback sparas alltid i telefonen. Den kan sedan skickas som ett ärende
 // (issue) på GitHub, där den kan användas för att rätta frågorna.
-function feedbackForm(q, back) {
+function feedbackForm(q, back, chapter = quiz?.id) {
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
     <h2>Feedback på frågan</h2>
     <p class="hint">${esc(q.q)}</p>
@@ -312,7 +531,7 @@ function feedbackForm(q, back) {
   const make = () => {
     const text = $('text').value.trim();
     if (!text) { toast('Skriv något först'); return null; }
-    const f = { at: new Date().toISOString(), chapter: quiz.id, qid: q.id, question: q.q, text, sent: false };
+    const f = { at: new Date().toISOString(), chapter, qid: q.id, question: q.q, text, sent: false };
     saved.feedback.push(f); persist(); return f;
   };
   $('save').onclick = () => { if (make()) { toast('Feedback sparad'); back(); } };
@@ -325,7 +544,7 @@ function fbText(f) {
 
 function sendToGitHub(list) {
   const title = list.length === 1 ? `Feedback ${list[0].qid}` : `Feedback på ${list.length} frågor`;
-  let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från PsykQuiz_';
+  let body = list.map(fbText).join('\n\n---\n\n') + '\n\n_Skickat från Pluggvän_';
   if (body.length > 6000) body = body.slice(0, 6000) + '\n\n[avkortad]';
   const url = `https://github.com/${REPO}/issues/new?labels=feedback&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   list.forEach(f => f.sent = true); persist();
@@ -351,11 +570,7 @@ function feedbackList() {
       : '<p class="card empty">Du har inte skrivit någon feedback än. Tryck "Ge feedback" efter att du svarat på en fråga.</p>'}`;
   $('back').onclick = home;
   if ($('sendall')) $('sendall').onclick = () => { sendToGitHub(unsent); feedbackList(); };
-  if ($('copy')) $('copy').onclick = async () => {
-    const text = list.map(fbText).join('\n\n---\n\n');
-    try { await navigator.clipboard.writeText(text); toast('Kopierat'); }
-    catch { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Kopierat'); }
-  };
+  if ($('copy')) $('copy').onclick = () => copyText(list.map(fbText).join('\n\n---\n\n'));
   app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
     if (!confirm('Ta bort den här feedbacken?')) return;
     list.splice(+b.dataset.del, 1); persist(); feedbackList();

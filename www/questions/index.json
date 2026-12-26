@@ -5,21 +5,24 @@
       "number": 1,
       "title": "Vad är psykologi?",
       "file": "kapitel01.json",
-      "count": 31
+      "count": 31,
+      "seminar": "seminarium01.json"
     },
     {
       "id": "ch2",
       "number": 2,
       "title": "Teoretiska perspektiv inom psykologin",
       "file": "kapitel02.json",
-      "count": 33
+      "count": 33,
+      "seminar": "seminarium02.json"
     },
     {
       "id": "ch3",
       "number": 3,
       "title": "Psykologi som vetenskap",
       "file": "kapitel03.json",
-      "count": 26
+      "count": 26,
+      "seminar": "seminarium03.json"
     }
   ]
 }

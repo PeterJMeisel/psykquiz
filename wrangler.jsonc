@@ -1,0 +1,14 @@
+// Cloudflare Worker "pluggvan": visar www/ och svarar på /api/. Publiceras av Cloudflare vid push till main.
+// Hemligheterna ANTHROPIC_API_KEY och DEEPGRAM_API_KEY läggs in i Cloudflare, aldrig här.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pluggvan",
+  "main": "server/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./www", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "RAKNARE", "class_name": "Raknare" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Raknare"] }],
+  "observability": { "enabled": true }
+}

@@ -1,9 +1,9 @@
 {
   "appId": "se.psykquiz.app",
-  "appName": "PsykQuiz",
+  "appName": "Pluggvän",
   "webDir": "www",
   "server": {
-    "url": "https://peterjmeisel.github.io/psykquiz/",
+    "url": "https://app.pluggvan.se/",
     "errorPath": "index.html"
   }
 }

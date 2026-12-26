@@ -4,7 +4,7 @@ name: Bygg APK
 on:
   push:
     branches: [main]
-    paths: ['capacitor.config.json', 'package.json', '.github/workflows/apk.yml']
+    paths: ['capacitor.config.json', 'package.json', 'resources/**', '.github/workflows/apk.yml']
   workflow_dispatch:
 jobs:
   apk:
@@ -22,6 +22,12 @@ jobs:
         run: |
           npm install
           npx cap add android
+          # Mikrofonen (Tala in) kräver att appen får be om tillåtelse
+          sed -i 's|</manifest>|    <uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n</manifest>|' android/app/src/main/AndroidManifest.xml
+          grep -q RECORD_AUDIO android/app/src/main/AndroidManifest.xml
+          # Appens ikon och startbild
+          rm -f android/app/src/main/res/drawable*/splash.png
+          cp -r resources/android/. android/app/src/main/res/
           npx cap sync android
       - name: Bygg APK
         working-directory: android
@@ -30,5 +36,5 @@ jobs:
           ./gradlew assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: PsykQuiz-apk
+          name: Pluggvan-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
