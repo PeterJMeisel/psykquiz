@@ -45,6 +45,9 @@ Byt därför inte id när du rättar en fråga, och återanvänd inte ett id fö
 Varje fråga har en nivå 0–5 i telefonen. Rätt svar höjer nivån ett steg, fel svar sänker den två.
 Chansen att frågan väljs halveras för varje nivå, så en fråga man kan bra kommer upp mer sällan.
 
+Seminariefrågorna viktas på samma sätt. Minst 75 % av punkterna i AI:ns rättning höjer nivån, under hälften
+sänker den, och däremellan står den kvar. Bara den första rättningen i varje omgång räknas.
+
 ## Feedback
 
 Efter varje svar finns knappen "Ge feedback". Feedbacken sparas i telefonen och kan skickas som ett

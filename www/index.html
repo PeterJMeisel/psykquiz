@@ -123,6 +123,7 @@ const REPO = 'PeterJMeisel/psykquiz';
 const app = document.getElementById('app');
 const LETTERS = 'ABCD';
 const COUNTS = [5, 10, 15, 20, 0];          // 0 = alla
+const SEM_COUNTS = [1, 3, 5, 0];              // antal seminariefrågor
 const MAX_BOX = 5;                           // nivå 0–5, se weight()
 
 const store = {
@@ -130,7 +131,7 @@ const store = {
   save(d) { try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch {} }
 };
 let saved = store.load();
-saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10; saved.sem ??= {};
+saved.best ??= {}; saved.stats ??= {}; saved.cache ??= {}; saved.feedback ??= []; saved.count ??= 10; saved.sem ??= {}; saved.kind ??= 'quiz'; saved.semCount ??= 3;
 // Behåll bästa resultat från den första versionen av appen.
 try { const old = JSON.parse(localStorage.getItem('psykquiz.v1')); if (old?.best) for (const k in old.best) saved.best[k] ??= old.best[k]; } catch {}
 const persist = () => store.save(saved);
@@ -203,42 +204,52 @@ async function home() {
 
 async function chapterMenu(id) {
   const meta = index.chapters.find(c => c.id === id);
+  const isSem = !!meta.seminar && saved.kind === 'sem';
   let data;
-  try { data = await getJSON('questions/' + meta.file); }
-  catch { alertBox('Kunde inte hämta kapitlet.'); return; }
+  try { data = await getJSON('questions/' + (isSem ? meta.seminar : meta.file)); }
+  catch {
+    if (isSem) { saved.kind = 'quiz'; await chapterMenu(id); alertBox('Kunde inte hämta seminariefrågorna.'); }
+    else alertBox('Kunde inte hämta kapitlet.');
+    return;
+  }
   const qs = data.questions;
   const ids = qs.map(q => q.id);
-  const wrongIds = ids.filter(q => saved.stats[q] && !saved.stats[q].last);
+  const againIds = ids.filter(q => saved.stats[q] && !saved.stats[q].last);
   const mastered = ids.filter(q => (saved.stats[q]?.box ?? 0) >= 3).length;
   const seen = ids.filter(q => saved.stats[q]).length;
-
-  const renderChips = () => COUNTS.filter(n => n === 0 || n < qs.length).map(n =>
-    `<button class="chip ${saved.count === n ? 'on' : ''}" data-n="${n}">${n === 0 ? `Alla (${qs.length})` : n}</button>`).join('');
+  const countKey = isSem ? 'semCount' : 'count';
+  const chip = (on, attr, text) => `<button class="chip ${on ? 'on' : ''}" aria-pressed="${on}" ${attr}>${text}</button>`;
+  const renderCounts = () => (isSem ? SEM_COUNTS : COUNTS).filter(n => n === 0 || n < qs.length)
+    .map(n => chip(saved[countKey] === n, `data-n="${n}"`, n === 0 ? `Alla (${qs.length})` : n)).join('');
 
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel</button></div>
-    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(data.title || meta.title)} · ${qs.length} frågor</p>
+    <h1>Kapitel ${esc(meta.number)}</h1><p class="sub">${esc(meta.title)}</p>
     <div class="card">
+      ${meta.seminar ? `<div class="label" style="margin-top:0">Typ av frågor</div>
+      <div class="chips" id="kinds">${chip(!isSem, 'data-kind="quiz"', 'Quizfrågor')}${chip(isSem, 'data-kind="sem"', 'Seminariefrågor')}</div>
+      ${isSem ? '<p class="hint">Svara med egna ord, i text eller tal, som på en tenta eller ett seminarium. AI:n rättar svaret.</p>' : ''}` : ''}
       <div class="label" style="margin-top:0">Antal frågor</div>
-      <div class="chips" id="chips">${renderChips()}</div>
-      <button class="primary" id="all">Starta quiz</button>
-      ${wrongIds.length ? `<button class="secondary" id="wrong">Repetera senaste felsvar (${wrongIds.length})</button>` : ''}
+      <div class="chips" id="chips">${renderCounts()}</div>
+      <button class="primary" id="all">Starta</button>
+      ${againIds.length ? `<button class="secondary" id="wrong">${isSem ? 'Öva på svar som behöver förbättras' : 'Repetera senaste felsvar'} (${againIds.length})</button>` : ''}
     </div>
-    ${meta.seminar ? `<button class="card chapter" id="sem"><div><strong>Seminariefrågor</strong>
-      <div class="meta">Svara med egna ord, i text eller tal, och få svaret rättat av AI.</div></div><div class="best">›</div></button>` : ''}
     <div class="card">
-      <div><strong>${mastered}</strong> av ${qs.length} frågor sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte fått än` : ''}</div>
+      <div><strong>${mastered}</strong> av ${qs.length} ${isSem ? 'seminariefrågor' : 'quizfrågor'} sitter bra${seen < qs.length ? ` · ${qs.length - seen} har du inte ${isSem ? 'besvarat' : 'fått'} än` : ''}</div>
       <div class="mastery"><div style="width:${mastered / qs.length * 100}%"></div></div>
-      <p class="hint" style="margin-top:8px">Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.</p>
-      ${seen ? '<button class="link" id="reset">Nollställ statistiken för kapitlet</button>' : ''}
+      <p class="hint" style="margin-top:8px">${isSem
+        ? 'Frågor där du får minst 75 % av punkterna kommer mer sällan. Frågor där du får under hälften kommer oftare.'
+        : 'Frågor du ofta svarar rätt på kommer mer sällan, och frågor du svarar fel på kommer oftare.'}</p>
+      ${seen ? `<button class="link" id="reset">Nollställ statistiken för ${isSem ? 'seminariefrågorna' : 'quizfrågorna'}</button>` : ''}
     </div>`;
   $('back').onclick = home;
-  const bindChips = () => app.querySelectorAll('.chip').forEach(b => b.onclick = () => {
-    saved.count = +b.dataset.n; persist(); $('chips').innerHTML = renderChips(); bindChips();
+  app.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { saved.kind = b.dataset.kind; persist(); chapterMenu(id); });
+  const bindCounts = () => app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => {
+    saved[countKey] = +b.dataset.n; persist(); $('chips').innerHTML = renderCounts(); bindCounts();
   });
-  bindChips();
-  $('all').onclick = () => start(id, data, ids, saved.count);
-  if ($('wrong')) $('wrong').onclick = () => start(id, data, wrongIds, 0);
-  if ($('sem')) $('sem').onclick = () => semMenu(id);
+  bindCounts();
+  const go = isSem ? startSem : start;
+  $('all').onclick = () => go(id, data, ids, saved[countKey]);
+  if ($('wrong')) $('wrong').onclick = () => go(id, data, againIds, 0);
   if ($('reset')) $('reset').onclick = () => {
     if (!confirm('Nollställa statistiken för kapitel ' + meta.number + '?')) return;
     ids.forEach(q => delete saved.stats[q]); persist(); chapterMenu(id);
@@ -335,49 +346,55 @@ function results() {
 
 // --- Seminariefrågor ---------------------------------------------------------
 // saved.sem[id] = { draft: text som inte är rättad, svar, result: AI:ns rättning, at: datum }
-let sem = null;                              // { id: kapitel, data }
+let sem = null;                              // pågående omgång: { id: kapitel, data, byId, order, pos, scores }
 const MARK = { ja: ['✓', 'Finns med'], delvis: ['~', 'Delvis'], nej: ['✕', 'Saknas eller fel'] };
 const num = n => String(n).replace('.', ',');
 const semPoints = r => r.punkter.reduce((s, p) => s + (p.status === 'ja' ? 1 : p.status === 'delvis' ? 0.5 : 0), 0);
 const semScore = r => `${num(semPoints(r))} av ${r.punkter.length} punkter`;
+const semShare = r => semPoints(r) / r.punkter.length;
 const semSaved = q => saved.sem[q.id] ??= {};
 
-async function semMenu(id) {
-  const meta = index.chapters.find(c => c.id === id);
-  let data;
-  try { data = await getJSON('questions/' + meta.seminar); }
-  catch { alertBox('Kunde inte hämta seminariefrågorna.'); return; }
-  sem = { id, data };
-  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Kapitel ${esc(meta.number)}</button></div>
-    <h1>Seminariefrågor</h1>
-    <p class="sub">Kapitel ${esc(meta.number)} · ${esc(meta.title)}. Svara som på en skriftlig tenta eller ett seminarium.</p>
-    ${data.questions.map((q, i) => { const s = saved.sem[q.id]; return `<button class="card chapter" data-i="${i}">
-      <div><div>${esc(q.q)}</div>
-      <div class="meta">${s?.result ? 'Senast: ' + semScore(s.result) : s?.draft ? 'Påbörjat svar' : 'Inte besvarad'}</div></div></button>`; }).join('')}`;
-  window.scrollTo(0, 0);
-  $('back').onclick = () => chapterMenu(id);
-  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => semQuestion(+b.dataset.i));
+// Samma nivåer (box) som quizfrågorna. Minst 75 % av punkterna höjer nivån, under hälften sänker den
+// och däremellan står den kvar. "last" styr vilka frågor som erbjuds under Öva på svar.
+function recordSem(qid, share) {
+  if (share >= 0.75) return record(qid, true);
+  if (share < 0.5) return record(qid, false);
+  stat(qid).last = false; persist();
 }
 
-function semQuestion(i) {
-  const q = sem.data.questions[i], s = semSaved(q);
-  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Seminariefrågor</button>
-      <span class="count">${i + 1} / ${sem.data.questions.length}</span></div>
+function startSem(id, data, ids, n) {
+  const count = n && n < ids.length ? n : ids.length;
+  sem = { id, data, byId: Object.fromEntries(data.questions.map(q => [q.id, q])),
+          order: shuffle(weightedPick(ids, count)), pos: 0, scores: {} };
+  semQuestion();
+}
+const semCurrent = () => sem.byId[sem.order[sem.pos]];
+const semLast = () => sem.pos === sem.order.length - 1;
+function semNext() { if (semLast()) semDone(); else { sem.pos++; semQuestion(); } }
+const semTop = done => `<div class="topbar"><button class="link" id="quit">‹ Avsluta</button>
+      <span class="count">${sem.pos + 1} / ${sem.order.length}</span></div>
+    <div class="progress"><div style="width:${(sem.pos + (done ? 1 : 0)) / sem.order.length * 100}%"></div></div>`;
+
+function semQuestion() {
+  const q = semCurrent(), s = semSaved(q), run = sem;
+  app.innerHTML = `${semTop(false)}
     <p class="question">${esc(q.q)}</p>
     ${s.result ? '<button class="link" id="prev">Visa senaste rättningen</button>' : ''}
     <textarea class="answer" id="ans" aria-label="Ditt svar" maxlength="12000" placeholder="Skriv eller tala in ditt svar"></textarea>
     <button class="secondary micbtn" id="mic"></button>
     <div id="msg"></div>
     <button class="primary" id="grade">Rätta mitt svar</button>
-    <button class="secondary" id="more">Visa svaret och Mer info</button>
+    <div class="row"><button class="secondary" id="more">Visa svaret</button>
+      <button class="secondary" id="skip">${semLast() ? 'Hoppa över och avsluta' : 'Hoppa över'}</button></div>
     <p class="hint" style="margin-top:12px">Svaret sparas i telefonen medan du skriver. När du trycker på Rätta skickas det till AI:n.</p>`;
   window.scrollTo(0, 0);
   const area = $('ans'), btn = $('grade'), msg = $('msg'), micBtn = $('mic');
   area.value = s.draft || '';
   area.oninput = () => { s.draft = area.value; persist(); };
-  $('back').onclick = () => semMenu(sem.id);
-  $('more').onclick = () => semInfo(i, () => semQuestion(i));
-  if ($('prev')) $('prev').onclick = () => semResult(i);
+  $('quit').onclick = () => chapterMenu(sem.id);
+  $('skip').onclick = semNext;
+  $('more').onclick = () => semInfo(semQuestion);
+  if ($('prev')) $('prev').onclick = () => semResult(true);
   AI.mic(micBtn, area, msg, busy => { btn.disabled = busy; });
 
   const grade = async () => {
@@ -389,7 +406,9 @@ function semQuestion(i) {
       msg.innerHTML = '<p class="card ainote" role="status"><span class="spin"></span>AI:n läser ditt svar. Det kan ta en halv minut.</p>';
       const result = await AI.call('ratta', { fraga: q.q, punkter: q.punkter, modell: q.modell, svar });
       Object.assign(s, { svar, result, at: new Date().toISOString(), draft: '' }); persist();
-      if (area.isConnected) semResult(i); else toast('Ditt seminariesvar är rättat');
+      // Bara första rättningen i omgången räknas, så att ett förbättrat svar inte höjer nivån en gång till
+      if (!(q.id in run.scores)) { run.scores[q.id] = semShare(result); recordSem(q.id, run.scores[q.id]); }
+      if (area.isConnected) semResult(); else toast('Ditt seminariesvar är rättat');
     } catch (e) {
       if (e.message === 'kod') AI.codeForm(msg, grade); else AI.note(msg, AI.message(e.message));
     } finally { btn.disabled = micBtn.disabled = area.readOnly = false; }
@@ -397,10 +416,11 @@ function semQuestion(i) {
   btn.onclick = grade;
 }
 
-function semResult(i) {
-  const q = sem.data.questions[i], s = semSaved(q), r = s.result, last = i === sem.data.questions.length - 1;
-  app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Seminariefrågor</button>
-      <span class="count">${esc(s.at.slice(0, 10))}</span></div>
+// old: en tidigare rättning som visas innan frågan har besvarats i den här omgången
+function semResult(old = false) {
+  const q = semCurrent(), s = semSaved(q), r = s.result;
+  app.innerHTML = `${semTop(!old)}
+    ${old ? `<p class="hint">Rättat ${esc(s.at.slice(0, 10))}</p>` : ''}
     <p class="question">${esc(q.q)}</p>
     <div class="card"><h2>${semScore(r)}</h2><div class="pre">${esc(r.omdome)}</div></div>
     <div class="card"><h2>Punkt för punkt</h2>${r.punkter.map((p, j) => `<div class="point">
@@ -411,18 +431,36 @@ function semResult(i) {
     <details class="card" style="margin-top:12px"><summary>Ditt svar</summary><p class="pre">${esc(s.svar)}</p></details>
     <div class="row"><button class="secondary" id="more">Mer info</button><button class="secondary" id="improve">Förbättra svaret</button></div>
     <button class="secondary" id="give">Ge feedback</button>
-    <button class="primary" id="next">${last ? 'Till seminariefrågorna' : 'Nästa fråga'}</button>
+    <button class="primary" id="next">${old ? 'Tillbaka till frågan' : semLast() ? 'Se resultat' : 'Nästa fråga'}</button>
     <p class="hint" style="margin-top:12px">AI:n kan bedöma fel. Se rättningen som hjälp och jämför med boken.</p>`;
   window.scrollTo(0, 0);
-  $('back').onclick = () => semMenu(sem.id);
-  $('more').onclick = () => semInfo(i, () => semResult(i));
-  $('improve').onclick = () => { s.draft ||= s.svar; persist(); semQuestion(i); };
-  $('give').onclick = () => feedbackForm(q, () => semResult(i), sem.id);
-  $('next').onclick = () => last ? semMenu(sem.id) : semQuestion(i + 1);
+  $('quit').onclick = () => chapterMenu(sem.id);
+  $('more').onclick = () => semInfo(() => semResult(old));
+  $('improve').onclick = () => { s.draft ||= s.svar; persist(); semQuestion(); };
+  $('give').onclick = () => feedbackForm(q, () => semResult(old), sem.id);
+  $('next').onclick = old ? semQuestion : semNext;
 }
 
-function semInfo(i, back) {
-  const q = sem.data.questions[i], s = semSaved(q);
+function semDone() {
+  const { id, data, order, scores, byId } = sem;
+  const done = order.filter(q => q in scores), again = done.filter(q => scores[q] < 0.75);
+  const pct = done.length ? Math.round(done.reduce((s, q) => s + scores[q], 0) / done.length * 100) : 0;
+  app.innerHTML = `<div class="card center">${done.length
+      ? `<p class="score">${pct} %</p><p>av punkterna på ${done.length} ${done.length === 1 ? 'besvarad fråga' : 'besvarade frågor'}</p>`
+      : '<p>Du hoppade över alla frågor den här gången.</p>'}</div>
+    <div class="card">${order.map(q => `<div class="point"><div><strong>${esc(byId[q].q)}</strong>
+      <div class="status">${q in scores ? Math.round(scores[q] * 100) + ' % av punkterna' : 'Överhoppad'}</div></div></div>`).join('')}</div>
+    ${again.length ? `<button class="primary" id="retry">Öva på svar som behöver förbättras (${again.length})</button>` : ''}
+    <button class="secondary" id="again">Ny omgång med ${order.length} ${order.length === 1 ? 'fråga' : 'frågor'}</button>
+    <button class="secondary" id="menu">Till kapitlet</button>`;
+  window.scrollTo(0, 0);
+  if ($('retry')) $('retry').onclick = () => startSem(id, data, again, 0);
+  $('again').onclick = () => startSem(id, data, data.questions.map(q => q.id), order.length);
+  $('menu').onclick = () => chapterMenu(id);
+}
+
+function semInfo(back) {
+  const q = semCurrent(), s = semSaved(q);
   app.innerHTML = `<div class="topbar"><button class="link" id="back">‹ Tillbaka</button></div>
     <h2>${esc(q.q)}</h2>
     <div class="card"><h2>Exempel på ett bra svar</h2><div class="pre">${esc(q.modell)}</div></div>
@@ -432,7 +470,7 @@ function semInfo(i, back) {
     <button class="primary" id="back2">Tillbaka</button>`;
   window.scrollTo(0, 0);
   $('back').onclick = $('back2').onclick = back;
-  $('give').onclick = () => feedbackForm(q, () => semInfo(i, back), sem.id);
+  $('give').onclick = () => feedbackForm(q, () => semInfo(back), sem.id);
   AI.chat($('chat'), q.id, `Fråga: ${q.q}\n\nExempel på ett bra svar: ${q.modell}\n\nMer info: ${q.details}`
     + (s.result ? `\n\nStudentens senaste svar: ${s.svar.slice(0, 5000)}\n\nRättningen: ${s.result.omdome}\n${s.result.punkter.map((p, j) => `${q.punkter[j]}: ${p.status}. ${p.kommentar}`).join('\n')}` : ''));
 }
